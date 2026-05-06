@@ -79,11 +79,12 @@ export function Hero() {
       {/* Cinematic overlay */}
       <div className="absolute inset-0">
         <Image
-          src="https://images.unsplash.com/photo-1541781287458-1320392e21bb?auto=format&fit=crop&q=80"
+          src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&q=80&w=1920"
           alt="Railway Background"
           fill
           className="object-cover opacity-30 mix-blend-overlay"
           priority
+          unoptimized
         />
         <div className="absolute inset-0 bg-gradient-to-t from-zinc-900 via-zinc-900/60 to-transparent"></div>
       </div>

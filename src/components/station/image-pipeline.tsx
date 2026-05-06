@@ -27,7 +27,7 @@ export function ImagePipeline({ stationCode, stationName, className = '' }: Imag
       try {
         // Fallback optimized image using Unsplash source matching 'railway station'
         // In reality, this would be a verified image URL from our DB
-        const fallbackUrl = `https://images.unsplash.com/photo-1541781287458-1320392e21bb?auto=format&fit=crop&q=80&w=1200`;
+        const fallbackUrl = `https://images.unsplash.com/photo-1532105956626-9569c03602f6?auto=format&fit=crop&q=80&w=1200`;
         
         // Simulating Wiki search (pseudo code for real pipeline)
         // const wikiRes = await fetch(`https://en.wikipedia.org/w/api.php?action=query&titles=${stationName} railway station&prop=pageimages&format=json&pithumbsize=1000&origin=*`);
@@ -55,6 +55,7 @@ export function ImagePipeline({ stationCode, stationName, className = '' }: Imag
           alt={`${stationName} Railway Station`}
           fill
           className="object-cover"
+          unoptimized
         />
       ) : (
         <div className="w-full h-full flex items-center justify-center text-zinc-500 absolute inset-0">

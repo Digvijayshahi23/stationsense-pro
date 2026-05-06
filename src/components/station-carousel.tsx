@@ -59,10 +59,11 @@ export function StationCarousel() {
                   <div className="relative h-48 overflow-hidden w-full">
                     {/* Fallback image logic will be implemented in detail page, using static placeholder here */}
                     <Image 
-                      src={`https://images.unsplash.com/photo-1541781287458-1320392e21bb?auto=format&fit=crop&q=80&w=800`}
+                      src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&q=80&w=800"
                       alt={station.name}
                       fill
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
+                      unoptimized
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
                     <div className="absolute bottom-4 left-4 right-4 text-white">

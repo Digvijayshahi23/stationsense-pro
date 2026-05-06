@@ -25,10 +25,11 @@ export default function HubsPage() {
               <div className="group bg-white dark:bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-200 dark:border-zinc-800 shadow-sm hover:shadow-xl transition-all duration-300">
                 <div className="relative h-48 w-full overflow-hidden">
                   <Image
-                    src="https://images.unsplash.com/photo-1541781287458-1320392e21bb?auto=format&fit=crop&q=80&w=800"
+                    src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&q=80&w=800"
                     alt={station.name}
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    unoptimized
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
                   <div className="absolute top-4 left-4 flex gap-2">
