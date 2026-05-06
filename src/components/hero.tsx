@@ -1,6 +1,8 @@
 'use client';
 
 import { useState, useEffect, useRef } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
+import { Search, Mic, MapPin, ArrowRight } from 'lucide-react';
 import { Input } from './ui/input';
 import { Button } from './ui/button';
 import { Badge } from './ui/badge';
@@ -42,7 +44,6 @@ export function Hero() {
     return () => clearTimeout(debounceTimer);
   }, [query]);
 
-  // Handle clicking outside to close results
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
       if (searchRef.current && !searchRef.current.contains(event.target as Node)) {
@@ -110,12 +111,12 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="max-w-2xl mx-auto relative z-20"
         >
-          <div className="relative flex items-center bg-white/10 dark:bg-zinc-800/80 backdrop-blur-xl border border-white/20 dark:border-zinc-700 p-2 rounded-2xl shadow-2xl transition-all focus-within:bg-white focus-within:dark:bg-zinc-900 text-zinc-900 dark:text-white">
-            <Search className="h-6 w-6 text-zinc-400 ml-3 shrink-0" />
+          <div className="relative flex items-center bg-white/10 backdrop-blur-xl border border-white/20 p-2 rounded-2xl shadow-2xl transition-all focus-within:bg-white/95 group">
+            <Search className="h-6 w-6 text-zinc-400 group-focus-within:text-zinc-600 ml-3 shrink-0" />
             <Input 
               type="text" 
               placeholder="Search station name, code, or city..."
-              className="border-0 focus-visible:ring-0 bg-transparent text-lg h-14 w-full placeholder:text-zinc-400"
+              className="border-0 focus-visible:ring-0 bg-transparent text-lg h-14 w-full placeholder:text-zinc-400 text-white group-focus-within:text-zinc-900"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
             />
@@ -123,7 +124,7 @@ export function Hero() {
               <Button 
                 variant="ghost" 
                 size="icon" 
-                className={`rounded-full ${isListening ? 'text-red-500 bg-red-100' : 'text-zinc-500 hover:text-emerald-600'}`}
+                className={`rounded-full ${isListening ? 'text-red-500 bg-red-100' : 'text-zinc-400 hover:text-emerald-400'}`}
                 onClick={startVoiceSearch}
               >
                 <Mic className="h-5 w-5" />
