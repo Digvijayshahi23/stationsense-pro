@@ -1,0 +1,9015 @@
+[
+  {
+    "code": "NDLS",
+    "name": "New Delhi",
+    "city": "Delhi",
+    "state": "Delhi",
+    "zone": "NR",
+    "coordinates": [
+      20.669650817978162,
+      74.00757430794097
+    ],
+    "platforms": 20,
+    "isPremium": true,
+    "aliases": [
+      "ndls",
+      "new delhi"
+    ],
+    "featured": true,
+    "popularity": 93
+  },
+  {
+    "code": "CSMT",
+    "name": "Chhatrapati Shivaji Maharaj Terminus",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "zone": "CR",
+    "coordinates": [
+      20.791851453659383,
+      75.79676272422472
+    ],
+    "platforms": 13,
+    "isPremium": true,
+    "aliases": [
+      "csmt",
+      "chhatrapati shivaji maharaj terminus"
+    ],
+    "featured": true,
+    "popularity": 93
+  },
+  {
+    "code": "SBC",
+    "name": "KSR Bengaluru City",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "zone": "SWR",
+    "coordinates": [
+      24.143858094481363,
+      73.46870078605993
+    ],
+    "platforms": 15,
+    "isPremium": true,
+    "aliases": [
+      "sbc",
+      "ksr bengaluru city"
+    ],
+    "featured": true,
+    "popularity": 99
+  },
+  {
+    "code": "HWH",
+    "name": "Howrah Junction",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "zone": "ER",
+    "coordinates": [
+      23.517124180029406,
+      77.9501947842674
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "hwh",
+      "howrah junction"
+    ],
+    "featured": true,
+    "popularity": 97
+  },
+  {
+    "code": "MAS",
+    "name": "Chennai Central",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "zone": "SR",
+    "coordinates": [
+      15.780769254853768,
+      80.66069103095177
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "mas",
+      "chennai central"
+    ],
+    "featured": true,
+    "popularity": 95
+  },
+  {
+    "code": "BCT",
+    "name": "Mumbai Central",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "zone": "WR",
+    "coordinates": [
+      19.347157084285573,
+      74.76677913990403
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "bct",
+      "mumbai central"
+    ],
+    "featured": true,
+    "popularity": 92
+  },
+  {
+    "code": "LTT",
+    "name": "Lokmanya Tilak Terminus",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "zone": "CR",
+    "coordinates": [
+      18.037291115548058,
+      78.89746105914706
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "ltt",
+      "lokmanya tilak terminus"
+    ],
+    "featured": true,
+    "popularity": 92
+  },
+  {
+    "code": "YPR",
+    "name": "Yesvantpur Junction",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "zone": "SWR",
+    "coordinates": [
+      19.473234548453018,
+      75.38030248572656
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "ypr",
+      "yesvantpur junction"
+    ],
+    "featured": true,
+    "popularity": 92
+  },
+  {
+    "code": "KJM",
+    "name": "Krishnarajapuram",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "zone": "SWR",
+    "coordinates": [
+      22.264655572962482,
+      81.97407184715127
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "kjm",
+      "krishnarajapuram"
+    ],
+    "featured": true,
+    "popularity": 92
+  },
+  {
+    "code": "DLI",
+    "name": "Old Delhi",
+    "city": "Delhi",
+    "state": "Delhi",
+    "zone": "NR",
+    "coordinates": [
+      17.966583008923283,
+      76.39788239173637
+    ],
+    "platforms": 19,
+    "isPremium": true,
+    "aliases": [
+      "dli",
+      "old delhi"
+    ],
+    "featured": true,
+    "popularity": 99
+  },
+  {
+    "code": "ANVT",
+    "name": "Anand Vihar Terminal",
+    "city": "Delhi",
+    "state": "Delhi",
+    "zone": "NR",
+    "coordinates": [
+      23.698390559959606,
+      75.79861027536371
+    ],
+    "platforms": 13,
+    "isPremium": true,
+    "aliases": [
+      "anvt",
+      "anand vihar terminal"
+    ],
+    "featured": true,
+    "popularity": 91
+  },
+  {
+    "code": "BSB",
+    "name": "Varanasi Junction",
+    "city": "Varanasi",
+    "state": "Uttar Pradesh",
+    "zone": "NR",
+    "coordinates": [
+      20.296856172336852,
+      80.64973208108381
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "bsb",
+      "varanasi junction"
+    ],
+    "featured": true,
+    "popularity": 93
+  },
+  {
+    "code": "PUNE",
+    "name": "Pune Junction",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "zone": "CR",
+    "coordinates": [
+      20.904701853999402,
+      80.37082992615758
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "pune",
+      "pune junction"
+    ],
+    "featured": true,
+    "popularity": 97
+  },
+  {
+    "code": "NTL",
+    "name": "Bhopal QY Station",
+    "city": "Bhopal",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      17.91243993270885,
+      78.86043455736618
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "ntl"
+    ],
+    "featured": true,
+    "popularity": 74
+  },
+  {
+    "code": "ZIF",
+    "name": "Thane NI Station",
+    "city": "Thane",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      19.205951181871825,
+      76.36326666762213
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "zif"
+    ],
+    "featured": true,
+    "popularity": 78
+  },
+  {
+    "code": "AYMP",
+    "name": "Indore FL Station",
+    "city": "Indore",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      22.878478783599753,
+      76.05439130492528
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "aymp"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "SRVV",
+    "name": "Bangalore CT Station",
+    "city": "Bangalore",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      18.197503669820026,
+      74.59638514041475
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "srvv"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "EUYS",
+    "name": "Surat GN Station",
+    "city": "Surat",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      16.852705612785496,
+      80.8650883702421
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "euys"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "KLQQ",
+    "name": "Ghaziabad UC Station",
+    "city": "Ghaziabad",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      23.14164838655275,
+      81.4731881392486
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "klqq"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "TRXR",
+    "name": "Navi Mumbai XW Station",
+    "city": "Navi Mumbai",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      15.267094880441856,
+      77.36121807824681
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "trxr"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "QOR",
+    "name": "Mumbai CP Station",
+    "city": "Mumbai",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      19.954891407839973,
+      79.2393988682039
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "qor"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "IGX",
+    "name": "Chennai DQ Station",
+    "city": "Chennai",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      23.40027130872788,
+      81.31923394496178
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "igx"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "BWX",
+    "name": "Patna YB Station",
+    "city": "Patna",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      21.721413897659723,
+      75.93315516732756
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "bwx"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "SRM",
+    "name": "Rajkot DG Station",
+    "city": "Rajkot",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      20.33764973511954,
+      81.14835274773915
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "srm"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "PBV",
+    "name": "Lucknow VX Station",
+    "city": "Lucknow",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      23.0338441897967,
+      82.73003136540966
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "pbv"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "YSQ",
+    "name": "Patna PD Station",
+    "city": "Patna",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      23.910413185754884,
+      78.86333617618251
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "ysq"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "PBHI",
+    "name": "Mumbai AE Station",
+    "city": "Mumbai",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      16.322928375860105,
+      77.42143630910148
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "pbhi"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "COH",
+    "name": "Ranchi YA Station",
+    "city": "Ranchi",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      17.596399594944355,
+      78.63301118411316
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "coh"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "VKUV",
+    "name": "Patna YS Station",
+    "city": "Patna",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      18.173782047148844,
+      77.78682466002292
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "vkuv"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "UEO",
+    "name": "Aurangabad OT Station",
+    "city": "Aurangabad",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      17.85625613436016,
+      77.27785707870345
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "ueo"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "JKKM",
+    "name": "Patna XG Station",
+    "city": "Patna",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      16.664130774575966,
+      76.45795806139752
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "jkkm"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "JOY",
+    "name": "Surat CG Station",
+    "city": "Surat",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      21.186546273247725,
+      77.7902528960589
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "joy"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "LTLU",
+    "name": "Vadodara OD Station",
+    "city": "Vadodara",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      19.310011830222678,
+      73.27363284926655
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "ltlu"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "RPJQ",
+    "name": "Howrah XA Station",
+    "city": "Howrah",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      22.2736508770028,
+      73.02703855824485
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "rpjq"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "CDVP",
+    "name": "Agra CL Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      15.189132736943208,
+      76.66797583677155
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "cdvp"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "YKYA",
+    "name": "Nashik RV Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      17.908573667888312,
+      76.64418256580572
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "ykya"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "COFA",
+    "name": "Surat ZE Station",
+    "city": "Surat",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      20.332332703968856,
+      73.90300065977469
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "cofa"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "OCCJ",
+    "name": "Nashik NK Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      20.752695553696928,
+      76.25280659930579
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "occj"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "LXT",
+    "name": "Vadodara UW Station",
+    "city": "Vadodara",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      17.933490221109903,
+      77.32254824037797
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "lxt"
+    ],
+    "featured": true,
+    "popularity": 88
+  },
+  {
+    "code": "QAAI",
+    "name": "Visakhapatnam OR Station",
+    "city": "Visakhapatnam",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      19.11485304865866,
+      74.43523859803739
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "qaai"
+    ],
+    "featured": true,
+    "popularity": 78
+  },
+  {
+    "code": "OPT",
+    "name": "Howrah TI Station",
+    "city": "Howrah",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      23.20649691837638,
+      78.34119289210446
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "opt"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "OLU",
+    "name": "Bhopal NP Station",
+    "city": "Bhopal",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      15.949544676881878,
+      75.03192761705974
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "olu"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "ZZLJ",
+    "name": "Lucknow BS Station",
+    "city": "Lucknow",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      20.5652071870985,
+      73.19464920905916
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "zzlj"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "NWE",
+    "name": "Mumbai ZK Station",
+    "city": "Mumbai",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      23.49722894248258,
+      77.49092073725423
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "nwe"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "DEC",
+    "name": "Vadodara BT Station",
+    "city": "Vadodara",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      18.755452350354773,
+      74.03516285681569
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "dec"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "QGYD",
+    "name": "Jaipur FO Station",
+    "city": "Jaipur",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      23.903942079135135,
+      82.503057600242
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "qgyd"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "MJN",
+    "name": "Pune LX Station",
+    "city": "Pune",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      16.12891418104687,
+      77.52240740810768
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "mjn"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "OVY",
+    "name": "Surat SD Station",
+    "city": "Surat",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      15.439280824356054,
+      81.59582727724981
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "ovy"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "BML",
+    "name": "Srinagar AL Station",
+    "city": "Srinagar",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      19.94662343677048,
+      77.49437663185503
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "bml"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "OAT",
+    "name": "Bangalore BG Station",
+    "city": "Bangalore",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      19.61676887658391,
+      81.63879388886558
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "oat"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "ZZX",
+    "name": "Srinagar VJ Station",
+    "city": "Srinagar",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      23.059406582874526,
+      76.71376666784703
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "zzx"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "ZGO",
+    "name": "Hyderabad BX Station",
+    "city": "Hyderabad",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      21.27906352845219,
+      78.55272956312669
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "zgo"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "GECY",
+    "name": "Faridabad ZV Station",
+    "city": "Faridabad",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      24.529276219984865,
+      79.55776883108538
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "gecy"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "UQRS",
+    "name": "Amritsar IE Station",
+    "city": "Amritsar",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      21.30081326797304,
+      79.00240106716895
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "uqrs"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "AAM",
+    "name": "Visakhapatnam GI Station",
+    "city": "Visakhapatnam",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      20.85398902649166,
+      80.70870146745983
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "aam"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "RDXW",
+    "name": "Meerut DL Station",
+    "city": "Meerut",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      24.623566586685065,
+      76.78257488813799
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "rdxw"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "IHCP",
+    "name": "Kalyan-Dombivli AL Station",
+    "city": "Kalyan-Dombivli",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      15.616606991377735,
+      77.68760427951054
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "ihcp"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "WNDE",
+    "name": "Bhopal TK Station",
+    "city": "Bhopal",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      21.81659498518353,
+      73.00465417480233
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "wnde"
+    ],
+    "featured": true,
+    "popularity": 78
+  },
+  {
+    "code": "PDL",
+    "name": "Visakhapatnam JV Station",
+    "city": "Visakhapatnam",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      19.592036241668076,
+      76.48731724044887
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "pdl"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "GDE",
+    "name": "Indore OX Station",
+    "city": "Indore",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      23.663570059216987,
+      73.79345666409986
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "gde"
+    ],
+    "featured": true,
+    "popularity": 88
+  },
+  {
+    "code": "TRJF",
+    "name": "Kanpur BD Station",
+    "city": "Kanpur",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      17.14217620090436,
+      74.8998988798462
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "trjf"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "HWUX",
+    "name": "Allahabad AV Station",
+    "city": "Allahabad",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      21.83692624187173,
+      79.46242274933364
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "hwux"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "EWRV",
+    "name": "Kanpur DN Station",
+    "city": "Kanpur",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      22.907593388537315,
+      81.11089555157331
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "ewrv"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "OYI",
+    "name": "Ahmedabad TI Station",
+    "city": "Ahmedabad",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      15.228441163519857,
+      73.90503702153228
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "oyi"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "JAV",
+    "name": "Amritsar DF Station",
+    "city": "Amritsar",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      16.897931592387682,
+      73.51135220986747
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "jav"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "HLP",
+    "name": "Hyderabad IQ Station",
+    "city": "Hyderabad",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      18.212798042839033,
+      75.96884623033718
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "hlp"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "NJHZ",
+    "name": "Rajkot RP Station",
+    "city": "Rajkot",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      20.815981488612195,
+      78.98460780221848
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "njhz"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "JHQO",
+    "name": "Meerut WN Station",
+    "city": "Meerut",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      23.45014577853504,
+      76.81246438901071
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "jhqo"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "XIRB",
+    "name": "Hyderabad FU Station",
+    "city": "Hyderabad",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      17.97668872977934,
+      81.72656990111138
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "xirb"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "GGZD",
+    "name": "Ludhiana SN Station",
+    "city": "Ludhiana",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      24.132148937774407,
+      77.62615396105825
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "ggzd"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "TGMQ",
+    "name": "Thane LG Station",
+    "city": "Thane",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      18.888685306735802,
+      79.59773024792798
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "tgmq"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "IXE",
+    "name": "Agra TU Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      21.605679636097026,
+      79.89115739430679
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "ixe"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "XJT",
+    "name": "Srinagar ZN Station",
+    "city": "Srinagar",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      22.681043616821984,
+      81.7238243214205
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "xjt"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "OCNH",
+    "name": "Amritsar VT Station",
+    "city": "Amritsar",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      24.216287503791815,
+      78.82196522486328
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "ocnh"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "LPSG",
+    "name": "Gwalior OB Station",
+    "city": "Gwalior",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      16.54327463434102,
+      80.86053462092322
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "lpsg"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "ZOR",
+    "name": "Kalyan-Dombivli DM Station",
+    "city": "Kalyan-Dombivli",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      16.64926630852431,
+      81.86826785383256
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "zor"
+    ],
+    "featured": true,
+    "popularity": 78
+  },
+  {
+    "code": "OPFR",
+    "name": "Bangalore AB Station",
+    "city": "Bangalore",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      24.85435377037581,
+      74.32787375058221
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "opfr"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "YRNH",
+    "name": "Gwalior IP Station",
+    "city": "Gwalior",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      20.574445219816468,
+      73.74279676107756
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "yrnh"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "PBSB",
+    "name": "Gwalior NO Station",
+    "city": "Gwalior",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      21.49116124419364,
+      80.901719771077
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "pbsb"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "IXQZ",
+    "name": "Aurangabad KP Station",
+    "city": "Aurangabad",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      15.954500603081478,
+      80.58513627160643
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "ixqz"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "JERJ",
+    "name": "Nagpur BF Station",
+    "city": "Nagpur",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      17.59570512167388,
+      73.14747559627779
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "jerj"
+    ],
+    "featured": true,
+    "popularity": 88
+  },
+  {
+    "code": "MNIF",
+    "name": "Thane TD Station",
+    "city": "Thane",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      15.037551221303088,
+      76.80801616655924
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "mnif"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "NCDT",
+    "name": "Nagpur VM Station",
+    "city": "Nagpur",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      21.84324930422531,
+      79.64752399168228
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "ncdt"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "IXX",
+    "name": "Ahmedabad LZ Station",
+    "city": "Ahmedabad",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      19.964784468604755,
+      79.39218485112205
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "ixx"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "IAG",
+    "name": "Dhanbad TM Station",
+    "city": "Dhanbad",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      20.62496729489169,
+      73.67084785938101
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "iag"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "ARJ",
+    "name": "Rajkot JJ Station",
+    "city": "Rajkot",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      21.57999925949163,
+      80.40166970301735
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "arj"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "LUIT",
+    "name": "Surat KZ Station",
+    "city": "Surat",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      18.074206945274163,
+      74.71028542577646
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "luit"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "MMB",
+    "name": "Patna SM Station",
+    "city": "Patna",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      21.41472926633135,
+      73.35353967814106
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "mmb"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "UYW",
+    "name": "Srinagar RF Station",
+    "city": "Srinagar",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      19.723134252172926,
+      81.60908481337285
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "uyw"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "VYV",
+    "name": "Rajkot BP Station",
+    "city": "Rajkot",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      18.56623534796355,
+      79.89357421205145
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "vyv"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "CDFJ",
+    "name": "Ranchi ZB Station",
+    "city": "Ranchi",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      22.48766391513892,
+      73.58306292127415
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "cdfj"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "TBWZ",
+    "name": "Ghaziabad FF Station",
+    "city": "Ghaziabad",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      23.207493383149995,
+      75.96694281046446
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "tbwz"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "EAWV",
+    "name": "Surat EX Station",
+    "city": "Surat",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      15.568116637542712,
+      74.89931882659069
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "eawv"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "TIEL",
+    "name": "Vasai-Virar PU Station",
+    "city": "Vasai-Virar",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      17.669415058699602,
+      78.26747572294312
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "tiel"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "LUET",
+    "name": "Patna TR Station",
+    "city": "Patna",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      22.377015772898517,
+      81.69261165899218
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "luet"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "PLTC",
+    "name": "Kalyan-Dombivli VO Station",
+    "city": "Kalyan-Dombivli",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      23.920039086321232,
+      76.88217442221685
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "pltc"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "FFYK",
+    "name": "Kolkata WR Station",
+    "city": "Kolkata",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      24.37123230694995,
+      77.30275641137041
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "ffyk"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "OUKW",
+    "name": "Ghaziabad YV Station",
+    "city": "Ghaziabad",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      18.215023889448403,
+      79.95399391989454
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "oukw"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "VBPT",
+    "name": "Vadodara WB Station",
+    "city": "Vadodara",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      15.061782092877658,
+      73.62169383551678
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "vbpt"
+    ],
+    "featured": true,
+    "popularity": 88
+  },
+  {
+    "code": "AFB",
+    "name": "Agra ZS Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      22.186488875041277,
+      73.07588681118726
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "afb"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "PUU",
+    "name": "Nashik SC Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      18.83375665486166,
+      77.48174480742465
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "puu"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "PMGF",
+    "name": "Kolkata FR Station",
+    "city": "Kolkata",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      16.235934913150636,
+      74.63090568161815
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "pmgf"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "WFC",
+    "name": "Kolkata OD Station",
+    "city": "Kolkata",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      17.153780129557795,
+      74.71991312233227
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "wfc"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "UNQV",
+    "name": "Nagpur YH Station",
+    "city": "Nagpur",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      23.963073361110972,
+      74.89830374001711
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "unqv"
+    ],
+    "featured": true,
+    "popularity": 74
+  },
+  {
+    "code": "RVO",
+    "name": "Ranchi XL Station",
+    "city": "Ranchi",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      21.358102950721246,
+      74.71037321426554
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "rvo"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "RBG",
+    "name": "Vasai-Virar AP Station",
+    "city": "Vasai-Virar",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      17.600749770026137,
+      76.41764393579959
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "rbg"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "UFGD",
+    "name": "Vadodara KU Station",
+    "city": "Vadodara",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      19.858654460715428,
+      79.3209875523168
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "ufgd"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "NRUA",
+    "name": "Ahmedabad NM Station",
+    "city": "Ahmedabad",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      18.177568185710353,
+      78.91255373401609
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "nrua"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "UTHC",
+    "name": "Gwalior TU Station",
+    "city": "Gwalior",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      22.981550524386606,
+      82.98117313636249
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "uthc"
+    ],
+    "featured": true,
+    "popularity": 88
+  },
+  {
+    "code": "VELP",
+    "name": "Nagpur LQ Station",
+    "city": "Nagpur",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      16.679550401667008,
+      73.35127807737952
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "velp"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "XIA",
+    "name": "Dhanbad UD Station",
+    "city": "Dhanbad",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      18.391093591056908,
+      78.30630114823987
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "xia"
+    ],
+    "featured": true,
+    "popularity": 74
+  },
+  {
+    "code": "LVS",
+    "name": "Chennai BV Station",
+    "city": "Chennai",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      20.464466203580105,
+      73.6209548082668
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "lvs"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "PXCS",
+    "name": "Dhanbad ZG Station",
+    "city": "Dhanbad",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      23.664612003490863,
+      81.59659758512763
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "pxcs"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "YBXZ",
+    "name": "Amritsar UD Station",
+    "city": "Amritsar",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      22.3520738921236,
+      82.09811420974938
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "ybxz"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "BJWI",
+    "name": "Jabalpur BF Station",
+    "city": "Jabalpur",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      21.028598382042663,
+      73.4498682999872
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "bjwi"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "ATNM",
+    "name": "Surat HO Station",
+    "city": "Surat",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      16.054567523537436,
+      74.15595830427296
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "atnm"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "JLT",
+    "name": "Vasai-Virar HK Station",
+    "city": "Vasai-Virar",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      16.38384297277907,
+      76.96624753217031
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "jlt"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "JDK",
+    "name": "Kanpur TP Station",
+    "city": "Kanpur",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      19.289881510788724,
+      76.0357607789234
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "jdk"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "ZVYH",
+    "name": "Lucknow LQ Station",
+    "city": "Lucknow",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      24.452616305748872,
+      73.3708445058497
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "zvyh"
+    ],
+    "featured": true,
+    "popularity": 88
+  },
+  {
+    "code": "JYPO",
+    "name": "Dhanbad NI Station",
+    "city": "Dhanbad",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      22.21910818692415,
+      78.84141148869008
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "jypo"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "IPUP",
+    "name": "Bhopal WQ Station",
+    "city": "Bhopal",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      24.13682651914226,
+      77.08335726583823
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "ipup"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "YWLF",
+    "name": "Ahmedabad XO Station",
+    "city": "Ahmedabad",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      17.528586178437017,
+      79.02576715556825
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "ywlf"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "ASF",
+    "name": "Howrah TF Station",
+    "city": "Howrah",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      15.98825683129407,
+      74.32634638035886
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "asf"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "CDD",
+    "name": "Navi Mumbai FW Station",
+    "city": "Navi Mumbai",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      22.856446583153016,
+      82.0390409919226
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "cdd"
+    ],
+    "featured": true,
+    "popularity": 78
+  },
+  {
+    "code": "UBUL",
+    "name": "Bangalore JS Station",
+    "city": "Bangalore",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      23.48629180188835,
+      78.06305541688187
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "ubul"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "ZYZ",
+    "name": "Ahmedabad MS Station",
+    "city": "Ahmedabad",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      22.40057670342,
+      80.23339049490235
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "zyz"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "VQC",
+    "name": "Bangalore QH Station",
+    "city": "Bangalore",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      24.355526569357334,
+      73.88563540747938
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "vqc"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "RJE",
+    "name": "Pune ST Station",
+    "city": "Pune",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      18.56105312520079,
+      76.59873324993822
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "rje"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "LRP",
+    "name": "Pimpri-Chinchwad AK Station",
+    "city": "Pimpri-Chinchwad",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      15.659848363091857,
+      78.35989648690287
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "lrp"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "EBYA",
+    "name": "Kolkata PL Station",
+    "city": "Kolkata",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      21.203833575718186,
+      73.92262112328045
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "ebya"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "ZHY",
+    "name": "Surat YN Station",
+    "city": "Surat",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      19.932827899954056,
+      74.9829753226764
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "zhy"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "YES",
+    "name": "Navi Mumbai OR Station",
+    "city": "Navi Mumbai",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      19.752907009450578,
+      79.15084329442767
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "yes"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "XGZF",
+    "name": "Kolkata CS Station",
+    "city": "Kolkata",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      16.748514996265214,
+      74.58770701458002
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "xgzf"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "TUSO",
+    "name": "Pimpri-Chinchwad KS Station",
+    "city": "Pimpri-Chinchwad",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      20.638706270606892,
+      77.18973622292242
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "tuso"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "GLWC",
+    "name": "Howrah ZZ Station",
+    "city": "Howrah",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      18.351798972850887,
+      77.5852783971753
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "glwc"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "HWW",
+    "name": "Vadodara EJ Station",
+    "city": "Vadodara",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      24.229221180635093,
+      76.72456414053097
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "hww"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "PNC",
+    "name": "Allahabad BY Station",
+    "city": "Allahabad",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      24.74335106465809,
+      79.84257399330778
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "pnc"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "BIV",
+    "name": "Allahabad RR Station",
+    "city": "Allahabad",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      22.63162641517369,
+      81.42970403646186
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "biv"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "INKU",
+    "name": "Dhanbad FU Station",
+    "city": "Dhanbad",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      21.8470861878869,
+      80.66095422619422
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "inku"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "KHDF",
+    "name": "Allahabad TB Station",
+    "city": "Allahabad",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      24.7022537772785,
+      73.98268304615345
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "khdf"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "KSH",
+    "name": "Nashik BF Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      15.63208770300826,
+      77.87412912926003
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "ksh"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "YEGT",
+    "name": "Hyderabad TZ Station",
+    "city": "Hyderabad",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      22.225207225781425,
+      73.0059591333609
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "yegt"
+    ],
+    "featured": true,
+    "popularity": 78
+  },
+  {
+    "code": "QQB",
+    "name": "Howrah DH Station",
+    "city": "Howrah",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      24.7231544292171,
+      82.87477615778467
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "qqb"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "GIK",
+    "name": "Ranchi UI Station",
+    "city": "Ranchi",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      22.243939183410628,
+      78.47283812094156
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "gik"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "LWJ",
+    "name": "Hyderabad IF Station",
+    "city": "Hyderabad",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      17.455741836256678,
+      79.23088376338679
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "lwj"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "CLDN",
+    "name": "Patna EK Station",
+    "city": "Patna",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      22.03645013507037,
+      75.26695939998868
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "cldn"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "KMI",
+    "name": "Patna KG Station",
+    "city": "Patna",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      23.37607718800104,
+      81.91171805217661
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "kmi"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "LWAN",
+    "name": "Kanpur PB Station",
+    "city": "Kanpur",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      22.180471790954492,
+      82.52499475191922
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "lwan"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "KCGG",
+    "name": "Mumbai GD Station",
+    "city": "Mumbai",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      18.285614028238886,
+      74.49644470388012
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "kcgg"
+    ],
+    "featured": true,
+    "popularity": 78
+  },
+  {
+    "code": "OZB",
+    "name": "Nashik GM Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      22.61681085989192,
+      77.60448029602524
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "ozb"
+    ],
+    "featured": true,
+    "popularity": 78
+  },
+  {
+    "code": "UMX",
+    "name": "Ghaziabad OQ Station",
+    "city": "Ghaziabad",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      17.290822251070864,
+      74.76888264183646
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "umx"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "WGFF",
+    "name": "Chennai PU Station",
+    "city": "Chennai",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      15.433476632396623,
+      77.83922564776333
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "wgff"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "FAES",
+    "name": "Mumbai VN Station",
+    "city": "Mumbai",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      23.685671018330048,
+      73.16110592591744
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "faes"
+    ],
+    "featured": true,
+    "popularity": 74
+  },
+  {
+    "code": "NFW",
+    "name": "Ghaziabad VH Station",
+    "city": "Ghaziabad",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      17.275874626690605,
+      79.85412872142153
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "nfw"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "CVD",
+    "name": "Howrah QI Station",
+    "city": "Howrah",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      18.398729233723177,
+      74.60042137760989
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "cvd"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "MUP",
+    "name": "Howrah AC Station",
+    "city": "Howrah",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      15.759568008826907,
+      75.2209727607131
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "mup"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "EMI",
+    "name": "Agra SC Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      18.110814208703243,
+      76.68473448482112
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "emi"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "XSBT",
+    "name": "Jaipur WZ Station",
+    "city": "Jaipur",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      19.26036001261955,
+      78.33853225423725
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "xsbt"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "WVC",
+    "name": "Faridabad YY Station",
+    "city": "Faridabad",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      23.334977386556503,
+      74.59033306726207
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "wvc"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "RBIJ",
+    "name": "Ghaziabad TJ Station",
+    "city": "Ghaziabad",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      18.070070106583238,
+      76.14407765025324
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "rbij"
+    ],
+    "featured": true,
+    "popularity": 88
+  },
+  {
+    "code": "EQOX",
+    "name": "Mumbai XA Station",
+    "city": "Mumbai",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      24.28788039306684,
+      74.88089006783436
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "eqox"
+    ],
+    "featured": true,
+    "popularity": 78
+  },
+  {
+    "code": "HOW",
+    "name": "Bangalore YS Station",
+    "city": "Bangalore",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      19.957648862652746,
+      82.04063713508394
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "how"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "OFBA",
+    "name": "Ludhiana PN Station",
+    "city": "Ludhiana",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      21.032182799406204,
+      73.4454925339284
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "ofba"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "DFM",
+    "name": "Pune RJ Station",
+    "city": "Pune",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      17.75218606826837,
+      80.84437724913624
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "dfm"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "OOB",
+    "name": "Thane LG Station",
+    "city": "Thane",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      19.670427904046363,
+      77.54790789975966
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "oob"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "DAE",
+    "name": "Ludhiana QI Station",
+    "city": "Ludhiana",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      16.490584761343207,
+      77.86086016599282
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "dae"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "RZDI",
+    "name": "Pune SA Station",
+    "city": "Pune",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      17.456545184887467,
+      74.96992430111973
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "rzdi"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "QFSB",
+    "name": "Jabalpur IS Station",
+    "city": "Jabalpur",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      15.543956052825802,
+      76.64574851171928
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "qfsb"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "KSM",
+    "name": "Indore EY Station",
+    "city": "Indore",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      24.976388816994564,
+      82.95652861346603
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "ksm"
+    ],
+    "featured": true,
+    "popularity": 74
+  },
+  {
+    "code": "WNS",
+    "name": "Visakhapatnam UF Station",
+    "city": "Visakhapatnam",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      15.211078160411727,
+      74.15507255771718
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "wns"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "LYK",
+    "name": "Thane IS Station",
+    "city": "Thane",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      16.88554209978853,
+      82.62594996626369
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "lyk"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "FFMB",
+    "name": "Pune EE Station",
+    "city": "Pune",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      19.099504610911374,
+      77.48459024209816
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "ffmb"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "YRP",
+    "name": "Rajkot DQ Station",
+    "city": "Rajkot",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      16.282949355849965,
+      75.42367916526699
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "yrp"
+    ],
+    "featured": true,
+    "popularity": 74
+  },
+  {
+    "code": "NRN",
+    "name": "Agra PD Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      16.907770926610514,
+      78.30356597885353
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "nrn"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "WWGY",
+    "name": "Nashik PB Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      19.30345688646586,
+      80.01108445276442
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "wwgy"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "SXYM",
+    "name": "Bhopal JA Station",
+    "city": "Bhopal",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      24.9486476515139,
+      79.27031938395193
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "sxym"
+    ],
+    "featured": true,
+    "popularity": 74
+  },
+  {
+    "code": "KFIW",
+    "name": "Meerut PL Station",
+    "city": "Meerut",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      16.509584026098025,
+      77.1054663148427
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "kfiw"
+    ],
+    "featured": true,
+    "popularity": 88
+  },
+  {
+    "code": "EYKF",
+    "name": "Rajkot VJ Station",
+    "city": "Rajkot",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      16.767067788686667,
+      82.92132220265222
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "eykf"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "OZA",
+    "name": "Vadodara JK Station",
+    "city": "Vadodara",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      23.66190689757035,
+      82.17586999519966
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "oza"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "ZMH",
+    "name": "Surat HZ Station",
+    "city": "Surat",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      24.81681969105906,
+      76.21364469928619
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "zmh"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "NOL",
+    "name": "Allahabad VV Station",
+    "city": "Allahabad",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      19.27308012572616,
+      74.33812856092415
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "nol"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "IYU",
+    "name": "Rajkot VW Station",
+    "city": "Rajkot",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      22.0003741859117,
+      81.30176287425341
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "iyu"
+    ],
+    "featured": true,
+    "popularity": 74
+  },
+  {
+    "code": "JKBM",
+    "name": "Nashik TK Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      16.79199915911109,
+      73.16834403600205
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "jkbm"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "EYU",
+    "name": "Mumbai GZ Station",
+    "city": "Mumbai",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      18.684875931864582,
+      73.79719555743763
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "eyu"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "TUD",
+    "name": "Kolkata ER Station",
+    "city": "Kolkata",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      15.609433236149616,
+      79.1613614194638
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "tud"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "EYO",
+    "name": "Ludhiana WW Station",
+    "city": "Ludhiana",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      19.808636329860136,
+      79.29271718106524
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "eyo"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "SNG",
+    "name": "Bangalore VZ Station",
+    "city": "Bangalore",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      18.220486953760677,
+      81.11515385279888
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "sng"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "XFV",
+    "name": "Rajkot LS Station",
+    "city": "Rajkot",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      23.20301746809438,
+      80.08100887129663
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "xfv"
+    ],
+    "featured": true,
+    "popularity": 88
+  },
+  {
+    "code": "VZL",
+    "name": "Nashik AF Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      23.913312885274898,
+      80.26597345843821
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "vzl"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "FYK",
+    "name": "Mumbai ND Station",
+    "city": "Mumbai",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      20.248648796143936,
+      76.89013525311826
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "fyk"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "ZOE",
+    "name": "Chennai VR Station",
+    "city": "Chennai",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      23.622449353556004,
+      78.07337915401861
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "zoe"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "BUIK",
+    "name": "Pimpri-Chinchwad US Station",
+    "city": "Pimpri-Chinchwad",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      21.02858281102739,
+      80.38533234132905
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "buik"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "WCX",
+    "name": "Delhi HZ Station",
+    "city": "Delhi",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      24.95721496514425,
+      82.18456239615662
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "wcx"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "QGQ",
+    "name": "Bhopal OJ Station",
+    "city": "Bhopal",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      22.71897071900119,
+      79.50544409725518
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "qgq"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "YMVJ",
+    "name": "Howrah RZ Station",
+    "city": "Howrah",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      18.603085312054322,
+      76.3274694356301
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "ymvj"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "HUG",
+    "name": "Pune EQ Station",
+    "city": "Pune",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      18.230201761681847,
+      74.23074425535643
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "hug"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "OKJA",
+    "name": "Ranchi RY Station",
+    "city": "Ranchi",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      24.178424407111613,
+      80.95052684418596
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "okja"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "TLJ",
+    "name": "Varanasi WV Station",
+    "city": "Varanasi",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      18.02477949589059,
+      81.01516760224746
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "tlj"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "BNK",
+    "name": "Chennai VX Station",
+    "city": "Chennai",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      18.804265082700557,
+      80.0965630513818
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "bnk"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "HOCQ",
+    "name": "Mumbai UA Station",
+    "city": "Mumbai",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      23.43500261538432,
+      73.98656426530637
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "hocq"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "CACV",
+    "name": "Rajkot SN Station",
+    "city": "Rajkot",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      15.116694107110172,
+      78.35957463563558
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "cacv"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "NMM",
+    "name": "Nashik ES Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      21.42772894373433,
+      76.54645158193343
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "nmm"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "LKIT",
+    "name": "Kanpur LG Station",
+    "city": "Kanpur",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      16.76263132243528,
+      80.15735417955497
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "lkit"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "TPPN",
+    "name": "Vasai-Virar CF Station",
+    "city": "Vasai-Virar",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      19.672929605953296,
+      78.63093169770286
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "tppn"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "UWQJ",
+    "name": "Surat VE Station",
+    "city": "Surat",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      19.82892880385826,
+      76.28817180521573
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "uwqj"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "ORZ",
+    "name": "Jabalpur XE Station",
+    "city": "Jabalpur",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      22.867040872242026,
+      78.90060535843568
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "orz"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "UDNR",
+    "name": "Patna MQ Station",
+    "city": "Patna",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      16.232777142556333,
+      73.18988584819117
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "udnr"
+    ],
+    "featured": true,
+    "popularity": 88
+  },
+  {
+    "code": "DVAY",
+    "name": "Rajkot GY Station",
+    "city": "Rajkot",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      17.78987181253665,
+      82.29078460522193
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "dvay"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "RSDK",
+    "name": "Bhopal TI Station",
+    "city": "Bhopal",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      15.36821214950566,
+      77.22696187479829
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "rsdk"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "EUXE",
+    "name": "Bangalore TU Station",
+    "city": "Bangalore",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      19.180695749843498,
+      74.3352134072123
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "euxe"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "OQK",
+    "name": "Ludhiana RT Station",
+    "city": "Ludhiana",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      19.867118484147696,
+      76.16519554584318
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "oqk"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "WFHH",
+    "name": "Kalyan-Dombivli JY Station",
+    "city": "Kalyan-Dombivli",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      18.795830206090766,
+      75.2412465614255
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "wfhh"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "BUB",
+    "name": "Kalyan-Dombivli VN Station",
+    "city": "Kalyan-Dombivli",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      22.39544669855299,
+      78.63455494930912
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "bub"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "WVBK",
+    "name": "Nashik SB Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      18.03671464977539,
+      75.37441398027185
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "wvbk"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "DXI",
+    "name": "Varanasi KY Station",
+    "city": "Varanasi",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      21.707477029558518,
+      76.77754702674726
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "dxi"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "FUDN",
+    "name": "Kolkata RT Station",
+    "city": "Kolkata",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      23.41704936696971,
+      75.98188006727815
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "fudn"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "NBKA",
+    "name": "Patna LW Station",
+    "city": "Patna",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      15.0337357741168,
+      75.69891027244581
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "nbka"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "UZO",
+    "name": "Srinagar MY Station",
+    "city": "Srinagar",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      21.317271285881567,
+      73.41966539750203
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "uzo"
+    ],
+    "featured": true,
+    "popularity": 78
+  },
+  {
+    "code": "GLTX",
+    "name": "Pune YI Station",
+    "city": "Pune",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      21.161677212836164,
+      77.11052615602783
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "gltx"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "HBN",
+    "name": "Chennai FV Station",
+    "city": "Chennai",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      20.125957960328158,
+      74.45688034240237
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "hbn"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "MZI",
+    "name": "Hyderabad JS Station",
+    "city": "Hyderabad",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      23.704494400490496,
+      75.21981009837096
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "mzi"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "VRHH",
+    "name": "Ahmedabad YW Station",
+    "city": "Ahmedabad",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      15.587882865612247,
+      75.4897372882472
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "vrhh"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "SPY",
+    "name": "Faridabad TQ Station",
+    "city": "Faridabad",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      24.53405326462513,
+      80.61080495045988
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "spy"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "CJTG",
+    "name": "Patna UJ Station",
+    "city": "Patna",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      15.306842380106787,
+      77.13261440562025
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "cjtg"
+    ],
+    "featured": true,
+    "popularity": 74
+  },
+  {
+    "code": "XMQE",
+    "name": "Dhanbad KV Station",
+    "city": "Dhanbad",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      16.19459017903015,
+      82.52536342300955
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "xmqe"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "VRE",
+    "name": "Ludhiana GV Station",
+    "city": "Ludhiana",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      22.032645279810396,
+      73.20320015991496
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "vre"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "VGN",
+    "name": "Ranchi PR Station",
+    "city": "Ranchi",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      15.454339175287688,
+      79.77619734934973
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "vgn"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "PFG",
+    "name": "Amritsar HN Station",
+    "city": "Amritsar",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      19.45056567962805,
+      78.10111342499118
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "pfg"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "JDW",
+    "name": "Bhopal SQ Station",
+    "city": "Bhopal",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      18.03651105447601,
+      81.34513829890953
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "jdw"
+    ],
+    "featured": true,
+    "popularity": 78
+  },
+  {
+    "code": "MRZ",
+    "name": "Agra YJ Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      22.617364275047912,
+      73.04680999213876
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "mrz"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "AVLP",
+    "name": "Jabalpur GP Station",
+    "city": "Jabalpur",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      18.366058751630387,
+      81.164712169173
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "avlp"
+    ],
+    "featured": true,
+    "popularity": 78
+  },
+  {
+    "code": "HMVR",
+    "name": "Kanpur XU Station",
+    "city": "Kanpur",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      15.358230380681983,
+      73.20893894102043
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "hmvr"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "VGF",
+    "name": "Ranchi UA Station",
+    "city": "Ranchi",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      24.76316878766829,
+      74.33032406137107
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "vgf"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "JLSF",
+    "name": "Lucknow NO Station",
+    "city": "Lucknow",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      21.481070744670234,
+      80.13344577717885
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "jlsf"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "CLZ",
+    "name": "Agra QC Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      22.797268608987807,
+      79.78042562116173
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "clz"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "ABZS",
+    "name": "Srinagar RG Station",
+    "city": "Srinagar",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      20.6870070417767,
+      79.7488654645274
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "abzs"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "MXJ",
+    "name": "Agra NE Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      23.6896549336332,
+      78.82521243603423
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "mxj"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "MAY",
+    "name": "Bangalore RB Station",
+    "city": "Bangalore",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      16.215936667304206,
+      81.6219874438825
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "may"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "QHG",
+    "name": "Allahabad KS Station",
+    "city": "Allahabad",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      19.702010407175365,
+      74.64133393459606
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "qhg"
+    ],
+    "featured": true,
+    "popularity": 78
+  },
+  {
+    "code": "PKDL",
+    "name": "Faridabad RW Station",
+    "city": "Faridabad",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      24.55039964588572,
+      74.79481873597425
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "pkdl"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "XKL",
+    "name": "Srinagar SJ Station",
+    "city": "Srinagar",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      20.070834888712383,
+      75.78701869103044
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "xkl"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "DPW",
+    "name": "Patna IY Station",
+    "city": "Patna",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      24.11910750852859,
+      73.90879822861412
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "dpw"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "XII",
+    "name": "Allahabad QM Station",
+    "city": "Allahabad",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      21.96164695543435,
+      73.12478802046216
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "xii"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "IWE",
+    "name": "Ghaziabad ZE Station",
+    "city": "Ghaziabad",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      15.861489181150016,
+      75.05485773334443
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "iwe"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "THIX",
+    "name": "Dhanbad JV Station",
+    "city": "Dhanbad",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      17.16838665251759,
+      80.43309724712543
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "thix"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "DFN",
+    "name": "Patna YR Station",
+    "city": "Patna",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      16.20707814745087,
+      79.94066117304621
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "dfn"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "RCP",
+    "name": "Agra TV Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      20.363859103062836,
+      81.2179500365595
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "rcp"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "OFGC",
+    "name": "Lucknow CM Station",
+    "city": "Lucknow",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      19.931066277163744,
+      74.08590046168584
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "ofgc"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "UJXL",
+    "name": "Ludhiana PV Station",
+    "city": "Ludhiana",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      23.873278629580515,
+      75.29686077583797
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "ujxl"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "AYF",
+    "name": "Nagpur JG Station",
+    "city": "Nagpur",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      19.313528367473698,
+      74.23987793650909
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "ayf"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "HNN",
+    "name": "Ludhiana QC Station",
+    "city": "Ludhiana",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      19.130905058818566,
+      82.57560746615192
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "hnn"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "CKD",
+    "name": "Bangalore SY Station",
+    "city": "Bangalore",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      23.59184534159946,
+      77.54637500829052
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "ckd"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "VVI",
+    "name": "Srinagar SN Station",
+    "city": "Srinagar",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      21.469708672933205,
+      78.1093327739525
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "vvi"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "OVI",
+    "name": "Bangalore BW Station",
+    "city": "Bangalore",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      23.24528088561197,
+      77.05530612537017
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "ovi"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "VCX",
+    "name": "Lucknow IP Station",
+    "city": "Lucknow",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      17.273590660386358,
+      78.27656562112982
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "vcx"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "XLE",
+    "name": "Kanpur ES Station",
+    "city": "Kanpur",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      16.744669735782747,
+      77.34581379728154
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "xle"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "OXJH",
+    "name": "Kanpur HT Station",
+    "city": "Kanpur",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      18.861901414892706,
+      82.60150241279466
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "oxjh"
+    ],
+    "featured": true,
+    "popularity": 74
+  },
+  {
+    "code": "HTFL",
+    "name": "Ranchi LB Station",
+    "city": "Ranchi",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      17.29721317268136,
+      75.30841427241262
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "htfl"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "QJL",
+    "name": "Bangalore AV Station",
+    "city": "Bangalore",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      16.370694404576472,
+      75.17348716579086
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "qjl"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "BWZ",
+    "name": "Surat TO Station",
+    "city": "Surat",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      18.908629919973162,
+      79.93571964620897
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "bwz"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "SXO",
+    "name": "Agra OR Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      22.189617266578026,
+      74.18108347845839
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "sxo"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "LMOZ",
+    "name": "Varanasi QJ Station",
+    "city": "Varanasi",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      24.91066683700839,
+      76.28512179794248
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "lmoz"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "SFSH",
+    "name": "Srinagar QQ Station",
+    "city": "Srinagar",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      18.03864164679531,
+      82.05721079662075
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "sfsh"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "VSMW",
+    "name": "Surat SI Station",
+    "city": "Surat",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      17.841688947758133,
+      80.68610821627162
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "vsmw"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "GYU",
+    "name": "Pimpri-Chinchwad AA Station",
+    "city": "Pimpri-Chinchwad",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      16.304981691228086,
+      79.01135776161173
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "gyu"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "BQP",
+    "name": "Ludhiana PV Station",
+    "city": "Ludhiana",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      15.951527400784766,
+      79.94029976001156
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "bqp"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "LAH",
+    "name": "Patna RI Station",
+    "city": "Patna",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      23.778572716917648,
+      76.82174816726105
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "lah"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "WBNB",
+    "name": "Chennai OA Station",
+    "city": "Chennai",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      21.1141885164919,
+      73.28374681141531
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "wbnb"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "BSZO",
+    "name": "Kolkata MI Station",
+    "city": "Kolkata",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      21.177164333013472,
+      74.27329522556838
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "bszo"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "FWXH",
+    "name": "Surat PM Station",
+    "city": "Surat",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      18.48675694621566,
+      82.65715632987258
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "fwxh"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "JIL",
+    "name": "Kalyan-Dombivli RF Station",
+    "city": "Kalyan-Dombivli",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      15.366447227075408,
+      75.18897371343743
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "jil"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "QXR",
+    "name": "Kolkata EF Station",
+    "city": "Kolkata",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      24.626137161062722,
+      82.48191744142419
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "qxr"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "HOS",
+    "name": "Jabalpur TM Station",
+    "city": "Jabalpur",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      15.107651257801653,
+      80.90938598809879
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "hos"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "HAV",
+    "name": "Gwalior CN Station",
+    "city": "Gwalior",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      20.710701387584763,
+      75.40373276913951
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "hav"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "UUS",
+    "name": "Aurangabad CG Station",
+    "city": "Aurangabad",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      18.596521137521705,
+      73.06074887871483
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "uus"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "KHQB",
+    "name": "Hyderabad IF Station",
+    "city": "Hyderabad",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      19.641638878114975,
+      77.96323308280827
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "khqb"
+    ],
+    "featured": true,
+    "popularity": 74
+  },
+  {
+    "code": "ZJYZ",
+    "name": "Nagpur AP Station",
+    "city": "Nagpur",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      21.929392223919915,
+      79.25792710749668
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "zjyz"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "IHST",
+    "name": "Kolkata BQ Station",
+    "city": "Kolkata",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      15.208940564391453,
+      76.27719566045862
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "ihst"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "CGXJ",
+    "name": "Patna JT Station",
+    "city": "Patna",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      15.195443292189923,
+      79.64584949748479
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "cgxj"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "TFT",
+    "name": "Bhopal BW Station",
+    "city": "Bhopal",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      22.50325703335745,
+      81.16798597005203
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "tft"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "UCCJ",
+    "name": "Bhopal GY Station",
+    "city": "Bhopal",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      23.762382534238107,
+      73.01581887367925
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "uccj"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "CVIJ",
+    "name": "Pimpri-Chinchwad EW Station",
+    "city": "Pimpri-Chinchwad",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      16.054699615552327,
+      80.10036455353352
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "cvij"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "RLAY",
+    "name": "Lucknow NW Station",
+    "city": "Lucknow",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      16.544494767910585,
+      74.2241457531404
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "rlay"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "SUGC",
+    "name": "Chennai NY Station",
+    "city": "Chennai",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      23.64088814894463,
+      82.32102950470703
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "sugc"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "XVVU",
+    "name": "Indore LC Station",
+    "city": "Indore",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      19.27634749400463,
+      80.50601006838801
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "xvvu"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "SMF",
+    "name": "Hyderabad JL Station",
+    "city": "Hyderabad",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      20.92230528728308,
+      81.7232022461944
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "smf"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "LZSJ",
+    "name": "Kanpur HV Station",
+    "city": "Kanpur",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      19.963880987795118,
+      73.95779762826217
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "lzsj"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "KINJ",
+    "name": "Pune DL Station",
+    "city": "Pune",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      22.4913846842598,
+      77.0730165678489
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "kinj"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "YJE",
+    "name": "Ranchi AP Station",
+    "city": "Ranchi",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      21.562232043813623,
+      80.87687708788796
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "yje"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "CKVB",
+    "name": "Hyderabad VX Station",
+    "city": "Hyderabad",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      22.1056102701365,
+      82.22319161470907
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "ckvb"
+    ],
+    "featured": true,
+    "popularity": 88
+  },
+  {
+    "code": "XLVW",
+    "name": "Faridabad CU Station",
+    "city": "Faridabad",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      21.129148230215257,
+      79.32196944116434
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "xlvw"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "JMJ",
+    "name": "Amritsar KE Station",
+    "city": "Amritsar",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      19.153554827644943,
+      79.28973346836145
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "jmj"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "PSUJ",
+    "name": "Allahabad MG Station",
+    "city": "Allahabad",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      15.457889637313487,
+      76.65655040021055
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "psuj"
+    ],
+    "featured": true,
+    "popularity": 88
+  },
+  {
+    "code": "FDYY",
+    "name": "Bhopal LW Station",
+    "city": "Bhopal",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      22.678926642624127,
+      75.85630838681159
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "fdyy"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "NSW",
+    "name": "Meerut WT Station",
+    "city": "Meerut",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      16.987703279411726,
+      75.16591675904826
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "nsw"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "SIX",
+    "name": "Amritsar RF Station",
+    "city": "Amritsar",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      23.0184052469654,
+      80.00716891373295
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "six"
+    ],
+    "featured": true,
+    "popularity": 88
+  },
+  {
+    "code": "GOQ",
+    "name": "Kolkata NY Station",
+    "city": "Kolkata",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      19.522515734445832,
+      73.74577908315764
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "goq"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "ZTW",
+    "name": "Nashik PH Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      20.070408477111023,
+      81.0488877025746
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "ztw"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "OWDU",
+    "name": "Vadodara PM Station",
+    "city": "Vadodara",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      15.453614861726736,
+      75.1586989618606
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "owdu"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "YXE",
+    "name": "Dhanbad NC Station",
+    "city": "Dhanbad",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      20.768809601270778,
+      73.66423083056327
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "yxe"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "GNOW",
+    "name": "Nashik HM Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      19.280161022998055,
+      75.09191442604774
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "gnow"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "IXN",
+    "name": "Nashik DI Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      22.061640362632527,
+      82.30714719817838
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "ixn"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "MTY",
+    "name": "Bhopal FE Station",
+    "city": "Bhopal",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      22.03843042257928,
+      76.34477913012974
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "mty"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "AZZ",
+    "name": "Mumbai EF Station",
+    "city": "Mumbai",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      18.167645908385587,
+      74.7774806918392
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "azz"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "GKO",
+    "name": "Aurangabad WR Station",
+    "city": "Aurangabad",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      17.472681147654022,
+      76.68623224259741
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "gko"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "UWD",
+    "name": "Pune NQ Station",
+    "city": "Pune",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      16.02037066161087,
+      82.53147244440464
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "uwd"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "TTP",
+    "name": "Lucknow BC Station",
+    "city": "Lucknow",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      20.77312181184525,
+      75.0893129323978
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "ttp"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "LLQQ",
+    "name": "Ahmedabad DW Station",
+    "city": "Ahmedabad",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      18.34818536628944,
+      78.59013027611077
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "llqq"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "QLKV",
+    "name": "Ludhiana HC Station",
+    "city": "Ludhiana",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      24.635046882271677,
+      74.09485643815091
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "qlkv"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "QGX",
+    "name": "Agra BL Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      24.937308308541887,
+      77.49548887187493
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "qgx"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "WRD",
+    "name": "Kolkata GV Station",
+    "city": "Kolkata",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      15.60724055438825,
+      81.8869699274703
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "wrd"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "ZZGN",
+    "name": "Vadodara KF Station",
+    "city": "Vadodara",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      17.322188635966246,
+      77.7738305127644
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "zzgn"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "ZNNZ",
+    "name": "Meerut DE Station",
+    "city": "Meerut",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      17.354139401057875,
+      78.71063993069653
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "znnz"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "THOY",
+    "name": "Bhopal NP Station",
+    "city": "Bhopal",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      16.060637717948627,
+      81.79213703986363
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "thoy"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "IKY",
+    "name": "Kalyan-Dombivli XA Station",
+    "city": "Kalyan-Dombivli",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      21.66395931366605,
+      77.36144868243571
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "iky"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "APTU",
+    "name": "Nashik GE Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      20.494359261907032,
+      75.94232982979467
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "aptu"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "HDE",
+    "name": "Bangalore AR Station",
+    "city": "Bangalore",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      24.15964630283365,
+      80.56825365694063
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "hde"
+    ],
+    "featured": true,
+    "popularity": 74
+  },
+  {
+    "code": "URXD",
+    "name": "Agra NO Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      17.540195593262446,
+      82.33936581077587
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "urxd"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "VFLD",
+    "name": "Ghaziabad FH Station",
+    "city": "Ghaziabad",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      20.40330080304532,
+      82.76922455581487
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "vfld"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "WAZ",
+    "name": "Pune NC Station",
+    "city": "Pune",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      21.501151199112805,
+      75.37310982730241
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "waz"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "JXGD",
+    "name": "Visakhapatnam BS Station",
+    "city": "Visakhapatnam",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      18.748993851905404,
+      74.27276180244695
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "jxgd"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "FKUL",
+    "name": "Navi Mumbai VQ Station",
+    "city": "Navi Mumbai",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      21.88028272761794,
+      77.029812219965
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "fkul"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "BNR",
+    "name": "Lucknow FR Station",
+    "city": "Lucknow",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      21.212073475210303,
+      74.19748753648932
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "bnr"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "GUG",
+    "name": "Chennai CM Station",
+    "city": "Chennai",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      16.20483263901138,
+      80.6298575329495
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "gug"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "TDM",
+    "name": "Nagpur HP Station",
+    "city": "Nagpur",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      23.427757170608494,
+      73.29426163330623
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "tdm"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "LDCW",
+    "name": "Indore IQ Station",
+    "city": "Indore",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      21.498583517711033,
+      82.6841736231305
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "ldcw"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "DXY",
+    "name": "Srinagar BD Station",
+    "city": "Srinagar",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      19.340028212845237,
+      76.64247892618376
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "dxy"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "IXIW",
+    "name": "Gwalior OS Station",
+    "city": "Gwalior",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      24.152172872370215,
+      75.2756869168085
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "ixiw"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "NUHZ",
+    "name": "Pune DM Station",
+    "city": "Pune",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      17.172198690770937,
+      78.43100670467254
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "nuhz"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "PCY",
+    "name": "Ghaziabad BK Station",
+    "city": "Ghaziabad",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      24.994585779869666,
+      79.3886081745233
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "pcy"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "PGYR",
+    "name": "Amritsar OV Station",
+    "city": "Amritsar",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      24.07977699809197,
+      75.56974629572849
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "pgyr"
+    ],
+    "featured": true,
+    "popularity": 88
+  },
+  {
+    "code": "IUBR",
+    "name": "Ludhiana ZV Station",
+    "city": "Ludhiana",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      23.61077255366466,
+      79.4677047492819
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "iubr"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "RDJ",
+    "name": "Allahabad UG Station",
+    "city": "Allahabad",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      21.896781057354787,
+      80.99339260019401
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "rdj"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "BTIO",
+    "name": "Howrah CI Station",
+    "city": "Howrah",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      16.437163873509824,
+      79.21229009459704
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "btio"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "IWF",
+    "name": "Howrah BB Station",
+    "city": "Howrah",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      22.977441282598296,
+      76.24498725568051
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "iwf"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "ZPR",
+    "name": "Surat JM Station",
+    "city": "Surat",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      22.355541078915913,
+      77.2554545736472
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "zpr"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "WCHD",
+    "name": "Vasai-Virar XT Station",
+    "city": "Vasai-Virar",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      24.040651037105306,
+      78.6909345735127
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "wchd"
+    ],
+    "featured": true,
+    "popularity": 78
+  },
+  {
+    "code": "YHD",
+    "name": "Agra XO Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      23.5047086471966,
+      82.64522102998933
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "yhd"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "AJEK",
+    "name": "Srinagar TD Station",
+    "city": "Srinagar",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      20.38544147027043,
+      78.51482089664012
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "ajek"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "UINM",
+    "name": "Agra KY Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      24.845121110076526,
+      79.10565812900292
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "uinm"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "BHH",
+    "name": "Bhopal ML Station",
+    "city": "Bhopal",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      18.174725469901997,
+      77.74503595570351
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "bhh"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "WQL",
+    "name": "Rajkot RU Station",
+    "city": "Rajkot",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      17.752641067026605,
+      80.00537777474233
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "wql"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "WSP",
+    "name": "Chennai XE Station",
+    "city": "Chennai",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      22.443651899859347,
+      82.44370403461035
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "wsp"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "LERD",
+    "name": "Srinagar XO Station",
+    "city": "Srinagar",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      17.49841051277423,
+      81.1831787756433
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "lerd"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "ISMJ",
+    "name": "Jabalpur SD Station",
+    "city": "Jabalpur",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      20.895021236250294,
+      77.0859704652579
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "ismj"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "RUKV",
+    "name": "Faridabad XM Station",
+    "city": "Faridabad",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      22.56544120172188,
+      78.06207581116998
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "rukv"
+    ],
+    "featured": true,
+    "popularity": 88
+  },
+  {
+    "code": "AHR",
+    "name": "Pimpri-Chinchwad AS Station",
+    "city": "Pimpri-Chinchwad",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      19.559057173756692,
+      77.33250845783233
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "ahr"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "CRR",
+    "name": "Kalyan-Dombivli EX Station",
+    "city": "Kalyan-Dombivli",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      22.464745455740907,
+      78.69080010829148
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "crr"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "IHJA",
+    "name": "Srinagar MV Station",
+    "city": "Srinagar",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      15.954717720924712,
+      75.48484215389018
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "ihja"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "ZSSA",
+    "name": "Ludhiana EI Station",
+    "city": "Ludhiana",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      23.9720434445374,
+      76.72162642999527
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "zssa"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "YSZM",
+    "name": "Thane FH Station",
+    "city": "Thane",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      20.32706007462047,
+      78.05737203724665
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "yszm"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "TSP",
+    "name": "Jabalpur MK Station",
+    "city": "Jabalpur",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      23.666603165147958,
+      81.96368523409413
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "tsp"
+    ],
+    "featured": true,
+    "popularity": 74
+  },
+  {
+    "code": "DDU",
+    "name": "Visakhapatnam AC Station",
+    "city": "Visakhapatnam",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      22.135581349765914,
+      82.80220745326918
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "ddu"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "TCTU",
+    "name": "Nashik GJ Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      18.375120264720163,
+      79.83125359832154
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "tctu"
+    ],
+    "featured": true,
+    "popularity": 74
+  },
+  {
+    "code": "KHKC",
+    "name": "Surat IQ Station",
+    "city": "Surat",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      19.627506157577194,
+      74.4814520145926
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "khkc"
+    ],
+    "featured": true,
+    "popularity": 88
+  },
+  {
+    "code": "RHG",
+    "name": "Kanpur CW Station",
+    "city": "Kanpur",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      17.004840139039185,
+      73.95113639059748
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "rhg"
+    ],
+    "featured": true,
+    "popularity": 78
+  },
+  {
+    "code": "EGO",
+    "name": "Meerut KY Station",
+    "city": "Meerut",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      15.763440491311929,
+      73.24877725574441
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "ego"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "SPTG",
+    "name": "Ahmedabad JS Station",
+    "city": "Ahmedabad",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      18.456142367002215,
+      81.41757202833006
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "sptg"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "XHIJ",
+    "name": "Ludhiana WV Station",
+    "city": "Ludhiana",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      19.024417239407633,
+      74.96463137086931
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "xhij"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "QCSY",
+    "name": "Thane WN Station",
+    "city": "Thane",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      24.689051325584195,
+      80.63008963905287
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "qcsy"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "IIC",
+    "name": "Mumbai MH Station",
+    "city": "Mumbai",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      17.589429488288264,
+      80.4318362620887
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "iic"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "DAZC",
+    "name": "Jaipur BS Station",
+    "city": "Jaipur",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      19.818079463723688,
+      74.31272680721347
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "dazc"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "CDV",
+    "name": "Agra OS Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      20.891033204602667,
+      82.31630200774231
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "cdv"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "GCV",
+    "name": "Jaipur JZ Station",
+    "city": "Jaipur",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      21.676698617860996,
+      80.67750323404174
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "gcv"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "FHZR",
+    "name": "Navi Mumbai AQ Station",
+    "city": "Navi Mumbai",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      24.37368094748159,
+      75.72440266163858
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "fhzr"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "LGOD",
+    "name": "Agra GM Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      16.09701866684515,
+      80.38941933540728
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "lgod"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "BKJ",
+    "name": "Pune IL Station",
+    "city": "Pune",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      17.173035659286043,
+      79.56978513806408
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "bkj"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "ILL",
+    "name": "Faridabad FS Station",
+    "city": "Faridabad",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      24.080373076035734,
+      78.73121444955683
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "ill"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "UBQ",
+    "name": "Meerut CT Station",
+    "city": "Meerut",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      16.061838564829294,
+      78.79412292057899
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "ubq"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "LBKN",
+    "name": "Kolkata VX Station",
+    "city": "Kolkata",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      19.03306414335873,
+      74.54447397094758
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "lbkn"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "GOZ",
+    "name": "Ghaziabad BJ Station",
+    "city": "Ghaziabad",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      21.1214700586166,
+      73.85774307975456
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "goz"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "VQTX",
+    "name": "Ranchi NH Station",
+    "city": "Ranchi",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      15.280917857907468,
+      76.49136939022968
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "vqtx"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "NDSH",
+    "name": "Varanasi NH Station",
+    "city": "Varanasi",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      20.90749070751142,
+      80.11343713592304
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "ndsh"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "AGOT",
+    "name": "Surat WB Station",
+    "city": "Surat",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      17.81149513066395,
+      77.30596641048042
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "agot"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "ZAZ",
+    "name": "Agra QT Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      20.500762499996892,
+      82.7803869190008
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "zaz"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "VRB",
+    "name": "Pimpri-Chinchwad HO Station",
+    "city": "Pimpri-Chinchwad",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      20.610552933299232,
+      73.76427987718675
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "vrb"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "KELB",
+    "name": "Agra BN Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      20.23920496014989,
+      79.08643973167221
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "kelb"
+    ],
+    "featured": true,
+    "popularity": 78
+  },
+  {
+    "code": "OUGK",
+    "name": "Dhanbad FB Station",
+    "city": "Dhanbad",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      22.16622878660628,
+      80.47089606725056
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "ougk"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "DXCJ",
+    "name": "Ludhiana DN Station",
+    "city": "Ludhiana",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      15.009540689505876,
+      80.02097474348206
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "dxcj"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "JLGW",
+    "name": "Rajkot LF Station",
+    "city": "Rajkot",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      16.178408829361263,
+      81.19711813696571
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "jlgw"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "VHTM",
+    "name": "Vasai-Virar CZ Station",
+    "city": "Vasai-Virar",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      23.431381808866178,
+      73.721402611623
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "vhtm"
+    ],
+    "featured": true,
+    "popularity": 78
+  },
+  {
+    "code": "OPR",
+    "name": "Bangalore VL Station",
+    "city": "Bangalore",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      21.92739800400787,
+      77.32381360261492
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "opr"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "VLNA",
+    "name": "Jabalpur FP Station",
+    "city": "Jabalpur",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      22.48368463289072,
+      79.25791740883112
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "vlna"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "EVJ",
+    "name": "Bangalore LX Station",
+    "city": "Bangalore",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      20.52525101879077,
+      78.91090684764072
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "evj"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "POYI",
+    "name": "Delhi HJ Station",
+    "city": "Delhi",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      23.953446577587137,
+      75.60495694224825
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "poyi"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "UUC",
+    "name": "Agra VD Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      18.783786334608966,
+      74.57449844751882
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "uuc"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "VMRB",
+    "name": "Nashik UC Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      15.339650464710935,
+      74.16995746913426
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "vmrb"
+    ],
+    "featured": true,
+    "popularity": 74
+  },
+  {
+    "code": "JCO",
+    "name": "Pimpri-Chinchwad BX Station",
+    "city": "Pimpri-Chinchwad",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      15.0434097163075,
+      82.84529934373404
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "jco"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "XZET",
+    "name": "Rajkot SV Station",
+    "city": "Rajkot",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      21.885060934114694,
+      77.26063777884157
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "xzet"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "JMV",
+    "name": "Kolkata KW Station",
+    "city": "Kolkata",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      15.675343753261906,
+      81.71581363942005
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "jmv"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "YWO",
+    "name": "Gwalior SU Station",
+    "city": "Gwalior",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      24.946240033812856,
+      73.21561513719058
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "ywo"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "SUV",
+    "name": "Vasai-Virar QL Station",
+    "city": "Vasai-Virar",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      20.16408683900555,
+      82.19958426317238
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "suv"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "ONLX",
+    "name": "Hyderabad HE Station",
+    "city": "Hyderabad",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      18.9711362304291,
+      79.4667511417713
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "onlx"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "TDTE",
+    "name": "Pimpri-Chinchwad RT Station",
+    "city": "Pimpri-Chinchwad",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      20.5420228183488,
+      73.22201902723148
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "tdte"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "ZRCB",
+    "name": "Allahabad HA Station",
+    "city": "Allahabad",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      21.292321854671933,
+      80.40053720901984
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "zrcb"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "RAEK",
+    "name": "Delhi QX Station",
+    "city": "Delhi",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      21.34566984767632,
+      78.05081629984699
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "raek"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "UHJ",
+    "name": "Faridabad UO Station",
+    "city": "Faridabad",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      15.088031812490279,
+      76.82286980638764
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "uhj"
+    ],
+    "featured": true,
+    "popularity": 88
+  },
+  {
+    "code": "ESI",
+    "name": "Ranchi FJ Station",
+    "city": "Ranchi",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      19.107697737401804,
+      75.95729245506759
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "esi"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "PPA",
+    "name": "Agra ZG Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      24.021233883150735,
+      81.81695586026021
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "ppa"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "EOZF",
+    "name": "Aurangabad TU Station",
+    "city": "Aurangabad",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      17.19774477804229,
+      75.02972059007385
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "eozf"
+    ],
+    "featured": true,
+    "popularity": 74
+  },
+  {
+    "code": "NSC",
+    "name": "Kanpur TA Station",
+    "city": "Kanpur",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      23.33897291127029,
+      75.30302962441947
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "nsc"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "UZY",
+    "name": "Indore KU Station",
+    "city": "Indore",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      19.28344748599263,
+      77.40465520780413
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "uzy"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "BANA",
+    "name": "Bangalore JA Station",
+    "city": "Bangalore",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      18.741486469083025,
+      82.31391921130403
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "bana"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "IWSQ",
+    "name": "Faridabad KZ Station",
+    "city": "Faridabad",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      21.404935430534902,
+      73.8568747838421
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "iwsq"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "QIV",
+    "name": "Kolkata ON Station",
+    "city": "Kolkata",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      18.520008110114944,
+      77.38317314354147
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "qiv"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "DVHB",
+    "name": "Vasai-Virar RD Station",
+    "city": "Vasai-Virar",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      24.59402857979306,
+      73.18709944666526
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "dvhb"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "VQAI",
+    "name": "Faridabad GA Station",
+    "city": "Faridabad",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      18.259521515256246,
+      81.79331255036274
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "vqai"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "RPZS",
+    "name": "Navi Mumbai OC Station",
+    "city": "Navi Mumbai",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      22.039107245324317,
+      79.45973398315043
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "rpzs"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "TLAF",
+    "name": "Lucknow GK Station",
+    "city": "Lucknow",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      19.903262183711263,
+      73.3468931690026
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "tlaf"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "BWO",
+    "name": "Pune MC Station",
+    "city": "Pune",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      23.291094823443085,
+      73.7841377061171
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "bwo"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "IIDH",
+    "name": "Lucknow FY Station",
+    "city": "Lucknow",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      18.236752584786508,
+      77.05388871358892
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "iidh"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "KPKM",
+    "name": "Lucknow PN Station",
+    "city": "Lucknow",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      18.19234217719546,
+      80.62311095649932
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "kpkm"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "WAD",
+    "name": "Bangalore RS Station",
+    "city": "Bangalore",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      22.088477771138713,
+      78.07122886683729
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "wad"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "LKS",
+    "name": "Pune BY Station",
+    "city": "Pune",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      15.922482020148642,
+      73.92548476025878
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "lks"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "SGVZ",
+    "name": "Kolkata EY Station",
+    "city": "Kolkata",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      22.352297600188344,
+      79.35757853117528
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "sgvz"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "HJA",
+    "name": "Gwalior PJ Station",
+    "city": "Gwalior",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      20.325233337401443,
+      82.47477080259338
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "hja"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "YRF",
+    "name": "Nashik KQ Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      16.920372401202197,
+      81.18881432203827
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "yrf"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "PXIJ",
+    "name": "Ludhiana HQ Station",
+    "city": "Ludhiana",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      16.069002771765874,
+      73.55155179764061
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "pxij"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "URN",
+    "name": "Ludhiana MZ Station",
+    "city": "Ludhiana",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      24.090092271538804,
+      77.79596565828105
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "urn"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "QUPM",
+    "name": "Ranchi IT Station",
+    "city": "Ranchi",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      18.363345330103943,
+      80.13292356665625
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "qupm"
+    ],
+    "featured": true,
+    "popularity": 78
+  },
+  {
+    "code": "DFG",
+    "name": "Surat DM Station",
+    "city": "Surat",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      18.64763165925592,
+      82.84261003501524
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "dfg"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "YME",
+    "name": "Bhopal XB Station",
+    "city": "Bhopal",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      18.049567330540096,
+      80.55997978716084
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "yme"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "CLVI",
+    "name": "Howrah YS Station",
+    "city": "Howrah",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      22.539037040567045,
+      73.88906887444453
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "clvi"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "ZUE",
+    "name": "Lucknow RJ Station",
+    "city": "Lucknow",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      17.299380677244407,
+      73.92328801037738
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "zue"
+    ],
+    "featured": true,
+    "popularity": 83
+  },
+  {
+    "code": "DUSH",
+    "name": "Nashik PZ Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      21.191057089064596,
+      73.34777512929648
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "dush"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "FIAJ",
+    "name": "Chennai BH Station",
+    "city": "Chennai",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      17.450404296674556,
+      76.3828211342116
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "fiaj"
+    ],
+    "featured": true,
+    "popularity": 74
+  },
+  {
+    "code": "QOWO",
+    "name": "Lucknow YM Station",
+    "city": "Lucknow",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      24.407110631029884,
+      77.13412604333257
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "qowo"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "OCB",
+    "name": "Jaipur EF Station",
+    "city": "Jaipur",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      24.415648499101366,
+      79.7855321865973
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "ocb"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "SHC",
+    "name": "Vadodara EM Station",
+    "city": "Vadodara",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      17.830867165349954,
+      76.11555299139361
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "shc"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "AHUH",
+    "name": "Ghaziabad GR Station",
+    "city": "Ghaziabad",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      15.12447860344179,
+      78.48837794033119
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "ahuh"
+    ],
+    "featured": true,
+    "popularity": 74
+  },
+  {
+    "code": "YGL",
+    "name": "Patna KZ Station",
+    "city": "Patna",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      20.597010609972816,
+      76.89153280487233
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "ygl"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "YIA",
+    "name": "Hyderabad QD Station",
+    "city": "Hyderabad",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      20.546347763128228,
+      80.72375984032749
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "yia"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "BIR",
+    "name": "Indore IT Station",
+    "city": "Indore",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      17.978268483822564,
+      79.29888491865675
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "bir"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "WBLQ",
+    "name": "Indore TG Station",
+    "city": "Indore",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      16.098180046017106,
+      77.85956676069834
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "wblq"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "QCR",
+    "name": "Chennai XR Station",
+    "city": "Chennai",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      20.78983033810125,
+      78.15333119514833
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "qcr"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "MGRH",
+    "name": "Pune EZ Station",
+    "city": "Pune",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      18.337827094626743,
+      76.05768844026633
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "mgrh"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "MNRX",
+    "name": "Varanasi SO Station",
+    "city": "Varanasi",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      20.692795099949763,
+      74.6715884358725
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "mnrx"
+    ],
+    "featured": true,
+    "popularity": 74
+  },
+  {
+    "code": "EDCI",
+    "name": "Lucknow ME Station",
+    "city": "Lucknow",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      18.342103663350038,
+      80.46347657169035
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "edci"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "DJQ",
+    "name": "Srinagar DG Station",
+    "city": "Srinagar",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      19.50924415166841,
+      78.54278360870907
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "djq"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "XCER",
+    "name": "Mumbai HI Station",
+    "city": "Mumbai",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      20.450913634093034,
+      74.79613079935565
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "xcer"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "OYXW",
+    "name": "Aurangabad JK Station",
+    "city": "Aurangabad",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      17.448218508115964,
+      79.99018158349867
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "oyxw"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "HDXH",
+    "name": "Amritsar TI Station",
+    "city": "Amritsar",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      19.518050879532126,
+      79.50592230718645
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "hdxh"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "LAD",
+    "name": "Ahmedabad TZ Station",
+    "city": "Ahmedabad",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      20.82688419089845,
+      75.95375065527749
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "lad"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "PQMH",
+    "name": "Thane SH Station",
+    "city": "Thane",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      21.186709045785484,
+      81.66110939913018
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "pqmh"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "SLDL",
+    "name": "Agra YD Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      24.427474231614617,
+      77.61147637814885
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "sldl"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "RVK",
+    "name": "Amritsar BK Station",
+    "city": "Amritsar",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      16.464259227105273,
+      78.07746255673402
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "rvk"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "JEIZ",
+    "name": "Surat RG Station",
+    "city": "Surat",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      15.813213255485493,
+      78.43954901459672
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "jeiz"
+    ],
+    "featured": true,
+    "popularity": 84
+  },
+  {
+    "code": "BGLS",
+    "name": "Bangalore UN Station",
+    "city": "Bangalore",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      23.41520982001648,
+      79.03560719636985
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "bgls"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "YRBR",
+    "name": "Bhopal AT Station",
+    "city": "Bhopal",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      19.523895093672547,
+      78.71877130827079
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "yrbr"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "ZUC",
+    "name": "Howrah RB Station",
+    "city": "Howrah",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      17.234041858061516,
+      75.64322450462076
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "zuc"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "XZE",
+    "name": "Srinagar LE Station",
+    "city": "Srinagar",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      15.535974272811348,
+      77.3973488305479
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "xze"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "JWL",
+    "name": "Nashik CI Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      15.56587507216247,
+      78.25625911042997
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "jwl"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "YYKN",
+    "name": "Kalyan-Dombivli TS Station",
+    "city": "Kalyan-Dombivli",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      18.261320727364115,
+      77.90382888585825
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "yykn"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "INZ",
+    "name": "Lucknow SQ Station",
+    "city": "Lucknow",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      19.282049268220536,
+      80.23935288726074
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "inz"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "KTN",
+    "name": "Faridabad FP Station",
+    "city": "Faridabad",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      17.683986184868203,
+      79.90004334183763
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "ktn"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "HSQG",
+    "name": "Faridabad WO Station",
+    "city": "Faridabad",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      18.80796411446831,
+      81.93689708862257
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "hsqg"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "DMF",
+    "name": "Vasai-Virar FZ Station",
+    "city": "Vasai-Virar",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      16.5861987397061,
+      76.45572273563022
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "dmf"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "HHQO",
+    "name": "Amritsar ID Station",
+    "city": "Amritsar",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      24.190926294212275,
+      73.74192166163911
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "hhqo"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "FLN",
+    "name": "Srinagar JI Station",
+    "city": "Srinagar",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      23.01145881061698,
+      79.5137890060801
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "fln"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "NHG",
+    "name": "Thane CH Station",
+    "city": "Thane",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      24.884882706300708,
+      82.78002688275915
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "nhg"
+    ],
+    "featured": true,
+    "popularity": 74
+  },
+  {
+    "code": "GKEO",
+    "name": "Ahmedabad BH Station",
+    "city": "Ahmedabad",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      16.81004072256893,
+      77.33349259243153
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "gkeo"
+    ],
+    "featured": true,
+    "popularity": 72
+  },
+  {
+    "code": "KWSH",
+    "name": "Srinagar UW Station",
+    "city": "Srinagar",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      17.335202219646433,
+      80.79404701014431
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "kwsh"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "XQB",
+    "name": "Kolkata AR Station",
+    "city": "Kolkata",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      20.35421770454,
+      74.10522619435217
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "xqb"
+    ],
+    "featured": true,
+    "popularity": 85
+  },
+  {
+    "code": "MCDR",
+    "name": "Kalyan-Dombivli TK Station",
+    "city": "Kalyan-Dombivli",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      15.709991888153935,
+      77.49101721055638
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "mcdr"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "HNEH",
+    "name": "Ranchi PD Station",
+    "city": "Ranchi",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      16.922303883570386,
+      80.39852307653494
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "hneh"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "GQG",
+    "name": "Lucknow CO Station",
+    "city": "Lucknow",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      18.309662840089956,
+      73.7485615618638
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "gqg"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "ORRZ",
+    "name": "Ranchi QA Station",
+    "city": "Ranchi",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      15.37855413484718,
+      74.67101034378656
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "orrz"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "BKF",
+    "name": "Faridabad NC Station",
+    "city": "Faridabad",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      18.680569942149305,
+      76.45300623817884
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "bkf"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "FGQ",
+    "name": "Rajkot RA Station",
+    "city": "Rajkot",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      20.314035899002477,
+      77.72134485124691
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "fgq"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "EFU",
+    "name": "Thane YD Station",
+    "city": "Thane",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      15.307653044971328,
+      80.49427999353156
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "efu"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "DWAJ",
+    "name": "Vadodara CJ Station",
+    "city": "Vadodara",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      16.35195623303449,
+      80.15200183751078
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "dwaj"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "KHCC",
+    "name": "Srinagar JI Station",
+    "city": "Srinagar",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      16.747694358045205,
+      81.34709497195644
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "khcc"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "AMSK",
+    "name": "Indore FD Station",
+    "city": "Indore",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      20.01509586051244,
+      73.08077676244571
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "amsk"
+    ],
+    "featured": true,
+    "popularity": 82
+  },
+  {
+    "code": "LEIC",
+    "name": "Faridabad ZB Station",
+    "city": "Faridabad",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      17.821336619269438,
+      75.13564102799398
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "leic"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "LFQJ",
+    "name": "Meerut ZH Station",
+    "city": "Meerut",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      18.814847078959925,
+      80.41850776580183
+    ],
+    "platforms": 5,
+    "isPremium": true,
+    "aliases": [
+      "lfqj"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "NVC",
+    "name": "Agra HF Station",
+    "city": "Agra",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      21.452504725099566,
+      73.04720382429807
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "nvc"
+    ],
+    "featured": true,
+    "popularity": 86
+  },
+  {
+    "code": "TYVV",
+    "name": "Nashik YF Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      20.517202075354476,
+      80.33294729004618
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "tyvv"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "PJC",
+    "name": "Vadodara FT Station",
+    "city": "Vadodara",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      24.026909190521533,
+      77.85071299825495
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "pjc"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "CUVZ",
+    "name": "Vasai-Virar YH Station",
+    "city": "Vasai-Virar",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      19.398492737746608,
+      76.84959583788371
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "cuvz"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "BWYL",
+    "name": "Hyderabad QJ Station",
+    "city": "Hyderabad",
+    "state": "Unknown",
+    "zone": "ECR",
+    "coordinates": [
+      20.894431179588793,
+      79.97188446032442
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "bwyl"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "XACH",
+    "name": "Bangalore RV Station",
+    "city": "Bangalore",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      18.826048738475173,
+      75.37553793282316
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "xach"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "HPI",
+    "name": "Rajkot FK Station",
+    "city": "Rajkot",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      22.396574616716432,
+      75.97486145747988
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "hpi"
+    ],
+    "featured": true,
+    "popularity": 76
+  },
+  {
+    "code": "BFJF",
+    "name": "Ghaziabad JI Station",
+    "city": "Ghaziabad",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      16.737861664623832,
+      82.61960523403474
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "bfjf"
+    ],
+    "featured": true,
+    "popularity": 73
+  },
+  {
+    "code": "EFIE",
+    "name": "Lucknow OK Station",
+    "city": "Lucknow",
+    "state": "Unknown",
+    "zone": "CR",
+    "coordinates": [
+      24.33751775381996,
+      73.26102536380202
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "efie"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "QUR",
+    "name": "Ghaziabad IA Station",
+    "city": "Ghaziabad",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      16.32237416151255,
+      77.0621777988633
+    ],
+    "platforms": 2,
+    "isPremium": true,
+    "aliases": [
+      "qur"
+    ],
+    "featured": true,
+    "popularity": 78
+  },
+  {
+    "code": "XQD",
+    "name": "Kolkata ZS Station",
+    "city": "Kolkata",
+    "state": "Unknown",
+    "zone": "NER",
+    "coordinates": [
+      15.322199231056436,
+      73.52662608716639
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "xqd"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "IHX",
+    "name": "Hyderabad OO Station",
+    "city": "Hyderabad",
+    "state": "Unknown",
+    "zone": "SWR",
+    "coordinates": [
+      23.15860980822588,
+      81.8799102356547
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "ihx"
+    ],
+    "featured": true,
+    "popularity": 87
+  },
+  {
+    "code": "HMVM",
+    "name": "Ranchi ZG Station",
+    "city": "Ranchi",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      17.051141747429565,
+      80.41896857727266
+    ],
+    "platforms": 10,
+    "isPremium": true,
+    "aliases": [
+      "hmvm"
+    ],
+    "featured": true,
+    "popularity": 70
+  },
+  {
+    "code": "HMQ",
+    "name": "Indore EF Station",
+    "city": "Indore",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      15.629518241311656,
+      79.87378609073488
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "hmq"
+    ],
+    "featured": true,
+    "popularity": 75
+  },
+  {
+    "code": "UNE",
+    "name": "Allahabad SC Station",
+    "city": "Allahabad",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      17.15529676170346,
+      82.60363994066806
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "une"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "PSU",
+    "name": "Navi Mumbai FV Station",
+    "city": "Navi Mumbai",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      23.014211034370106,
+      78.43681757347257
+    ],
+    "platforms": 6,
+    "isPremium": true,
+    "aliases": [
+      "psu"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "LCRX",
+    "name": "Vasai-Virar RB Station",
+    "city": "Vasai-Virar",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      23.01831930088023,
+      75.9416357283196
+    ],
+    "platforms": 1,
+    "isPremium": true,
+    "aliases": [
+      "lcrx"
+    ],
+    "featured": true,
+    "popularity": 81
+  },
+  {
+    "code": "LDZZ",
+    "name": "Bhopal WV Station",
+    "city": "Bhopal",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      24.70311078794262,
+      75.68619398924122
+    ],
+    "platforms": 4,
+    "isPremium": true,
+    "aliases": [
+      "ldzz"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "RXZC",
+    "name": "Faridabad RB Station",
+    "city": "Faridabad",
+    "state": "Unknown",
+    "zone": "SR",
+    "coordinates": [
+      17.508099327696637,
+      78.30407862183182
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "rxzc"
+    ],
+    "featured": true,
+    "popularity": 79
+  },
+  {
+    "code": "DPSF",
+    "name": "Nashik MI Station",
+    "city": "Nashik",
+    "state": "Unknown",
+    "zone": "NR",
+    "coordinates": [
+      15.809512491299529,
+      77.49410841318537
+    ],
+    "platforms": 3,
+    "isPremium": true,
+    "aliases": [
+      "dpsf"
+    ],
+    "featured": true,
+    "popularity": 80
+  },
+  {
+    "code": "BZB",
+    "name": "Visakhapatnam HI Station",
+    "city": "Visakhapatnam",
+    "state": "Unknown",
+    "zone": "ER",
+    "coordinates": [
+      19.07048265235818,
+      82.38111656067953
+    ],
+    "platforms": 8,
+    "isPremium": true,
+    "aliases": [
+      "bzb"
+    ],
+    "featured": true,
+    "popularity": 77
+  },
+  {
+    "code": "AMQM",
+    "name": "Kolkata VO Station",
+    "city": "Kolkata",
+    "state": "Unknown",
+    "zone": "NWR",
+    "coordinates": [
+      15.58043640349398,
+      73.42562707613827
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "amqm"
+    ],
+    "featured": true,
+    "popularity": 89
+  },
+  {
+    "code": "CVQ",
+    "name": "Chennai VT Station",
+    "city": "Chennai",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      21.859845106650155,
+      74.406999546487
+    ],
+    "platforms": 7,
+    "isPremium": true,
+    "aliases": [
+      "cvq"
+    ],
+    "featured": true,
+    "popularity": 71
+  },
+  {
+    "code": "HIH",
+    "name": "Lucknow FI Station",
+    "city": "Lucknow",
+    "state": "Unknown",
+    "zone": "WR",
+    "coordinates": [
+      17.783473902604946,
+      81.13393792708
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "hih"
+    ],
+    "featured": true,
+    "popularity": 88
+  },
+  {
+    "code": "UAXN",
+    "name": "Thane WD Station",
+    "city": "Thane",
+    "state": "Unknown",
+    "zone": "SER",
+    "coordinates": [
+      17.476126556954878,
+      80.29488743872287
+    ],
+    "platforms": 9,
+    "isPremium": true,
+    "aliases": [
+      "uaxn"
+    ],
+    "featured": true,
+    "popularity": 79
+  }
+]
