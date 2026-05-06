@@ -1,0 +1,157 @@
+{
+  "NDLS": {
+    "name": "New Delhi",
+    "wiki": "New_Delhi_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Entrances_of_New_Delhi_railway_station.jpg/960px-Entrances_of_New_Delhi_railway_station.jpg"
+  },
+  "CSMT": {
+    "name": "Chhatrapati Shivaji Maharaj Terminus",
+    "wiki": "Chhatrapati_Shivaji_Terminus",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Chhatrapati_shivaji_terminus%2C_esterno_01.jpg/960px-Chhatrapati_shivaji_terminus%2C_esterno_01.jpg"
+  },
+  "SBC": {
+    "name": "KSR Bengaluru City",
+    "wiki": "Bengaluru_City_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/KSRBengaluruEntrance.jpg/960px-KSRBengaluruEntrance.jpg"
+  },
+  "HWH": {
+    "name": "Howrah Junction",
+    "wiki": "Howrah_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/065.STARTED_FROM_HOTEL_MANISH_ON_14.08.2017_AT_02-30_P.M._FOR_HOWRAH_RAILWAY_STATION_BY_HIRED_TAXI.jpg/960px-065.STARTED_FROM_HOTEL_MANISH_ON_14.08.2017_AT_02-30_P.M._FOR_HOWRAH_RAILWAY_STATION_BY_HIRED_TAXI.jpg"
+  },
+  "MAS": {
+    "name": "Chennai Central",
+    "wiki": "Chennai_Central_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Chennai_Central.jpg"
+  },
+  "BCT": {
+    "name": "Mumbai Central",
+    "wiki": "Mumbai_Central_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Mumbai_Central_main_building_at_night.jpg/960px-Mumbai_Central_main_building_at_night.jpg"
+  },
+  "BSB": {
+    "name": "Varanasi Junction",
+    "wiki": "Varanasi_Junction_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Varansi_railway_Station1.jpg/960px-Varansi_railway_Station1.jpg"
+  },
+  "LTT": {
+    "name": "Lokmanya Tilak Terminus",
+    "wiki": "Lokmanya_Tilak_Terminus",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Lokmanya_Tilak_Terminus.jpg/960px-Lokmanya_Tilak_Terminus.jpg"
+  },
+  "ANVT": {
+    "name": "Anand Vihar Terminal",
+    "wiki": "Anand_Vihar_Terminal_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Anand_Vihar_Terminal_-_Main_Building.JPG/960px-Anand_Vihar_Terminal_-_Main_Building.JPG"
+  },
+  "DLI": {
+    "name": "Old Delhi",
+    "wiki": "Old_Delhi_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Delhi_Junction_railway_station_-_outside_view.jpg/960px-Delhi_Junction_railway_station_-_outside_view.jpg"
+  },
+  "LKO": {
+    "name": "Lucknow Junction",
+    "wiki": "Lucknow_Junction_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Lucknow_Junction.jpg"
+  },
+  "CNB": {
+    "name": "Kanpur Central",
+    "wiki": "Kanpur_Central_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Kanpur-Central-Railway-Station-Uttar-Pradesh-India.jpg/960px-Kanpur-Central-Railway-Station-Uttar-Pradesh-India.jpg"
+  },
+  "PNBE": {
+    "name": "Patna Junction",
+    "wiki": "Patna_Junction_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Patna_Junction_.jpg/960px-Patna_Junction_.jpg"
+  },
+  "ADI": {
+    "name": "Ahmedabad Junction",
+    "wiki": "Ahmedabad_Junction_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Ahmedabad_Junction_railway_station_-_Main_Entrance.jpg/960px-Ahmedabad_Junction_railway_station_-_Main_Entrance.jpg"
+  },
+  "SC": {
+    "name": "Secunderabad Junction",
+    "wiki": "Secunderabad_Junction_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Secunderabad_pano_18082017.jpg/960px-Secunderabad_pano_18082017.jpg"
+  },
+  "PUNE": {
+    "name": "Pune Junction",
+    "wiki": "Pune_Junction_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Pune_Junction_building.jpg/960px-Pune_Junction_building.jpg"
+  },
+  "YPR": {
+    "name": "Yesvantpur Junction",
+    "wiki": "Yesvantpur_Junction",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Yesvantpur_Junction_railway_station_board.jpg/960px-Yesvantpur_Junction_railway_station_board.jpg"
+  },
+  "KJM": {
+    "name": "Krishnarajapuram",
+    "wiki": "Krishnarajapuram_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/KJM_Railway_station.jpg/960px-KJM_Railway_station.jpg"
+  },
+  "JP": {
+    "name": "Jaipur Junction",
+    "wiki": "Jaipur_Junction_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Jaipur_Railway_station.jpg/960px-Jaipur_Railway_station.jpg"
+  },
+  "AGC": {
+    "name": "Agra Cantonment",
+    "wiki": "Agra_Cantonment_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Agra_Cantt_railway_station_building.jpg/960px-Agra_Cantt_railway_station_building.jpg"
+  },
+  "BPL": {
+    "name": "Bhopal Junction",
+    "wiki": "Bhopal_Junction_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Bhopal_Habibganj_Railway_Station.jpg/960px-Bhopal_Habibganj_Railway_Station.jpg"
+  },
+  "NGP": {
+    "name": "Nagpur Junction",
+    "wiki": "Nagpur_Junction_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Nagpur_Junction_railway_station.jpg/960px-Nagpur_Junction_railway_station.jpg"
+  },
+  "GWL": {
+    "name": "Gwalior Junction",
+    "wiki": "Gwalior_Junction_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Gwalior_Junction_3.jpg/960px-Gwalior_Junction_3.jpg"
+  },
+  "JBP": {
+    "name": "Jabalpur Junction",
+    "wiki": "Jabalpur_Junction_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Jabalpur_railway_station.jpg/960px-Jabalpur_railway_station.jpg"
+  },
+  "RNC": {
+    "name": "Ranchi Junction",
+    "wiki": "Ranchi_Junction_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Ranchi_Junction_01.jpg/960px-Ranchi_Junction_01.jpg"
+  },
+  "DHN": {
+    "name": "Dhanbad Junction",
+    "wiki": "Dhanbad_Junction_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Dhanbad_Railway_Station.jpg/960px-Dhanbad_Railway_Station.jpg"
+  },
+  "ASR": {
+    "name": "Amritsar Junction",
+    "wiki": "Amritsar_Junction_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Amritsar_Junction.jpg/960px-Amritsar_Junction.jpg"
+  },
+  "ALD": {
+    "name": "Prayagraj Junction",
+    "wiki": "Prayagraj_Junction_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Allahabad_Junction_Railway_Station.jpg/960px-Allahabad_Junction_Railway_Station.jpg"
+  },
+  "CBE": {
+    "name": "Coimbatore Junction",
+    "wiki": "Coimbatore_Junction_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Coimbatore_Junction.jpg/960px-Coimbatore_Junction.jpg"
+  },
+  "MDU": {
+    "name": "Madurai Junction",
+    "wiki": "Madurai_Junction_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Madurai_Junction_Railway_Station.jpg/960px-Madurai_Junction_Railway_Station.jpg"
+  },
+  "TVC": {
+    "name": "Thiruvananthapuram Central",
+    "wiki": "Thiruvananthapuram_Central_railway_station",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Trivandrum_Central_Railway_Station.jpg/960px-Trivandrum_Central_Railway_Station.jpg"
+  }
+}

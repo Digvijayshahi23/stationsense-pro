@@ -1,3 +1,5 @@
+'use client';
+
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -12,25 +14,66 @@ import {
 import { Card, CardContent } from "@/components/ui/card";
 import { PremiumStation } from '@/lib/search-engine';
 
+interface StationImageEntry {
+  name: string;
+  wiki: string;
+  image: string;
+}
+
 export function StationCarousel() {
   const [stations, setStations] = useState<PremiumStation[]>([]);
+  const [imageMap, setImageMap] = useState<Record<string, StationImageEntry>>({});
 
   useEffect(() => {
-    // In a real app, fetch from API. We'll use a local import or mock fetch for now.
-    // For simplicity, we can fetch from a new endpoint or just use static data
-    const fetchStations = async () => {
+    const fetchData = async () => {
       try {
-        const res = await fetch('/data/top500_stations.json');
-        const data = await res.json();
-        setStations(data.slice(0, 15)); // Show top 15 in carousel
+        const [stationsRes, imagesRes] = await Promise.all([
+          fetch('/data/top500_stations.json'),
+          fetch('/data/station_images.json'),
+        ]);
+        const stationsData = await stationsRes.json();
+        const imagesData = await imagesRes.json();
+        setStations(stationsData.slice(0, 15));
+        setImageMap(imagesData);
       } catch (e) {
         console.error(e);
       }
     };
-    fetchStations();
+    fetchData();
   }, []);
 
   if (stations.length === 0) return null;
+
+  // Deterministic fallback for stations not in curated dataset
+  function getFallbackImage(code: string): string {
+    const pool = [
+      'photo-1555854877-bab0e564b8d5',
+      'photo-1474487548417-781cb71495f3',
+      'photo-1532105956626-9569c03602f6',
+      'photo-1515165562839-978bbcf18277',
+      'photo-1580674684081-7617fbf3d745',
+      'photo-1506905925346-21bda4d32df4',
+      'photo-1449824913935-59a10b8d2000',
+      'photo-1477959858617-67f85cf4f1df',
+      'photo-1480714378408-67cf0d13bc1b',
+      'photo-1444723121867-7a241cacace9',
+      'photo-1496568816309-51d7c20e3b21',
+      'photo-1518391846015-55a9cc003b25',
+      'photo-1485871981521-5b1fd3805eee',
+      'photo-1486325212027-8081e485255e',
+      'photo-1514924013411-cbf25faa35bb',
+    ];
+    let hash = 0;
+    for (let i = 0; i < code.length; i++) {
+      hash = ((hash << 5) - hash + code.charCodeAt(i)) | 0;
+    }
+    return `https://images.unsplash.com/${pool[Math.abs(hash) % pool.length]}?auto=format&fit=crop&q=80&w=800`;
+  }
+
+  function getImageForStation(code: string): string {
+    if (imageMap[code]) return imageMap[code].image;
+    return getFallbackImage(code);
+  }
 
   return (
     <div className="w-full py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
@@ -57,9 +100,8 @@ export function StationCarousel() {
               <Link href={`/station/${station.code.toLowerCase()}`}>
                 <Card className="overflow-hidden border-none shadow-lg hover:shadow-xl transition-all duration-300 group cursor-pointer rounded-3xl bg-white dark:bg-zinc-900">
                   <div className="relative h-48 overflow-hidden w-full">
-                    {/* Fallback image logic will be implemented in detail page, using static placeholder here */}
                     <Image 
-                      src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&q=80&w=800"
+                      src={getImageForStation(station.code)}
                       alt={station.name}
                       fill
                       className="object-cover group-hover:scale-105 transition-transform duration-500"

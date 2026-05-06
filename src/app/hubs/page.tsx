@@ -1,11 +1,65 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import fs from 'fs';
+import path from 'path';
 import { searchEngine } from '@/lib/search-engine';
 import { Badge } from '@/components/ui/badge';
 import { MapPin, Users, Star, Train } from 'lucide-react';
 
+interface StationImageEntry {
+  name: string;
+  wiki: string;
+  image: string;
+}
+
+function loadImageMap(): Record<string, StationImageEntry> {
+  try {
+    const filePath = path.join(process.cwd(), 'public', 'data', 'station_images.json');
+    const data = fs.readFileSync(filePath, 'utf-8');
+    return JSON.parse(data);
+  } catch {
+    return {};
+  }
+}
+
+function getFallbackImage(code: string): string {
+  const pool = [
+    'photo-1555854877-bab0e564b8d5',
+    'photo-1474487548417-781cb71495f3',
+    'photo-1532105956626-9569c03602f6',
+    'photo-1515165562839-978bbcf18277',
+    'photo-1580674684081-7617fbf3d745',
+    'photo-1506905925346-21bda4d32df4',
+    'photo-1449824913935-59a10b8d2000',
+    'photo-1477959858617-67f85cf4f1df',
+    'photo-1480714378408-67cf0d13bc1b',
+    'photo-1444723121867-7a241cacace9',
+    'photo-1496568816309-51d7c20e3b21',
+    'photo-1518391846015-55a9cc003b25',
+    'photo-1485871981521-5b1fd3805eee',
+    'photo-1486325212027-8081e485255e',
+    'photo-1514924013411-cbf25faa35bb',
+    'photo-1502602898657-3e91760cbb34',
+    'photo-1513635269975-59663e0ac1ad',
+    'photo-1494522855154-9297ac14b55f',
+    'photo-1519681393784-d120267933ba',
+    'photo-1464822759023-fed622ff2c3b',
+  ];
+  let hash = 0;
+  for (let i = 0; i < code.length; i++) {
+    hash = ((hash << 5) - hash + code.charCodeAt(i)) | 0;
+  }
+  return `https://images.unsplash.com/${pool[Math.abs(hash) % pool.length]}?auto=format&fit=crop&q=80&w=800`;
+}
+
 export default function HubsPage() {
   const premiumStations = searchEngine.getTop500();
+  const imageMap = loadImageMap();
+
+  function getImageForStation(code: string): string {
+    if (imageMap[code]) return imageMap[code].image;
+    return getFallbackImage(code);
+  }
 
   return (
     <div className="min-h-screen bg-zinc-50 dark:bg-zinc-950 py-12">
@@ -25,7 +79,7 @@ export default function HubsPage() {
               <div className="group bg-white dark:bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-200 dark:border-zinc-800 shadow-sm hover:shadow-xl transition-all duration-300">
                 <div className="relative h-48 w-full overflow-hidden">
                   <Image
-                    src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&q=80&w=800"
+                    src={getImageForStation(station.code)}
                     alt={station.name}
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-500"

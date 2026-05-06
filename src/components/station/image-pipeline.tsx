@@ -13,28 +13,22 @@ interface ImagePipelineProps {
 export function ImagePipeline({ stationCode, stationName, className = '' }: ImagePipelineProps) {
   const [imgSrc, setImgSrc] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(false);
 
   useEffect(() => {
-    // In a real production app, this would hit an API endpoint that tries:
-    // 1. Google Places API
-    // 2. Wikipedia API
-    // 3. Fallback
-    // Here we simulate the fallback logic or use Unsplash based on stationName for the demo
-    
-    // Simulate API fetch delay
     const fetchImage = async () => {
       setLoading(true);
+      setError(false);
       try {
-        // Fallback optimized image using Unsplash source matching 'railway station'
-        // In reality, this would be a verified image URL from our DB
-        const fallbackUrl = `https://images.unsplash.com/photo-1532105956626-9569c03602f6?auto=format&fit=crop&q=80&w=1200`;
-        
-        // Simulating Wiki search (pseudo code for real pipeline)
-        // const wikiRes = await fetch(`https://en.wikipedia.org/w/api.php?action=query&titles=${stationName} railway station&prop=pageimages&format=json&pithumbsize=1000&origin=*`);
-        
-        setImgSrc(fallbackUrl);
+        const res = await fetch(`/api/station-image/${stationCode}?name=${encodeURIComponent(stationName)}`);
+        const data = await res.json();
+        if (data.url) {
+          setImgSrc(data.url);
+        } else {
+          setError(true);
+        }
       } catch (e) {
-        console.error(e);
+        setError(true);
       } finally {
         setLoading(false);
       }
@@ -49,17 +43,18 @@ export function ImagePipeline({ stationCode, stationName, className = '' }: Imag
 
   return (
     <div className={`relative overflow-hidden bg-zinc-200 dark:bg-zinc-800 ${className}`}>
-      {imgSrc ? (
-        <Image 
-          src={imgSrc} 
+      {imgSrc && !error ? (
+        <Image
+          src={imgSrc}
           alt={`${stationName} Railway Station`}
           fill
           className="object-cover"
           unoptimized
+          onError={() => setError(true)}
         />
       ) : (
-        <div className="w-full h-full flex items-center justify-center text-zinc-500 absolute inset-0">
-          No Image Available
+        <div className="w-full h-full flex items-center justify-center text-zinc-500 absolute inset-0 bg-gradient-to-br from-zinc-300 to-zinc-400 dark:from-zinc-700 dark:to-zinc-800">
+          <span className="text-lg font-semibold opacity-60">{stationCode}</span>
         </div>
       )}
     </div>
