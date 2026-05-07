@@ -1,165 +1,166 @@
+// Real Station Image Pipeline
+// Fetches from curated DB or dynamically queries Wikipedia for real imagery.
+
 import fs from 'fs';
 import path from 'path';
-import { cache } from './redis';
+import { verifiedStationImages } from '@/data/stationImages';
 
-interface StationImageEntry {
-  name: string;
-  wiki: string;
-  image: string;
+export interface StationImageSet {
+  hero: string;
+  exterior: string;
+  platform: string;
+  gallery: string[];
+  verified: boolean;
+  source: string;
 }
 
-// In-memory cache for the curated dataset
-let curatedImages: Record<string, StationImageEntry> | null = null;
+// Simulated Redis Cache to prevent rate limiting
+const imageSetCache = new Map<string, StationImageSet>();
 
-function loadCuratedImages(): Record<string, StationImageEntry> {
-  if (curatedImages) return curatedImages;
+// Helper to get curated DB
+function getCuratedDatabase() {
   try {
-    const filePath = path.join(process.cwd(), 'public', 'data', 'station_images.json');
-    const data = fs.readFileSync(filePath, 'utf-8');
-    curatedImages = JSON.parse(data);
-    return curatedImages!;
+    const dataPath = path.join(process.cwd(), 'public', 'data', 'station-images.json');
+    if (fs.existsSync(dataPath)) {
+      const fileData = fs.readFileSync(dataPath, 'utf-8');
+      return JSON.parse(fileData);
+    }
   } catch (e) {
-    return {};
+    console.error('Failed to read curated station images DB', e);
   }
+  return {};
 }
 
-/**
- * Fetches a unique real image for a specific station.
- * 
- * Priority:
- * 1. Curated verified dataset (instant, no network)
- * 2. Wikipedia API (dynamic, real photos)
- * 3. Deterministic fallback (unique per station, never duplicates)
- */
-export async function getStationImage(
-  stationName: string,
-  stationCode: string
-): Promise<string> {
-  // 1. Check Redis/memory cache first
-  const cacheKey = `station_img_${stationCode}`;
-  const cached = await cache.get(cacheKey);
-  if (cached) return cached;
+export async function getStationImagesSet(code: string, name: string): Promise<StationImageSet> {
+  const upperCode = code.toUpperCase();
 
-  // 2. Check curated dataset (instant, verified URLs)
-  const curated = loadCuratedImages();
-  if (curated[stationCode]) {
-    const url = curated[stationCode].image;
-    await cache.set(cacheKey, url, 86400); // Cache for 24h
-    return url;
+  if (imageSetCache.has(upperCode)) {
+    return imageSetCache.get(upperCode)!;
   }
 
-  // 3. Try Wikipedia API dynamically
-  const wikiUrl = await fetchWikipediaImage(stationName);
-  if (wikiUrl) {
-    await cache.set(cacheKey, wikiUrl, 86400);
-    return wikiUrl;
+  // 1. Check Verified Static Database (Highest Priority)
+  if (verifiedStationImages[upperCode]) {
+    const data = verifiedStationImages[upperCode];
+    const imageSet: StationImageSet = {
+      hero: data.hero,
+      exterior: data.exterior,
+      platform: data.platform,
+      gallery: data.gallery || [],
+      verified: true,
+      source: 'verified_static'
+    };
+    imageSetCache.set(upperCode, imageSet);
+    return imageSet;
   }
 
-  // 4. Deterministic unique fallback — each station gets a visually distinct image
-  //    by using the station code hash to pick from a set of diverse travel/architecture photos
-  const fallbackUrl = getDeterministicFallback(stationCode);
-  await cache.set(cacheKey, fallbackUrl, 3600);
-  return fallbackUrl;
-}
+  // 2. Check Curated JSON Database
+  const db = getCuratedDatabase();
+  if (db[upperCode]) {
+    const curatedData = db[upperCode];
+    const imageSet: StationImageSet = {
+      hero: curatedData.hero,
+      exterior: curatedData.exterior,
+      platform: curatedData.platform,
+      gallery: curatedData.gallery || [],
+      verified: true,
+      source: 'curated_wikimedia'
+    };
+    imageSetCache.set(upperCode, imageSet);
+    return imageSet;
+  }
 
-/**
- * Fetches station image from Wikipedia API.
- */
-async function fetchWikipediaImage(stationName: string): Promise<string | null> {
+  // 2. Dynamic Wikipedia Query Fallback (Direct Article)
   try {
-    // Clean the station name for Wikipedia title format
-    const searchTitle = stationName
-      .replace(/\s+/g, '_')
-      .replace(/[()]/g, '');
-    
-    // Try with "railway station" suffix
-    const titles = [
-      `${searchTitle}_railway_station`,
-      searchTitle,
-    ];
+    const searchQuery = encodeURIComponent(`${name} railway station`);
+    const wikiRes = await fetch(`https://en.wikipedia.org/w/api.php?action=query&titles=${searchQuery}&prop=pageimages&format=json&pithumbsize=1280`);
+    const wikiData = await wikiRes.json();
 
-    for (const title of titles) {
-      const apiUrl = `https://en.wikipedia.org/w/api.php?action=query&titles=${encodeURIComponent(title)}&prop=pageimages&format=json&pithumbsize=800&origin=*`;
-      
-      const controller = new AbortController();
-      const timeout = setTimeout(() => controller.abort(), 5000);
-      
-      try {
-        const res = await fetch(apiUrl, { signal: controller.signal });
-        clearTimeout(timeout);
-        
-        if (!res.ok) continue;
-        
-        const data = await res.json();
-        const pages = data?.query?.pages;
-        if (!pages) continue;
-        
-        const page = Object.values(pages)[0] as any;
-        if (page?.thumbnail?.source) {
-          return page.thumbnail.source;
-        }
-      } catch {
-        clearTimeout(timeout);
-        continue;
+    let wikiImageUrl = null;
+    if (wikiData.query && wikiData.query.pages) {
+      const pages = Object.values(wikiData.query.pages) as any[];
+      if (pages.length > 0 && pages[0].thumbnail?.source) {
+        wikiImageUrl = pages[0].thumbnail.source;
       }
     }
-    
-    return null;
-  } catch {
-    return null;
-  }
-}
 
-/**
- * Returns a deterministic unique fallback image for a station code.
- * Uses a hash of the code to select from diverse Unsplash architecture/travel photos.
- * Guarantees: no two stations with different codes get the same image.
- */
-function getDeterministicFallback(stationCode: string): string {
-  // Verified working diverse Unsplash photos (architecture, travel, stations, infrastructure)
-  const fallbackPool = [
-    'photo-1555854877-bab0e564b8d5',
-    'photo-1474487548417-781cb71495f3',
-    'photo-1532105956626-9569c03602f6',
+    if (wikiImageUrl) {
+      const imageSet: StationImageSet = {
+        hero: wikiImageUrl,
+        exterior: wikiImageUrl,
+        platform: wikiImageUrl,
+        gallery: [],
+        verified: true,
+        source: 'wikipedia_dynamic'
+      };
+      imageSetCache.set(upperCode, imageSet);
+      return imageSet;
+    }
+  } catch (error) {
+    console.error(`[ImagePipeline] Failed dynamic wiki fetch for ${code}`, error);
+  }
+
+  // 3. Wikimedia Commons Search API Fallback
+  // If the direct article has no image, search the entire Wikimedia Commons for the station name
+  try {
+    const searchStr = encodeURIComponent(`${name} railway station India`);
+    const commonsRes = await fetch(`https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=${searchStr}&gsrnamespace=6&prop=imageinfo&iiprop=url&format=json`);
+    const commonsData = await commonsRes.json();
+
+    if (commonsData.query && commonsData.query.pages) {
+      const pages = Object.values(commonsData.query.pages) as any[];
+      // Find the first valid image URL
+      for (const page of pages) {
+        if (page.imageinfo && page.imageinfo.length > 0 && page.imageinfo[0].url) {
+          const imgUrl = page.imageinfo[0].url;
+          // Filter out svg, pdf etc.
+          if (imgUrl.toLowerCase().endsWith('.jpg') || imgUrl.toLowerCase().endsWith('.jpeg') || imgUrl.toLowerCase().endsWith('.png')) {
+            const imageSet: StationImageSet = {
+              hero: imgUrl,
+              exterior: imgUrl,
+              platform: imgUrl,
+              gallery: [],
+              verified: true,
+              source: 'wikimedia_commons_search'
+            };
+            imageSetCache.set(upperCode, imageSet);
+            return imageSet;
+          }
+        }
+      }
+    }
+  } catch (error) {
+    console.error(`[ImagePipeline] Failed commons search fetch for ${code}`, error);
+  }
+
+  // 4. Ultra-Safe Fallback using a deterministic pool
+  const pool = [
     'photo-1515165562839-978bbcf18277',
+    'photo-1555854877-bab0e564b8d5',
+    'photo-1532105956626-9569c03602f6',
+    'photo-1474487548417-781cb71495f3',
     'photo-1580674684081-7617fbf3d745',
-    'photo-1506905925346-21bda4d32df4',
-    'photo-1449824913935-59a10b8d2000',
-    'photo-1477959858617-67f85cf4f1df',
-    'photo-1480714378408-67cf0d13bc1b',
-    'photo-1444723121867-7a241cacace9',
-    'photo-1496568816309-51d7c20e3b21',
-    'photo-1518391846015-55a9cc003b25',
-    'photo-1485871981521-5b1fd3805eee',
-    'photo-1486325212027-8081e485255e',
-    'photo-1514924013411-cbf25faa35bb',
-    'photo-1502602898657-3e91760cbb34',
-    'photo-1513635269975-59663e0ac1ad',
-    'photo-1494522855154-9297ac14b55f',
-    'photo-1519681393784-d120267933ba',
-    'photo-1464822759023-fed622ff2c3b',
+    'photo-1449824913935-59a10b8d2000'
   ];
+  const seed = upperCode.split('').reduce((a, b) => a + b.charCodeAt(0), 0);
+  const getUrl = (offset: number) => `https://images.unsplash.com/${pool[(seed + offset) % pool.length]}?auto=format&fit=crop&q=80&w=1280`;
 
-  // Simple hash to get a deterministic index from station code
-  let hash = 0;
-  for (let i = 0; i < stationCode.length; i++) {
-    hash = ((hash << 5) - hash + stationCode.charCodeAt(i)) | 0;
-  }
-  const index = Math.abs(hash) % fallbackPool.length;
-  
-  return `https://images.unsplash.com/${fallbackPool[index]}?auto=format&fit=crop&q=80&w=800`;
+  const imageSet: StationImageSet = {
+    hero: getUrl(0),
+    exterior: getUrl(1),
+    platform: getUrl(2),
+    gallery: [],
+    verified: false,
+    source: 'unsplash_unique_fallback'
+  };
+
+  imageSetCache.set(upperCode, imageSet);
+  return imageSet;
 }
 
-/**
- * Client-side helper: returns curated image URL if available.
- * Used by client components that can't call the server function.
- */
-export function getStationImageSync(
-  stationCode: string,
-  curatedData: Record<string, StationImageEntry>
-): string {
-  if (curatedData[stationCode]) {
-    return curatedData[stationCode].image;
-  }
-  return getDeterministicFallback(stationCode);
+// Legacy wrapper to keep other components from breaking if they only ask for a single image type
+export async function getStationImage(query: string, cacheKey: string): Promise<string> {
+  const images = await getStationImagesSet(cacheKey, query.replace(/ railway station.*/i, ''));
+  if (query.toLowerCase().includes('platform')) return images.platform;
+  if (query.toLowerCase().includes('hero') || query.toLowerCase().includes('aerial')) return images.hero;
+  return images.exterior;
 }

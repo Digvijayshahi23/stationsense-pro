@@ -1,86 +1,127 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Search, MapPin, Menu, X, Train, Accessibility, Star } from 'lucide-react';
-import { Button } from './ui/button';
+import { Search, MapPin, Menu, X, Train, Accessibility, Star, Code2, Radio } from 'lucide-react';
+import { motion, AnimatePresence } from 'framer-motion';
 
 const navLinks = [
-  { href: '/hubs', label: 'Top Hubs', icon: Star },
-  { href: '/live', label: 'Live Status', icon: Train },
+  { href: '/hubs', label: 'Premium Hubs', icon: Star },
+  { href: '/live', label: 'Live Status', icon: Radio },
   { href: '/accessibility', label: 'Accessibility', icon: Accessibility },
+  { href: '/developers', label: 'Developers', icon: Code2 },
 ];
 
 export function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 20);
+    };
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-lg border-b border-zinc-200 dark:border-zinc-800 transition-all duration-300">
+    <nav
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+        scrolled
+          ? 'bg-white/90 dark:bg-stone-950/90 backdrop-blur-xl border-b border-stone-200/50 dark:border-stone-800/50 shadow-sm'
+          : 'bg-transparent border-b border-transparent'
+      }`}
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
+          {/* Logo */}
           <div className="flex items-center">
-            <Link href="/" className="flex items-center gap-2 group" onClick={() => setMobileMenuOpen(false)}>
-              <div className="bg-emerald-600 p-1.5 rounded-lg group-hover:scale-105 transition-transform">
-                <MapPin className="h-5 w-5 text-white" />
+            <Link
+              href="/"
+              className="flex items-center gap-2.5 group"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              <div className="bg-gradient-to-br from-green-600 to-emerald-600 p-1.5 rounded-xl group-hover:scale-105 transition-transform shadow-lg shadow-green-600/20">
+                <Train className="h-5 w-5 text-white" />
               </div>
-              <span className="font-bold text-xl tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-zinc-900 to-zinc-600 dark:from-white dark:to-zinc-400">
-                StationSense
+              <span className={`font-heading font-bold text-xl tracking-tight transition-colors ${
+                scrolled
+                  ? 'text-stone-900 dark:text-white'
+                  : 'text-white'
+              }`}>
+                Station<span className="text-green-500">Sense</span>
               </span>
             </Link>
           </div>
-          
-          <div className="hidden md:flex items-center space-x-8">
+
+          {/* Desktop Nav */}
+          <div className="hidden md:flex items-center space-x-1">
             {navLinks.map((link) => (
-              <Link key={link.href} href={link.href} className="text-sm font-medium text-zinc-600 dark:text-zinc-300 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">
+              <Link
+                key={link.href}
+                href={link.href}
+                className={`text-sm font-medium px-4 py-2 rounded-xl transition-all ${
+                  scrolled
+                    ? 'text-stone-600 dark:text-stone-300 hover:text-green-600 dark:hover:text-green-400 hover:bg-stone-100 dark:hover:bg-stone-800'
+                    : 'text-stone-200 hover:text-white hover:bg-white/10'
+                }`}
+              >
                 {link.label}
               </Link>
             ))}
           </div>
 
-          <div className="flex items-center gap-3">
+          {/* Right Actions */}
+          <div className="flex items-center gap-2">
             <Link href="/">
-              <Button variant="ghost" size="icon" className="hidden md:flex text-zinc-600 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-800 rounded-full">
+              <button className={`hidden md:flex p-2 rounded-xl transition-all ${
+                scrolled
+                  ? 'text-stone-600 dark:text-stone-300 hover:bg-stone-100 dark:hover:bg-stone-800'
+                  : 'text-stone-200 hover:bg-white/10'
+              }`}>
                 <Search className="h-5 w-5" />
-              </Button>
+              </button>
             </Link>
-            <Button className="hidden sm:flex rounded-full bg-zinc-900 hover:bg-zinc-800 dark:bg-white dark:hover:bg-zinc-200 text-white dark:text-zinc-900 font-medium px-6 shadow-sm transition-all hover:shadow-md">
-              Sign In
-            </Button>
-            <Button 
-              variant="ghost" 
-              size="icon" 
-              className="md:hidden text-zinc-600 dark:text-zinc-300"
+            <button
+              className={`md:hidden p-2 rounded-xl transition-all ${
+                scrolled
+                  ? 'text-stone-600 dark:text-stone-300'
+                  : 'text-white'
+              }`}
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              aria-label="Toggle mobile menu"
             >
               {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-            </Button>
+            </button>
           </div>
         </div>
       </div>
 
       {/* Mobile Menu */}
-      {mobileMenuOpen && (
-        <div className="md:hidden bg-white dark:bg-zinc-950 border-t border-zinc-200 dark:border-zinc-800 shadow-lg">
-          <div className="px-4 py-4 space-y-1">
-            {navLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                onClick={() => setMobileMenuOpen(false)}
-                className="flex items-center gap-3 px-4 py-3 text-sm font-medium text-zinc-700 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-800 rounded-xl transition-colors"
-              >
-                <link.icon className="h-5 w-5 text-emerald-600" />
-                {link.label}
-              </Link>
-            ))}
-            <div className="pt-3 border-t border-zinc-200 dark:border-zinc-800 mt-2">
-              <Button className="w-full rounded-xl bg-zinc-900 hover:bg-zinc-800 dark:bg-white dark:hover:bg-zinc-200 text-white dark:text-zinc-900 font-medium">
-                Sign In
-              </Button>
+      <AnimatePresence>
+        {mobileMenuOpen && (
+          <motion.div
+            initial={{ opacity: 0, height: 0 }}
+            animate={{ opacity: 1, height: 'auto' }}
+            exit={{ opacity: 0, height: 0 }}
+            className="md:hidden bg-white/95 dark:bg-stone-950/95 backdrop-blur-xl border-t border-stone-200 dark:border-stone-800 shadow-xl overflow-hidden"
+          >
+            <div className="px-4 py-4 space-y-1">
+              {navLinks.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="flex items-center gap-3 px-4 py-3.5 text-sm font-medium text-stone-700 dark:text-stone-300 hover:bg-stone-100 dark:hover:bg-stone-800 rounded-xl transition-colors"
+                >
+                  <link.icon className="h-5 w-5 text-green-600" />
+                  {link.label}
+                </Link>
+              ))}
             </div>
-          </div>
-        </div>
-      )}
+          </motion.div>
+        )}
+      </AnimatePresence>
     </nav>
   );
 }

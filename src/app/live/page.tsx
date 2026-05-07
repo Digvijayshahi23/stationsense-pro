@@ -1,122 +1,146 @@
 'use client';
 
 import { useState } from 'react';
-import { Search, Train, Ticket, AlertCircle } from 'lucide-react';
-import { Input } from '@/components/ui/input';
-import { Button } from '@/components/ui/button';
-import { Card, CardContent } from '@/components/ui/card';
+import { motion, AnimatePresence } from 'framer-motion';
+import { Radio, Search, MapPin, Clock, Train, AlertCircle, ArrowRight, User, CheckCircle2 } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
-import { PNRStatus } from '@/lib/railway-api';
-import { Skeleton } from '@/components/ui/skeleton';
+import type { PNRStatus } from '@/lib/railway-api';
 
-export default function LivePage() {
+export default function LiveStatusPage() {
   const [pnr, setPnr] = useState('');
-  const [pnrStatus, setPnrStatus] = useState<PNRStatus | null>(null);
+  const [status, setStatus] = useState<PNRStatus | null>(null);
   const [loading, setLoading] = useState(false);
-  const [error, setError] = useState(false);
+  const [error, setError] = useState('');
 
-  const handlePNRSearch = async (e: React.FormEvent) => {
+  const handleSearch = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (pnr.length !== 10) return;
-    
+    if (pnr.length !== 10) {
+      setError('Please enter a valid 10-digit PNR number');
+      return;
+    }
     setLoading(true);
-    setError(false);
-    setPnrStatus(null);
+    setError('');
     try {
       const res = await fetch(`/api/live/pnr/${pnr}`);
-      if (!res.ok) throw new Error('Failed to fetch');
+      if (!res.ok) throw new Error();
       const data = await res.json();
-      setPnrStatus(data);
-    } catch (e) {
-      setError(true);
+      setStatus(data);
+    } catch {
+      setError('Failed to fetch PNR status. Please check the number and try again.');
     } finally {
       setLoading(false);
     }
   };
 
   return (
-    <div className="min-h-screen bg-zinc-50 dark:bg-zinc-950 py-12">
+    <div className="min-h-screen bg-[#fdfbf7] dark:bg-[#0c0a09] pt-24 pb-20">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         
+        {/* Header */}
         <div className="text-center mb-12">
-          <h1 className="text-4xl font-bold tracking-tight mb-4 text-zinc-900 dark:text-white">
-            Live Status & PNR
+          <div className="inline-flex items-center gap-2 bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 px-4 py-1.5 rounded-full text-sm font-medium mb-4">
+            <Radio className="h-4 w-4 animate-pulse" /> Live Tracking
+          </div>
+          <h1 className="font-heading text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-stone-900 dark:text-white">
+            PNR Status
           </h1>
-          <p className="text-zinc-500 max-w-xl mx-auto">
-            Check your real-time PNR status and live train tracking instantly with our robust railway integration.
+          <p className="text-stone-500 text-lg">
+            Check real-time PNR status, seat availability, and journey details.
           </p>
         </div>
 
-        <div className="bg-white dark:bg-zinc-900 rounded-3xl shadow-xl p-6 sm:p-10 mb-8 border border-zinc-200 dark:border-zinc-800">
-          <div className="flex items-center gap-3 mb-6">
-            <Ticket className="h-6 w-6 text-emerald-600" />
-            <h2 className="text-2xl font-bold">Check PNR Status</h2>
-          </div>
-          
-          <form onSubmit={handlePNRSearch} className="flex gap-4 max-w-xl">
+        {/* Search Box */}
+        <div className="card-premium rounded-3xl p-6 md:p-8 mb-8">
+          <form onSubmit={handleSearch} className="flex flex-col md:flex-row gap-4">
             <div className="relative flex-1">
-              <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-zinc-400" />
-              <Input 
-                type="text" 
-                placeholder="Enter 10-digit PNR Number" 
-                className="pl-10 h-14 text-lg bg-zinc-50 dark:bg-zinc-950 border-zinc-200 dark:border-zinc-800 focus-visible:ring-emerald-500"
+              <Search className="absolute left-4 top-1/2 -translate-y-1/2 h-5 w-5 text-stone-400" />
+              <input
+                type="text"
+                placeholder="Enter 10-digit PNR number"
+                className="w-full bg-stone-50 dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-2xl h-14 pl-12 pr-4 text-lg font-medium focus:outline-none focus:ring-2 focus:ring-green-500/50"
                 value={pnr}
                 onChange={(e) => setPnr(e.target.value.replace(/\D/g, '').slice(0, 10))}
+                maxLength={10}
               />
             </div>
-            <Button type="submit" disabled={pnr.length !== 10 || loading} className="h-14 px-8 bg-emerald-600 hover:bg-emerald-700 text-white font-medium text-lg">
-              Check
-            </Button>
+            <button
+              type="submit"
+              disabled={loading || pnr.length !== 10}
+              className="bg-gradient-to-r from-green-600 to-emerald-600 text-white rounded-2xl px-8 h-14 font-bold hover:shadow-lg hover:shadow-green-500/20 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
+            >
+              {loading ? <span className="animate-pulse">Checking...</span> : 'Check Status'}
+            </button>
           </form>
-
-          {loading && (
-            <div className="mt-8 space-y-4">
-              <Skeleton className="h-24 w-full rounded-2xl" />
-            </div>
-          )}
-
-          {error && (
-            <div className="mt-8 p-4 bg-red-50 dark:bg-red-900/10 text-red-600 dark:text-red-400 rounded-2xl flex items-center gap-3">
-              <AlertCircle className="h-5 w-5" />
-              Unable to fetch PNR status. Please check the number and try again.
-            </div>
-          )}
-
-          {pnrStatus && (
-            <div className="mt-8 bg-emerald-50 dark:bg-emerald-900/10 border border-emerald-100 dark:border-emerald-900/30 rounded-2xl p-6">
-              <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6 gap-4">
-                <div>
-                  <div className="text-sm text-zinc-500 mb-1">PNR Number</div>
-                  <div className="text-2xl font-bold tracking-wider">{pnrStatus.pnr}</div>
-                </div>
-                <div className="flex items-center gap-4">
-                  <Badge className="bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300 text-sm px-3 py-1">
-                    {pnrStatus.chartPrepared ? 'Chart Prepared' : 'Chart Not Prepared'}
-                  </Badge>
-                  <div className="flex items-center gap-2 font-semibold">
-                    <Train className="h-5 w-5 text-zinc-400" />
-                    {pnrStatus.trainNumber}
-                  </div>
-                </div>
-              </div>
-
-              <div className="space-y-3">
-                {pnrStatus.passengers.map((p, idx) => (
-                  <div key={idx} className="flex justify-between items-center bg-white dark:bg-zinc-900 p-4 rounded-xl border border-emerald-100 dark:border-emerald-900/30">
-                    <div className="font-medium text-zinc-700 dark:text-zinc-300">Passenger {idx + 1}</div>
-                    <div className="flex items-center gap-3">
-                      <span className="font-bold text-lg">{p.seat}</span>
-                      <Badge className={p.status === 'CNF' ? 'bg-emerald-500 text-white' : 'bg-orange-500 text-white'}>
-                        {p.status}
-                      </Badge>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          )}
+          {error && <p className="text-red-500 text-sm mt-3 flex items-center gap-1.5"><AlertCircle className="h-4 w-4" /> {error}</p>}
         </div>
 
+        {/* Results */}
+        <AnimatePresence mode="wait">
+          {status && (
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -20 }}
+              className="space-y-6"
+            >
+              {/* Journey Info */}
+              <div className="card-premium rounded-3xl p-6 md:p-8 relative overflow-hidden">
+                <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-500 to-cyan-500" />
+                <div className="flex flex-col md:flex-row justify-between gap-6">
+                  <div>
+                    <h3 className="text-2xl font-bold text-stone-900 dark:text-white mb-1 flex items-center gap-2">
+                      <Train className="h-6 w-6 text-blue-500" /> {status.trainNumber} - {status.trainName}
+                    </h3>
+                    <p className="text-stone-500 flex items-center gap-1.5"><Clock className="h-4 w-4" /> Journey Date: <strong className="text-stone-700 dark:text-stone-300">{status.dateOfJourney}</strong></p>
+                  </div>
+                  <div className="flex items-center gap-4 bg-stone-50 dark:bg-stone-900/50 p-4 rounded-2xl">
+                    <div className="text-center">
+                      <p className="text-[10px] text-stone-400 uppercase font-bold tracking-wider">From</p>
+                      <p className="font-bold text-lg text-stone-900 dark:text-white">{status.from}</p>
+                    </div>
+                    <ArrowRight className="text-stone-300 h-5 w-5" />
+                    <div className="text-center">
+                      <p className="text-[10px] text-stone-400 uppercase font-bold tracking-wider">To</p>
+                      <p className="font-bold text-lg text-stone-900 dark:text-white">{status.to}</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Passengers */}
+              <div className="card-premium rounded-3xl p-6 md:p-8">
+                <div className="flex items-center justify-between mb-6">
+                  <h3 className="text-lg font-bold text-stone-900 dark:text-white flex items-center gap-2">
+                    <User className="h-5 w-5 text-green-500" /> Passenger Details
+                  </h3>
+                  <Badge variant="outline" className={status.chartPrepared ? "border-green-500 text-green-600 bg-green-50" : "border-amber-500 text-amber-600 bg-amber-50"}>
+                    {status.chartPrepared ? 'Chart Prepared' : 'Chart Not Prepared'}
+                  </Badge>
+                </div>
+                
+                <div className="space-y-3">
+                  {status.passengers.map((p, i) => (
+                    <div key={i} className="flex items-center justify-between p-4 bg-stone-50 dark:bg-stone-900/50 rounded-2xl border border-stone-100 dark:border-stone-800">
+                      <div className="flex items-center gap-4">
+                        <div className="w-8 h-8 rounded-full bg-stone-200 dark:bg-stone-800 flex items-center justify-center text-xs font-bold text-stone-500">
+                          P{i+1}
+                        </div>
+                        <div>
+                          <p className="text-sm font-bold text-stone-900 dark:text-white">Coach: {p.coach}</p>
+                          <p className="text-xs text-stone-500">Seat: {p.seat}</p>
+                        </div>
+                      </div>
+                      <Badge className={p.status === 'CNF' ? 'bg-green-100 text-green-700 hover:bg-green-100' : 'bg-amber-100 text-amber-700 hover:bg-amber-100'}>
+                        {p.status === 'CNF' ? <CheckCircle2 className="h-3 w-3 mr-1" /> : <Clock className="h-3 w-3 mr-1" />}
+                        {p.status === 'CNF' ? 'Confirmed' : p.status}
+                      </Badge>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
       </div>
     </div>
   );
