@@ -4,28 +4,29 @@ import { Hero } from '@/components/hero';
 import { StationCarousel } from '@/components/station-carousel';
 import { motion } from 'framer-motion';
 import { Train, Shield, Accessibility, MapPin, Zap, Users, Brain, Mic } from 'lucide-react';
-
-const FEATURES = [
-  { icon: Train, title: 'Live Train Intelligence', desc: 'Real-time arrivals, departures, platform info, and delay alerts for every station.', color: 'from-green-500 to-emerald-600' },
-  { icon: Shield, title: 'Safety & Emergency', desc: 'One-tap emergency calls, SOS button, and nearest police & medical assistance.', color: 'from-red-500 to-rose-600' },
-  { icon: Accessibility, title: 'Accessibility Guide', desc: 'Wheelchair routes, ramps, lifts, porter services, and barrier-free navigation.', color: 'from-blue-500 to-indigo-600' },
-  { icon: MapPin, title: 'Facility Locator', desc: 'Find charging ports, washrooms, food stalls, and waiting rooms with crowd levels.', color: 'from-amber-500 to-orange-600' },
-  { icon: Brain, title: 'AI Assistant', desc: 'Ask anything about stations in 8 languages. Voice-enabled smart travel companion.', color: 'from-violet-500 to-purple-600' },
-  { icon: Users, title: 'Crowd Intelligence', desc: 'Real-time crowd levels, hourly predictions, and platform-wise congestion data.', color: 'from-teal-500 to-cyan-600' },
-];
-
-const STATS = [
-  { value: '8,500+', label: 'Stations Covered' },
-  { value: '13,000+', label: 'Daily Trains' },
-  { value: '23M+', label: 'Daily Travelers' },
-  { value: '8', label: 'Languages Supported' },
-];
-
+import { useTranslations } from 'next-intl';
 import { useEffect } from 'react';
 
 export default function Home() {
+  const t = useTranslations('Home');
+
+  const FEATURES = [
+    { icon: Train, title: 'Live Train Intelligence', desc: 'Real-time arrivals, departures, platform info, and delay alerts for every station.', color: 'from-green-500 to-emerald-600' },
+    { icon: Shield, title: 'Safety & Emergency', desc: 'One-tap emergency calls, SOS button, and nearest police & medical assistance.', color: 'from-red-500 to-rose-600' },
+    { icon: Accessibility, title: 'Accessibility Guide', desc: 'Wheelchair routes, ramps, lifts, porter services, and barrier-free navigation.', color: 'from-blue-500 to-indigo-600' },
+    { icon: MapPin, title: 'Facility Locator', desc: 'Find charging ports, washrooms, food stalls, and waiting rooms with crowd levels.', color: 'from-amber-500 to-orange-600' },
+    { icon: Brain, title: 'AI Assistant', desc: 'Ask anything about stations in 11 languages. Voice-enabled smart travel companion.', color: 'from-violet-500 to-purple-600' },
+    { icon: Users, title: 'Crowd Intelligence', desc: 'Real-time crowd levels, hourly predictions, and platform-wise congestion data.', color: 'from-teal-500 to-cyan-600' },
+  ];
+
+  const STATS = [
+    { value: '8,500+', label: 'Stations Covered' },
+    { value: '13,000+', label: 'Daily Trains' },
+    { value: '23M+', label: 'Daily Travelers' },
+    { value: '11', label: 'Languages Supported' },
+  ];
+
   useEffect(() => {
-    // Prefetch images for top hubs to eliminate loading delay
     const hubs = ['NDLS', 'CSMT', 'SBC', 'HWH', 'MAS', 'BSB', 'ANVT'];
     hubs.forEach(code => {
       fetch(`/api/station-images/${code}`).catch(() => {});
@@ -35,10 +36,8 @@ export default function Home() {
   return (
     <div className="flex flex-col min-h-screen">
       <Hero />
-
       <StationCarousel />
 
-      {/* Features Section */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-[#fdfbf7] dark:bg-[#0c0a09]">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-14">
@@ -78,7 +77,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Stats Section */}
       <section className="py-16 px-4 bg-gradient-to-r from-green-700 via-green-600 to-emerald-600">
         <div className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8">
           {STATS.map((stat, i) => (
@@ -97,7 +95,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* AI Teaser */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-stone-950 text-white">
         <div className="max-w-5xl mx-auto text-center">
           <motion.div
@@ -116,7 +113,7 @@ export default function Home() {
               </span>
             </h2>
             <p className="text-stone-400 max-w-2xl mx-auto text-lg mb-8">
-              Ask anything about any station. Get instant answers about platforms, facilities, accessibility, hotels, transport, and more — in 8 Indian languages.
+              Ask anything about any station. Get instant answers about platforms, facilities, accessibility, hotels, transport, and more — in 11 Indian languages.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               {['Where is the cloak room?', 'Is wheelchair available?', 'Best hotel nearby?', 'Emergency help'].map((q) => (

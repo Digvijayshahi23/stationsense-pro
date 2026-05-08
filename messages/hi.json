@@ -1,0 +1,32 @@
+{
+  "Home": {
+    "title": "StationSense",
+    "subtitle": "भारत का सबसे स्मार्ट बहुभाषी AI रेलवे इंटेलिजेंस इकोसिस्टम।",
+    "searchPlaceholder": "स्टेशन खोजें (उदा. NDLS, मुंबई, दिल्ली)",
+    "featuredStations": "विशेष स्टेशन",
+    "liveIntelligence": "लाइव इंटेलिजेंस",
+    "emergency": "आपातकालीन सहायता"
+  },
+  "Station": {
+    "facilities": "स्टेशन की सुविधाएं",
+    "liveStatus": "लाइव स्थिति",
+    "crowd": "भीड़ का स्तर",
+    "accessibility": "अभिगम्यता",
+    "charging": "चार्जिंग पॉइंट",
+    "washrooms": "शौचालय",
+    "emergency": "आपातकालीन संपर्क",
+    "hotels": "आस-पास के होटल",
+    "transport": "परिवहन विकल्प",
+    "featuredStations": "प्रीमियम हब"
+  },
+  "Facilities": {
+    "available": "उपलब्ध",
+    "crowded": "भीड़भाड़",
+    "maintenance": "रखरखाव के अधीन",
+    "platform": "प्लेटफॉर्म",
+    "count": "मात्रा",
+    "fastCharging": "फास्ट चार्जिंग",
+    "cleanliness": "स्वच्छता",
+    "accessible": "सुलभ"
+  }
+}

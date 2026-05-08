@@ -1,10 +1,14 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
-import "./globals.css";
+import {NextIntlClientProvider} from 'next-intl';
+import {getMessages, setRequestLocale} from 'next-intl/server';
+import {notFound} from 'next/navigation';
+import {routing} from '@/i18n/routing';
+import "../globals.css";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { Providers } from "@/components/providers";
-import { AIAssistant } from "@/components/ai-assistant";
+import { MultilingualAssistant } from "@/components/ai/multilingual-assistant";
 import { SOSButton } from "@/components/sos-button";
 
 const inter = Inter({
@@ -51,14 +55,25 @@ export const viewport: Viewport = {
   ],
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
-}: Readonly<{
+  params
+}: {
   children: React.ReactNode;
-}>) {
+  params: Promise<{locale: string}>;
+}) {
+  const {locale} = await params;
+
+  if (!routing.locales.includes(locale as any)) {
+    notFound();
+  }
+
+  setRequestLocale(locale);
+  const messages = await getMessages();
+
   return (
     <html
-      lang="en"
+      lang={locale}
       className={`${inter.variable} ${playfair.variable} h-full`}
       suppressHydrationWarning
     >
@@ -66,13 +81,15 @@ export default function RootLayout({
         className="min-h-full flex flex-col bg-[#fdfbf7] dark:bg-[#0c0a09] text-stone-900 dark:text-stone-50 antialiased"
         suppressHydrationWarning
       >
-        <Providers>
-          <Navbar />
-          <main className="flex-1">{children}</main>
-          <Footer />
-          <AIAssistant />
-          <SOSButton />
-        </Providers>
+        <NextIntlClientProvider messages={messages}>
+          <Providers>
+            <Navbar />
+            <main className="flex-1">{children}</main>
+            <Footer />
+            <MultilingualAssistant />
+            <SOSButton />
+          </Providers>
+        </NextIntlClientProvider>
       </body>
     </html>
   );

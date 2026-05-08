@@ -198,8 +198,8 @@ export function Hero() {
             <div className="flex items-center gap-2 pr-1">
               <button
                 className={`p-2.5 rounded-xl transition-all ${isListening
-                    ? 'text-red-500 bg-red-100 animate-pulse'
-                    : 'text-stone-400 hover:text-green-500 hover:bg-white/10 group-focus-within:hover:bg-stone-100'
+                  ? 'text-red-500 bg-red-100 animate-pulse'
+                  : 'text-stone-400 hover:text-green-500 hover:bg-white/10 group-focus-within:hover:bg-stone-100'
                   }`}
                 onClick={startVoiceSearch}
                 aria-label="Voice search"

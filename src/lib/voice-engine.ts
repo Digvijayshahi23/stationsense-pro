@@ -12,7 +12,7 @@ export const SUPPORTED_LANGUAGES = [
 
 export type LanguageCode = (typeof SUPPORTED_LANGUAGES)[number]['code'];
 
-export type Intent = 
+export type Intent =
   | { type: 'NAVIGATE'; path: string }
   | { type: 'WAKE_WORD' }
   | { type: 'UNKNOWN'; query: string };
@@ -22,7 +22,7 @@ export type Intent =
  */
 function parseIntent(transcript: string): Intent {
   const lower = transcript.toLowerCase();
-  
+
   // 1. Wake Words
   if (/(hey|hello) sense|sense ai|rail assistant/.test(lower)) {
     return { type: 'WAKE_WORD' };
@@ -51,7 +51,7 @@ export function startContinuousRecognition(
   onError: (error: string) => void
 ): { stop: () => void; isActive: () => boolean } | null {
   if (typeof window === 'undefined') return null;
-  
+
   const SpeechRecognition = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
   if (!SpeechRecognition) {
     onError('Speech recognition is not supported in this browser.');
@@ -84,7 +84,7 @@ export function startContinuousRecognition(
     }
 
     if (interimTranscript) onInterimResult(interimTranscript);
-    
+
     if (finalTranscript) {
       const intent = parseIntent(finalTranscript);
       onFinalResult(finalTranscript.trim(), intent);
@@ -112,7 +112,7 @@ export function startContinuousRecognition(
   return {
     stop: () => {
       active = false;
-      try { recognition.stop(); } catch (e) {}
+      try { recognition.stop(); } catch (e) { }
     },
     isActive: () => active
   };

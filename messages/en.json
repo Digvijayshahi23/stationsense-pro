@@ -1,0 +1,45 @@
+{
+  "Home": {
+    "title": "StationSense",
+    "subtitle": "India's smartest multilingual AI railway intelligence ecosystem.",
+    "searchPlaceholder": "Search station (e.g. NDLS, Mumbai, दिल्ली)",
+    "featuredStations": "Featured Stations",
+    "liveIntelligence": "Live Intelligence",
+    "emergency": "Emergency Help"
+  },
+  "Station": {
+    "facilities": "Station Facilities",
+    "liveStatus": "Live Status",
+    "crowd": "Crowd Level",
+    "accessibility": "Accessibility",
+    "charging": "Charging Points",
+    "washrooms": "Washrooms",
+    "emergency": "Emergency Contacts",
+    "hotels": "Nearby Hotels",
+    "transport": "Transport Options",
+    "featuredStations": "Premium Hubs"
+  },
+  "Facilities": {
+    "available": "Available",
+    "crowded": "Crowded",
+    "maintenance": "Under Maintenance",
+    "platform": "Platform",
+    "count": "Quantity",
+    "fastCharging": "Fast Charging",
+    "cleanliness": "Cleanliness",
+    "accessible": "Accessible"
+  },
+  "Languages": {
+    "en": "English",
+    "hi": "Hindi",
+    "bn": "Bengali",
+    "ta": "Tamil",
+    "te": "Telugu",
+    "mr": "Marathi",
+    "gu": "Gujarati",
+    "pa": "Punjabi",
+    "ml": "Malayalam",
+    "kn": "Kannada",
+    "ur": "Urdu"
+  }
+}
