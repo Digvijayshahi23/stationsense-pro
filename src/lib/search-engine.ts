@@ -79,7 +79,7 @@ class SearchEngine {
   private phoneticMap: Map<string, Station[]> = new Map();
   private isLoaded = false;
 
-  private constructor() {}
+  private constructor() { }
 
   public static getInstance(): SearchEngine {
     if (!SearchEngine.instance) {
@@ -98,14 +98,14 @@ class SearchEngine {
       // Build code map (O(1) lookup)
       for (const station of this.stations) {
         this.codeMap.set(station.code.toLowerCase(), station);
-        
+
         // Build alias map (one alias can map to multiple stations — e.g. city name)
         const keys = [
           station.name.toLowerCase(),
           station.city.toLowerCase(),
           ...(station.aliases || []).map((a: string) => a.toLowerCase()),
         ];
-        
+
         for (const key of keys) {
           if (!this.aliasMap.has(key)) {
             this.aliasMap.set(key, []);
@@ -181,11 +181,11 @@ class SearchEngine {
     if (resultSet.size < 15) {
       for (const station of this.stations) {
         if (resultSet.has(station.code)) continue;
-        
+
         const codeLower = station.code.toLowerCase();
         const nameLower = station.name.toLowerCase();
         const cityLower = station.city.toLowerCase();
-        
+
         if (codeLower.startsWith(q) || nameLower.startsWith(q) || cityLower.startsWith(q)) {
           resultSet.set(station.code, { station, score: 0.1 });
         }
@@ -198,11 +198,11 @@ class SearchEngine {
     if (resultSet.size < 15) {
       for (const station of this.stations) {
         if (resultSet.has(station.code)) continue;
-        
+
         const codeLower = station.code.toLowerCase();
         const nameLower = station.name.toLowerCase();
         const cityLower = station.city.toLowerCase();
-        
+
         if (codeLower.includes(q) || nameLower.includes(q) || cityLower.includes(q)) {
           resultSet.set(station.code, { station, score: 0.2 });
         }

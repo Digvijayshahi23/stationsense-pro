@@ -42,7 +42,7 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-sm text-stone-400 max-w-sm leading-relaxed mb-6">
-              India&apos;s premier AI-powered railway intelligence platform. Real-time insights, 
+              India&apos;s premier AI-powered railway intelligence platform. Real-time insights,
               accessibility guidance, and smart travel assistance for 8,500+ stations nationwide.
             </p>
             <div className="flex items-center gap-3">

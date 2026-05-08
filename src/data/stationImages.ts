@@ -1,4 +1,4 @@
-export const verifiedStationImages: Record<string, { hero: string; exterior: string; platform: string; gallery: string[] }> = {
+export const stationImages: Record<string, { hero: string; exterior: string; platform: string; gallery: string[] }> = {
   NDLS: {
     hero: "https://upload.wikimedia.org/wikipedia/commons/4/4b/New_Delhi_Railway_Station.jpg",
     exterior: "https://upload.wikimedia.org/wikipedia/commons/4/4b/New_Delhi_Railway_Station.jpg",
@@ -57,6 +57,18 @@ export const verifiedStationImages: Record<string, { hero: string; exterior: str
     hero: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Anand_Vihar_Terminal_-_Main_Building.JPG/1280px-Anand_Vihar_Terminal_-_Main_Building.JPG",
     exterior: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Anand_Vihar_Terminal_-_Main_Building.JPG/1280px-Anand_Vihar_Terminal_-_Main_Building.JPG",
     platform: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Anand_Vihar_Platform.jpg/1280px-Anand_Vihar_Platform.jpg",
+    gallery: []
+  },
+  CNB: {
+    hero: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Kanpur_Central_Railway_Station_Building_%28Cant_Side_View%29.jpg/1280px-Kanpur_Central_Railway_Station_Building_%28Cant_Side_View%29.jpg",
+    exterior: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Kanpur_Central_Railway_Station_Building_%28Cant_Side_View%29.jpg/1280px-Kanpur_Central_Railway_Station_Building_%28Cant_Side_View%29.jpg",
+    platform: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Kanpur_Central_Platform.jpg/1280px-Kanpur_Central_Platform.jpg",
+    gallery: []
+  },
+  HYB: {
+    hero: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Hyderabad_Deccan_Railway_Station.jpg/1280px-Hyderabad_Deccan_Railway_Station.jpg",
+    exterior: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Hyderabad_Deccan_Railway_Station.jpg/1280px-Hyderabad_Deccan_Railway_Station.jpg",
+    platform: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Hyderabad_Deccan_Station_Platform.jpg/1280px-Hyderabad_Deccan_Station_Platform.jpg",
     gallery: []
   }
 };

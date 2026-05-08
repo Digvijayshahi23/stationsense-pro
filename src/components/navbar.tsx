@@ -26,11 +26,10 @@ export function Navbar() {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-        scrolled
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${scrolled
           ? 'bg-white/90 dark:bg-stone-950/90 backdrop-blur-xl border-b border-stone-200/50 dark:border-stone-800/50 shadow-sm'
           : 'bg-transparent border-b border-transparent'
-      }`}
+        }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
@@ -44,11 +43,10 @@ export function Navbar() {
               <div className="bg-gradient-to-br from-green-600 to-emerald-600 p-1.5 rounded-xl group-hover:scale-105 transition-transform shadow-lg shadow-green-600/20">
                 <Train className="h-5 w-5 text-white" />
               </div>
-              <span className={`font-heading font-bold text-xl tracking-tight transition-colors ${
-                scrolled
+              <span className={`font-heading font-bold text-xl tracking-tight transition-colors ${scrolled
                   ? 'text-stone-900 dark:text-white'
                   : 'text-white'
-              }`}>
+                }`}>
                 Station<span className="text-green-500">Sense</span>
               </span>
             </Link>
@@ -60,11 +58,10 @@ export function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`text-sm font-medium px-4 py-2 rounded-xl transition-all ${
-                  scrolled
+                className={`text-sm font-medium px-4 py-2 rounded-xl transition-all ${scrolled
                     ? 'text-stone-600 dark:text-stone-300 hover:text-green-600 dark:hover:text-green-400 hover:bg-stone-100 dark:hover:bg-stone-800'
                     : 'text-stone-200 hover:text-white hover:bg-white/10'
-                }`}
+                  }`}
               >
                 {link.label}
               </Link>
@@ -74,20 +71,18 @@ export function Navbar() {
           {/* Right Actions */}
           <div className="flex items-center gap-2">
             <Link href="/">
-              <button className={`hidden md:flex p-2 rounded-xl transition-all ${
-                scrolled
+              <button className={`hidden md:flex p-2 rounded-xl transition-all ${scrolled
                   ? 'text-stone-600 dark:text-stone-300 hover:bg-stone-100 dark:hover:bg-stone-800'
                   : 'text-stone-200 hover:bg-white/10'
-              }`}>
+                }`}>
                 <Search className="h-5 w-5" />
               </button>
             </Link>
             <button
-              className={`md:hidden p-2 rounded-xl transition-all ${
-                scrolled
+              className={`md:hidden p-2 rounded-xl transition-all ${scrolled
                   ? 'text-stone-600 dark:text-stone-300'
                   : 'text-white'
-              }`}
+                }`}
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               aria-label="Toggle mobile menu"
             >

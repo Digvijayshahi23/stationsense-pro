@@ -14,7 +14,7 @@ export default function AccessibilityPage() {
   return (
     <div className="min-h-screen bg-[#fdfbf7] dark:bg-[#0c0a09] pt-24 pb-20">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         {/* Header */}
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 px-4 py-1.5 rounded-full text-sm font-medium mb-4">
@@ -24,7 +24,7 @@ export default function AccessibilityPage() {
             Accessibility Guide
           </h1>
           <p className="text-stone-500 text-lg max-w-2xl mx-auto">
-            StationSense is committed to making railway travel accessible for everyone. 
+            StationSense is committed to making railway travel accessible for everyone.
             Find detailed accessibility information for over 8,500 stations.
           </p>
         </div>

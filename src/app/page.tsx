@@ -21,7 +21,17 @@ const STATS = [
   { value: '8', label: 'Languages Supported' },
 ];
 
+import { useEffect } from 'react';
+
 export default function Home() {
+  useEffect(() => {
+    // Prefetch images for top hubs to eliminate loading delay
+    const hubs = ['NDLS', 'CSMT', 'SBC', 'HWH', 'MAS', 'BSB', 'ANVT'];
+    hubs.forEach(code => {
+      fetch(`/api/station-images/${code}`).catch(() => {});
+    });
+  }, []);
+
   return (
     <div className="flex flex-col min-h-screen">
       <Hero />

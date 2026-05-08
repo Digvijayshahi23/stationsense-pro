@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { getStationImagesSet } from '@/lib/station-images';
+import { getStationImages } from '@/lib/station-images';
 
 type Context = {
   params: Promise<{ code: string }>
@@ -11,9 +11,14 @@ export async function GET(request: Request, context: Context) {
   const name = searchParams.get('name') || code;
 
   try {
-    const imageSet = await getStationImagesSet(code, name);
-    return NextResponse.json(imageSet);
+    const imageResponse = await getStationImages(code, name);
+    return NextResponse.json(imageResponse, {
+      headers: {
+        'Cache-Control': 'public, s-maxage=86400, stale-while-revalidate=3600',
+      },
+    });
   } catch (error) {
-    return NextResponse.json({ error: 'Failed to fetch image set' }, { status: 500 });
+    console.error(`[API] Station images fetch error for ${code}:`, error);
+    return NextResponse.json({ error: 'Failed to fetch station images' }, { status: 500 });
   }
 }

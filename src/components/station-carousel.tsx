@@ -16,66 +16,89 @@ function StationCard({ station, index }: { station: PremiumStation; index: numbe
     fetch(`/api/station-images/${station.code}?name=${encodeURIComponent(station.name)}`)
       .then(res => res.json())
       .then(data => {
-        if (data.exterior) {
-          setImgSrc(data.exterior);
-        } else {
-          setError(true);
-        }
+        if (data.exterior) setImgSrc(data.exterior);
+        else if (data.hero) setImgSrc(data.hero);
+        else if (data.card) setImgSrc(data.card);
+        else setError(true);
       })
       .catch(() => setError(true));
   }, [station.code, station.name]);
 
-  // Fallback to a high-quality deterministic unsplash image if API fails
-  const fallbackUrl = `https://images.unsplash.com/photo-1515165562839-978bbcf18277?auto=format&fit=crop&q=80&w=800&sig=${station.code}`;
+  const seed = station.code.split('').reduce((a, b) => a + b.charCodeAt(0), 0);
+  const fallbackUrl = `https://images.unsplash.com/photo-1515165562839-978bbcf18277?auto=format&fit=crop&q=80&w=800&sig=${seed}`;
   const finalSrc = error || !imgSrc ? (error ? fallbackUrl : null) : imgSrc;
 
   return (
     <Link href={`/station/${station.code.toLowerCase()}`}>
       <motion.div
-        whileHover={{ y: -6, scale: 1.02 }}
-        className="card-premium rounded-[2rem] overflow-hidden cursor-pointer group h-full flex flex-col border border-white/10 shadow-2xl relative"
+        whileHover={{ y: -8, scale: 1.02 }}
+        className="card-premium rounded-[2.5rem] overflow-hidden cursor-pointer group h-full flex flex-col border border-white/5 shadow-2xl relative bg-stone-950"
       >
-        <div className="relative h-64 overflow-hidden bg-stone-900">
+        <div className="relative h-64 overflow-hidden">
           {(!imgSrc && !error) && (
-            <div className="absolute inset-0 animate-pulse bg-gradient-to-br from-stone-800 to-stone-900" />
+            <div className="absolute inset-0 animate-shimmer bg-gradient-to-r from-stone-900 via-stone-800 to-stone-900 bg-[length:200%_100%]" />
           )}
-          
+
           {finalSrc && (
-            <Image 
-              src={finalSrc} 
-              alt={station.name} 
-              fill 
+            <Image
+              src={finalSrc}
+              alt={station.name}
+              fill
               priority={index < 4}
-              className="object-cover group-hover:scale-110 transition-transform duration-1000 ease-out brightness-[0.85] group-hover:brightness-100" 
-              unoptimized={false}
+              className="object-cover group-hover:scale-110 transition-transform duration-1000 ease-out brightness-[0.9] group-hover:brightness-110"
               onError={() => setError(true)}
             />
           )}
 
-          {/* Cinematic Overlays */}
-          <div className="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-900/40 to-transparent opacity-80 group-hover:opacity-60 transition-opacity duration-500" />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-transparent" />
-          
-          <div className="absolute top-4 left-4 flex gap-2">
-            <span className="bg-white/10 backdrop-blur-md text-white text-[10px] font-bold px-3 py-1.5 rounded-full border border-white/20 shadow-xl">{station.code}</span>
+          {/* Cinematic Premium Overlays */}
+          <div className="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90 group-hover:opacity-70 transition-opacity duration-700" />
+          <div className="absolute inset-0 bg-gradient-to-b from-stone-950/40 via-transparent to-transparent opacity-60" />
+
+          {/* Metadata Badges */}
+          <div className="absolute top-5 left-5 flex gap-2">
+            <div className="bg-white/10 backdrop-blur-xl text-white text-[10px] font-bold px-3.5 py-1.5 rounded-full border border-white/20 shadow-2xl flex items-center gap-1.5">
+              <div className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse" />
+              {station.code}
+            </div>
             {station.featured && (
-              <span className="bg-amber-500 text-white text-[10px] font-bold px-3 py-1.5 rounded-full flex items-center gap-1 shadow-xl">
-                <Star className="h-2.5 w-2.5 fill-current" /> Premium
-              </span>
+              <div className="bg-amber-500/90 backdrop-blur-md text-white text-[10px] font-bold px-3.5 py-1.5 rounded-full flex items-center gap-1.5 shadow-2xl">
+                <Star className="h-2.5 w-2.5 fill-current" /> ELITE HUB
+              </div>
             )}
           </div>
-          
-          <div className="absolute bottom-5 left-5 right-5">
-            <span className="text-[10px] font-bold text-green-400 uppercase tracking-widest mb-1 block">{station.zone} Zone</span>
-            <h3 className="font-heading text-2xl font-bold text-white leading-tight drop-shadow-md">{station.name}</h3>
+
+          {/* Station Identity */}
+          <div className="absolute bottom-6 left-6 right-6">
+            <div className="flex items-center gap-2 mb-1.5">
+              <span className="text-[10px] font-bold text-green-400 uppercase tracking-[0.3em]">{station.zone}</span>
+              <div className="w-1 h-1 rounded-full bg-white/30" />
+              <span className="text-[10px] font-bold text-white/60 uppercase tracking-[0.3em]">Division</span>
+            </div>
+            <h3 className="font-heading text-2xl font-bold text-white leading-tight drop-shadow-2xl group-hover:text-green-50 tracking-tight">{station.name}</h3>
           </div>
         </div>
-        
-        <div className="p-5 bg-white dark:bg-stone-900/50 backdrop-blur-sm flex items-center justify-between text-[11px] text-stone-500 dark:text-stone-400 mt-auto border-t border-white/5">
-          <span className="flex items-center gap-1.5 font-medium"><MapPin className="h-3.5 w-3.5 text-green-500" /> {station.city}</span>
-          <div className="flex items-center gap-3">
-            <span className="flex items-center gap-1.5"><Train className="h-3.5 w-3.5" /> {station.platforms} PLF</span>
-            <span className="flex items-center gap-1.5 text-green-600 dark:text-green-400 font-bold bg-green-500/10 px-2 py-0.5 rounded-md"><Zap className="h-3.5 w-3.5" /> {station.popularity}%</span>
+
+        {/* Bottom Interaction Bar */}
+        <div className="p-6 bg-stone-900/40 backdrop-blur-xl flex items-center justify-between text-[11px] text-white/50 mt-auto border-t border-white/5 group-hover:bg-stone-900/60 transition-colors duration-500">
+          <div className="flex items-center gap-2">
+            <div className="p-1.5 rounded-lg bg-green-500/10">
+              <MapPin className="h-3.5 w-3.5 text-green-500" />
+            </div>
+            <span className="font-semibold text-white/80">{station.city}</span>
+          </div>
+          <div className="flex items-center gap-4">
+            <div className="flex flex-col items-end">
+              <span className="text-[9px] uppercase tracking-tighter opacity-60">Platforms</span>
+              <span className="font-bold text-white/90 flex items-center gap-1">
+                <Train className="h-3 w-3" /> {station.platforms}
+              </span>
+            </div>
+            <div className="flex flex-col items-end">
+              <span className="text-[9px] uppercase tracking-tighter opacity-60">Popularity</span>
+              <span className="font-bold text-green-400 flex items-center gap-1">
+                <Zap className="h-3 w-3 fill-current" /> {station.popularity}%
+              </span>
+            </div>
           </div>
         </div>
       </motion.div>

@@ -34,32 +34,30 @@ export function ImagePipeline({ stationCode, stationName, className = '' }: Imag
     fetchImage();
   }, [stationCode, stationName]);
 
-  // Fallback to a high-quality deterministic unsplash image if API fails
-  const fallbackUrl = `https://images.unsplash.com/photo-1532105956626-9569c03602f6?auto=format&fit=crop&q=80&w=1280&sig=${stationCode}`;
+  const seed = stationCode.split('').reduce((a, b) => a + b.charCodeAt(0), 0);
+  const fallbackUrl = `https://images.unsplash.com/photo-1515165562839-978bbcf18277?auto=format&fit=crop&q=80&w=1280&sig=${seed}_hero`;
   const finalSrc = error || !imgSrc ? (error ? fallbackUrl : null) : imgSrc;
 
   return (
-    <div className={`relative overflow-hidden bg-stone-950 ${className}`}>
-      {/* Cinematic Shimmer */}
+    <div className={`relative overflow-hidden bg-black ${className}`}>
+      {/* Premium Cinematic Shimmer */}
       {!imageLoaded && !error && (
-        <div className="absolute inset-0 bg-stone-900 flex items-center justify-center">
-          <div className="w-full h-full animate-pulse bg-gradient-to-r from-stone-900 via-stone-800 to-stone-900" />
-        </div>
+        <div className="absolute inset-0 bg-stone-900 animate-shimmer bg-gradient-to-r from-stone-950 via-stone-900 to-stone-950 bg-[length:200%_100%]" />
       )}
 
-      {/* Actual Image */}
+      {/* Actual Hero Image */}
       {finalSrc && (
         <motion.div
-          initial={{ opacity: 0, scale: 1.1 }}
-          animate={{ opacity: imageLoaded ? 1 : 0, scale: imageLoaded ? 1 : 1.1 }}
-          transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
+          initial={{ opacity: 0, scale: 1.15 }}
+          animate={{ opacity: imageLoaded ? 1 : 0, scale: imageLoaded ? 1 : 1.15 }}
+          transition={{ duration: 1.8, ease: [0.22, 1, 0.36, 1] }}
           className="absolute inset-0"
         >
           <Image
             src={finalSrc}
-            alt={`${stationName} Railway Station`}
+            alt={`${stationName} Railway Intelligence`}
             fill
-            className="object-cover brightness-[0.7] transition-all duration-1000"
+            className="object-cover brightness-[0.75] contrast-[1.05]"
             priority
             onLoad={() => setImageLoaded(true)}
             onError={() => setError(true)}
@@ -67,14 +65,18 @@ export function ImagePipeline({ stationCode, stationName, className = '' }: Imag
         </motion.div>
       )}
 
-      {/* Cinematic Gradient Overlays */}
-      <div className="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-900/40 to-transparent" />
-      <div className="absolute inset-0 bg-gradient-to-b from-stone-950/40 via-transparent to-transparent" />
+      {/* Cinematic Gradient Overlays (Black Theme) */}
+      <div className="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent opacity-80" />
+      <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-transparent to-transparent opacity-40" />
       
-      {/* Error State Fallback (Textual) */}
+      {/* Light Reflection Detail */}
+      <div className="absolute inset-0 opacity-[0.03] pointer-events-none bg-[url('https://www.transparenttextures.com/patterns/stardust.png')]" />
+
+      {/* Error Fallback */}
       {error && !finalSrc && (
-        <div className="absolute inset-0 bg-stone-900 flex items-center justify-center opacity-40">
-          <span className="text-stone-600 font-bold text-6xl tracking-[0.5em]">{stationCode}</span>
+        <div className="absolute inset-0 bg-stone-950 flex flex-col items-center justify-center text-stone-700">
+          <div className="text-[120px] font-black opacity-10 tracking-tighter leading-none">{stationCode}</div>
+          <div className="text-sm font-bold uppercase tracking-widest opacity-20">Intelligence Offline</div>
         </div>
       )}
     </div>

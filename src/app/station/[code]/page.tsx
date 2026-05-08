@@ -10,6 +10,7 @@ import { ComfortGuide } from '@/components/station/comfort-guide';
 import { HotelsTransport } from '@/components/station/hotels-transport';
 import { LostFound } from '@/components/station/lost-found';
 import { WheelchairGuide } from '@/components/station/wheelchair-guide';
+import { StationGallery } from '@/components/station/station-gallery';
 import { Badge } from '@/components/ui/badge';
 import {
   MapPin, Train, Accessibility, Sofa,
@@ -73,6 +74,9 @@ export default async function StationPage({ params }: Props) {
           <section>
             <LiveTrainStatus stationCode={station.code} />
           </section>
+
+          {/* Gallery */}
+          <StationGallery stationCode={station.code} stationName={station.name} />
 
           {/* Facilities */}
           <section>

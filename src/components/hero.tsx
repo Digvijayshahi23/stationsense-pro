@@ -172,7 +172,7 @@ export function Hero() {
             </span>
           </h1>
           <p className="text-lg sm:text-xl text-stone-300 max-w-2xl mx-auto mb-10 leading-relaxed font-light">
-            AI-powered station intelligence, real-time arrivals, accessibility guidance, 
+            AI-powered station intelligence, real-time arrivals, accessibility guidance,
             and smart travel assistance for{' '}
             <span className="text-white font-semibold">8,500+ stations</span> across India.
           </p>
@@ -197,11 +197,10 @@ export function Hero() {
             />
             <div className="flex items-center gap-2 pr-1">
               <button
-                className={`p-2.5 rounded-xl transition-all ${
-                  isListening
+                className={`p-2.5 rounded-xl transition-all ${isListening
                     ? 'text-red-500 bg-red-100 animate-pulse'
                     : 'text-stone-400 hover:text-green-500 hover:bg-white/10 group-focus-within:hover:bg-stone-100'
-                }`}
+                  }`}
                 onClick={startVoiceSearch}
                 aria-label="Voice search"
               >

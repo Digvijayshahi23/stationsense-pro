@@ -276,8 +276,8 @@ export function AIAssistant() {
               {chatHistory.map((msg) => (
                 <div key={msg.id} className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}>
                   <div className={`max-w-[85%] rounded-2xl p-3 text-sm shadow-sm ${msg.role === 'user'
-                      ? 'bg-green-600 text-white rounded-tr-sm'
-                      : 'bg-white dark:bg-stone-900 text-stone-800 dark:text-stone-200 border border-stone-100 dark:border-stone-800 rounded-tl-sm'
+                    ? 'bg-green-600 text-white rounded-tr-sm'
+                    : 'bg-white dark:bg-stone-900 text-stone-800 dark:text-stone-200 border border-stone-100 dark:border-stone-800 rounded-tl-sm'
                     }`}>
                     {msg.role === 'assistant' ? (
                       <div className="prose prose-sm dark:prose-invert prose-p:leading-relaxed prose-pre:bg-stone-100 dark:prose-pre:bg-stone-800">
@@ -332,8 +332,8 @@ export function AIAssistant() {
                   type="button"
                   onClick={isListening ? stopListening : startListening}
                   className={`p-3 rounded-xl transition-all shadow-sm ${isListening
-                      ? 'bg-red-100 text-red-600 hover:bg-red-200 dark:bg-red-900/30'
-                      : 'bg-white dark:bg-stone-900 text-stone-500 hover:text-green-600 border border-stone-200 dark:border-stone-800'
+                    ? 'bg-red-100 text-red-600 hover:bg-red-200 dark:bg-red-900/30'
+                    : 'bg-white dark:bg-stone-900 text-stone-500 hover:text-green-600 border border-stone-200 dark:border-stone-800'
                     }`}
                 >
                   {isListening ? <StopCircle className="h-5 w-5 animate-pulse" /> : <Mic className="h-5 w-5" />}
