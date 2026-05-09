@@ -86,9 +86,9 @@ const TRAIN_POOLS: Record<string, TrainStatus[]> = {
 export class RailwayAPI {
   static async getLiveStationStatus(stationCode: string): Promise<TrainStatus[]> {
     const cacheKey = `live_station_${stationCode}`;
-    const cached = await cache.get(cacheKey);
+    const cached = await cache.get<TrainStatus[]>(cacheKey);
     if (cached) {
-      return JSON.parse(cached);
+      return cached;
     }
 
     // Simulate API delay
@@ -103,11 +103,11 @@ export class RailwayAPI {
     const pool = TRAIN_POOLS.default;
     const count = 6 + (Math.abs(hash) % 6); // 6-12 trains
     const trains: TrainStatus[] = [];
-    
+
     for (let i = 0; i < count && i < pool.length; i++) {
       const base = pool[i];
       const delayVar = (Math.abs(hash + i * 7) % 4 === 0) ? Math.abs(hash + i) % 60 : base.delayMinutes;
-      
+
       trains.push({
         ...base,
         delayMinutes: delayVar,
@@ -117,15 +117,15 @@ export class RailwayAPI {
       });
     }
 
-    await cache.set(cacheKey, JSON.stringify(trains), 120);
+    await cache.set(cacheKey, trains, 120);
     return trains;
   }
 
   static async getPNRStatus(pnr: string): Promise<PNRStatus> {
     const cacheKey = `pnr_${pnr}`;
-    const cached = await cache.get(cacheKey);
+    const cached = await cache.get<PNRStatus>(cacheKey);
     if (cached) {
-      return JSON.parse(cached);
+      return cached;
     }
 
     await new Promise((resolve) => setTimeout(resolve, 400));
@@ -144,14 +144,14 @@ export class RailwayAPI {
       chartPrepared: true,
     };
 
-    await cache.set(cacheKey, JSON.stringify(mockData), 60);
+    await cache.set(cacheKey, mockData, 60);
     return mockData;
   }
 
   static async getCrowdData(stationCode: string): Promise<CrowdData> {
     const cacheKey = `crowd_${stationCode}`;
-    const cached = await cache.get(cacheKey);
-    if (cached) return JSON.parse(cached);
+    const cached = await cache.get<CrowdData>(cacheKey);
+    if (cached) return cached;
 
     let hash = 0;
     for (let i = 0; i < stationCode.length; i++) {
@@ -160,14 +160,14 @@ export class RailwayAPI {
 
     const currentHour = new Date().getHours();
     const baseCrowd = 30 + (Math.abs(hash) % 40);
-    
+
     // Time-of-day crowd adjustment
-    const timeMultiplier = 
+    const timeMultiplier =
       (currentHour >= 7 && currentHour <= 10) ? 1.4 :
-      (currentHour >= 17 && currentHour <= 21) ? 1.5 :
-      (currentHour >= 22 || currentHour <= 5) ? 0.3 :
-      1.0;
-    
+        (currentHour >= 17 && currentHour <= 21) ? 1.5 :
+          (currentHour >= 22 || currentHour <= 5) ? 0.3 :
+            1.0;
+
     const current = Math.min(100, Math.round(baseCrowd * timeMultiplier));
     const level = current < 30 ? 'low' : current < 55 ? 'moderate' : current < 80 ? 'high' : 'very_high';
 
@@ -192,7 +192,7 @@ export class RailwayAPI {
       bestTimeToVisit: '11:00 AM - 03:00 PM',
     };
 
-    await cache.set(cacheKey, JSON.stringify(data), 300);
+    await cache.set(cacheKey, data, 300);
     return data;
   }
 

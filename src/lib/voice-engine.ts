@@ -8,6 +8,9 @@ export const SUPPORTED_LANGUAGES = [
   { code: 'mr-IN', name: 'Marathi', label: 'म' },
   { code: 'gu-IN', name: 'Gujarati', label: 'ગુ' },
   { code: 'pa-IN', name: 'Punjabi', label: 'ਪੰ' },
+  { code: 'ml-IN', name: 'Malayalam', label: 'മല' },
+  { code: 'kn-IN', name: 'Kannada', label: 'ಕನ್ನಡ' },
+  { code: 'ur-IN', name: 'Urdu', label: 'اردو' },
 ] as const;
 
 export type LanguageCode = (typeof SUPPORTED_LANGUAGES)[number]['code'];

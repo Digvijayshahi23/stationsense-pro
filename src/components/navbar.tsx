@@ -26,9 +26,9 @@ export function Navbar() {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${scrolled
-        ? 'bg-white/90 dark:bg-stone-950/90 backdrop-blur-xl border-b border-stone-200/50 dark:border-stone-800/50 shadow-sm'
-        : 'bg-transparent border-b border-transparent'
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-700 ${scrolled
+        ? 'bg-stone-950/80 backdrop-blur-2xl border-b border-white/5 py-2 shadow-2xl'
+        : 'bg-transparent border-b border-transparent py-4'
         }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -37,30 +37,30 @@ export function Navbar() {
           <div className="flex items-center">
             <Link
               href="/"
-              className="flex items-center gap-2.5 group"
+              className="flex items-center gap-3 group"
               onClick={() => setMobileMenuOpen(false)}
             >
-              <div className="bg-gradient-to-br from-green-600 to-emerald-600 p-1.5 rounded-xl group-hover:scale-105 transition-transform shadow-lg shadow-green-600/20">
-                <Train className="h-5 w-5 text-white" />
+              <div className="bg-primary p-2 rounded-2xl group-hover:rotate-12 transition-all duration-500 shadow-xl shadow-primary/20">
+                <Train className="h-6 w-6 text-white" />
               </div>
-              <span className={`font-heading font-bold text-xl tracking-tight transition-colors ${scrolled
-                ? 'text-stone-900 dark:text-white'
+              <span className={`font-heading font-black text-2xl tracking-tighter transition-colors ${scrolled
+                ? 'text-white'
                 : 'text-white'
                 }`}>
-                Station<span className="text-green-500">Sense</span>
+                Station<span className="text-primary">Sense</span>
               </span>
             </Link>
           </div>
 
           {/* Desktop Nav */}
-          <div className="hidden md:flex items-center space-x-1">
+          <div className="hidden md:flex items-center space-x-2">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className={`text-sm font-medium px-4 py-2 rounded-xl transition-all ${scrolled
-                  ? 'text-stone-600 dark:text-stone-300 hover:text-green-600 dark:hover:text-green-400 hover:bg-stone-100 dark:hover:bg-stone-800'
-                  : 'text-stone-200 hover:text-white hover:bg-white/10'
+                className={`text-xs font-black uppercase tracking-widest px-5 py-2.5 rounded-2xl transition-all duration-300 ${scrolled
+                  ? 'text-stone-400 hover:text-white hover:bg-white/5'
+                  : 'text-stone-300 hover:text-white hover:bg-white/10'
                   }`}
               >
                 {link.label}
@@ -69,19 +69,17 @@ export function Navbar() {
           </div>
 
           {/* Right Actions */}
-          <div className="flex items-center gap-2">
-            <Link href="/">
-              <button className={`hidden md:flex p-2 rounded-xl transition-all ${scrolled
-                ? 'text-stone-600 dark:text-stone-300 hover:bg-stone-100 dark:hover:bg-stone-800'
-                : 'text-stone-200 hover:bg-white/10'
-                }`}>
-                <Search className="h-5 w-5" />
-              </button>
-            </Link>
+          <div className="flex items-center gap-4">
+            <button className={`p-3 rounded-2xl transition-all duration-300 ${scrolled
+              ? 'text-stone-400 hover:bg-white/5 hover:text-white'
+              : 'text-stone-300 hover:bg-white/10 hover:text-white'
+              }`}>
+              <Search className="h-5 w-5" />
+            </button>
             <button
-              className={`md:hidden p-2 rounded-xl transition-all ${scrolled
-                ? 'text-stone-600 dark:text-stone-300'
-                : 'text-white'
+              className={`md:hidden p-3 rounded-2xl transition-all duration-300 ${scrolled
+                ? 'text-stone-400 hover:bg-white/5'
+                : 'text-white hover:bg-white/10'
                 }`}
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               aria-label="Toggle mobile menu"

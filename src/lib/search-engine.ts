@@ -267,20 +267,3 @@ class SearchEngine {
 }
 
 export const searchEngine = SearchEngine.getInstance();
-  public getTop500(): PremiumStation[] {
-  try {
-    const dataPath = path.join(process.cwd(), 'public', 'data', 'top500_stations.json');
-    const data = fs.readFileSync(dataPath, 'utf-8');
-    return JSON.parse(data);
-  } catch (e) {
-    return [];
-  }
-}
-
-  public getAllStations(): Station[] {
-  this.loadData();
-  return this.stations;
-}
-}
-
-export const searchEngine = SearchEngine.getInstance();

@@ -6,6 +6,7 @@ import { motion } from 'framer-motion';
 import { Train, Shield, Accessibility, MapPin, Zap, Users, Brain, Mic } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { useEffect } from 'react';
+import { PremiumCard } from '@/components/ui/PremiumCard';
 
 export default function Home() {
   const t = useTranslations('Home');
@@ -56,22 +57,23 @@ export default function Home() {
             </motion.div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {FEATURES.map((feature, i) => (
-              <motion.div
+              <PremiumCard
                 key={i}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.1 }}
-                className="card-premium rounded-3xl p-6 group cursor-pointer"
+                delay={i * 0.1}
+                className="p-8"
               >
-                <div className={`bg-gradient-to-br ${feature.color} p-3 rounded-2xl w-12 h-12 flex items-center justify-center mb-4 shadow-lg group-hover:scale-110 transition-transform`}>
-                  <feature.icon className="h-6 w-6 text-white" />
+                <div className={`bg-gradient-to-br ${feature.color} p-4 rounded-2xl w-14 h-14 flex items-center justify-center mb-6 shadow-xl shadow-green-900/10 group-hover:scale-110 transition-transform duration-500`}>
+                  <feature.icon className="h-7 w-7 text-white" />
                 </div>
-                <h3 className="font-bold text-lg text-stone-900 dark:text-white mb-2">{feature.title}</h3>
-                <p className="text-sm text-stone-500 leading-relaxed">{feature.desc}</p>
-              </motion.div>
+                <h3 className="font-heading text-2xl font-bold text-stone-900 dark:text-white mb-3 tracking-tight">{feature.title}</h3>
+                <p className="text-stone-500 leading-relaxed font-medium">{feature.desc}</p>
+                <div className="mt-6 flex items-center gap-2 text-primary font-bold text-sm opacity-0 group-hover:opacity-100 transition-opacity translate-x-[-10px] group-hover:translate-x-0 duration-500">
+                  <span>Explore Module</span>
+                  <Zap className="w-4 h-4" />
+                </div>
+              </PremiumCard>
             ))}
           </div>
         </div>

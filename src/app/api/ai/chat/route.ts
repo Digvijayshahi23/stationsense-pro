@@ -15,7 +15,7 @@ export async function POST(request: Request) {
 
     // Step 2: Generation Phase
     const hasApiKeys = !!process.env.OPENAI_API_KEY;
-    
+
     let answer = '';
 
     if (hasApiKeys) {
