@@ -41,3 +41,9 @@ yarn-error.log*
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# DS4 Binaries and Weights
+ds4/ds4
+ds4/ds4-server
+ds4/gguf/
+ds4/*.o
