@@ -36,7 +36,10 @@ export function MultilingualAssistant() {
 
   useEffect(() => {
     if (scrollRef.current) {
-      scrollRef.current.scrollTop = scrollRef.current.scrollHeight;
+      scrollRef.current.scrollTo({
+        top: scrollRef.current.scrollHeight,
+        behavior: 'smooth'
+      });
     }
   }, [messages, isThinking]);
 
@@ -137,7 +140,7 @@ export function MultilingualAssistant() {
         className="fixed bottom-24 right-8 z-[60] bg-stone-950 p-1.5 rounded-3xl shadow-2xl shadow-primary/30 text-white flex items-center gap-3 border border-white/10 backdrop-blur-md"
       >
         <div className="relative w-12 h-12 bg-white rounded-2xl overflow-hidden shadow-lg border border-white/50">
-          <Image src="/images/sensei-panda.png" alt="Sensei" fill className="object-cover" />
+          <Image src="/images/sensei-panda.png" alt="Sensei" fill className="object-contain p-1" />
           <div className="absolute -top-1 -right-1 h-3 w-3 bg-green-400 rounded-full border-2 border-white animate-pulse" />
         </div>
         <span className="font-black text-sm pr-4 hidden md:block">Sensei AI</span>
@@ -149,12 +152,12 @@ export function MultilingualAssistant() {
             initial={{ opacity: 0, scale: 0.9, y: 20 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.9, y: 20 }}
-            className="fixed bottom-8 right-8 z-[70] w-[95vw] sm:w-[500px] h-[700px] bg-stone-950/98 backdrop-blur-3xl rounded-[40px] shadow-3xl border border-white/10 overflow-hidden flex flex-col"
+            className="fixed bottom-4 right-4 sm:bottom-8 sm:right-8 z-[70] w-[95vw] sm:w-[500px] h-[80vh] max-h-[800px] bg-stone-950/98 backdrop-blur-3xl rounded-[32px] sm:rounded-[40px] shadow-3xl border border-white/10 overflow-hidden flex flex-col"
           >
             <div className="p-8 bg-gradient-to-b from-primary/10 to-transparent border-b border-white/5 flex items-center justify-between">
               <div className="flex items-center gap-4">
                 <div className="relative w-14 h-14 bg-white rounded-2xl overflow-hidden border-2 border-primary/30 shadow-xl shadow-primary/20">
-                  <Image src="/images/sensei-panda.png" alt="Sensei" fill className="object-cover" />
+                  <Image src="/images/sensei-panda.png" alt="Sensei" fill className="object-contain p-1.5" />
                 </div>
                 <div>
                   <h2 className="text-white font-black text-xl tracking-tight leading-none mb-1">Sensei Intelligence</h2>

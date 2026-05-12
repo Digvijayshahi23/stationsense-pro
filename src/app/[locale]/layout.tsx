@@ -8,7 +8,7 @@ import "../globals.css";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { Providers } from "@/components/providers";
-import { MultilingualAssistant } from "@/components/ai/multilingual-assistant";
+import { AIAssistant } from "@/components/ai-assistant";
 import { SOSButton } from "@/components/sos-button";
 
 const inter = Inter({
@@ -86,7 +86,7 @@ export default async function RootLayout({
             <Navbar />
             <main className="flex-1">{children}</main>
             <Footer />
-            <MultilingualAssistant />
+            <AIAssistant />
             <SOSButton />
           </Providers>
         </NextIntlClientProvider>

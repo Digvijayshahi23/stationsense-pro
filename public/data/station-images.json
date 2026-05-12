@@ -54,9 +54,9 @@
     "gallery": []
   },
   "DLI": {
-    "hero": "https://images.unsplash.com/photo-1532105956626-9569c03602f6?auto=format&fit=crop&q=80&w=1200",
-    "exterior": "https://images.unsplash.com/photo-1532105956626-9569c03602f6?auto=format&fit=crop&q=80&w=1200",
-    "platform": "https://images.unsplash.com/photo-1532105956626-9569c03602f6?auto=format&fit=crop&q=80&w=1200",
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Delhi_Junction_Railway_Station_Front_View.jpg",
+    "exterior": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Delhi_Junction_Railway_Station_Front_View.jpg",
+    "platform": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Delhi_Junction_Railway_Station_Front_View.jpg",
     "gallery": []
   },
   "ANVT": {
@@ -66,9 +66,9 @@
     "gallery": []
   },
   "BSB": {
-    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Varansi_railway_Station1.jpg/1280px-Varansi_railway_Station1.jpg",
-    "exterior": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Varansi_railway_Station1.jpg/1280px-Varansi_railway_Station1.jpg",
-    "platform": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Varansi_railway_Station1.jpg/1280px-Varansi_railway_Station1.jpg",
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Varansi_railway_Station1.jpg",
+    "exterior": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Varansi_railway_Station1.jpg",
+    "platform": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Varansi_railway_Station1.jpg",
     "gallery": []
   },
   "PUNE": {
@@ -245,10 +245,22 @@
     "platform": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/065.STARTED_FROM_HOTEL_MANISH_ON_14.08.2017_AT_02-30_P.M._FOR_HOWRAH_RAILWAY_STATION_BY_HIRED_TAXI.jpg/1280px-065.STARTED_FROM_HOTEL_MANISH_ON_14.08.2017_AT_02-30_P.M._FOR_HOWRAH_RAILWAY_STATION_BY_HIRED_TAXI.jpg",
     "gallery": []
   },
-  "OLU": {
-    "hero": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&q=80&w=1200",
-    "exterior": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&q=80&w=1200",
-    "platform": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&q=80&w=1200",
+  "LKO": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Lucknow_Charbagh_Railway_Station_2016.jpg",
+    "exterior": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Lucknow_Charbagh_Railway_Station_2016.jpg",
+    "platform": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Lucknow_Charbagh_Railway_Station_2016.jpg",
+    "gallery": []
+  },
+  "JP": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/2/24/Jaipur_Railway_Station%2C_Jaipur.jpg",
+    "exterior": "https://upload.wikimedia.org/wikipedia/commons/2/24/Jaipur_Railway_Station%2C_Jaipur.jpg",
+    "platform": "https://upload.wikimedia.org/wikipedia/commons/2/24/Jaipur_Railway_Station%2C_Jaipur.jpg",
+    "gallery": []
+  },
+  "ADI": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/2/22/Ahmedabad_Junction_Railway_Station.jpg",
+    "exterior": "https://upload.wikimedia.org/wikipedia/commons/2/22/Ahmedabad_Junction_Railway_Station.jpg",
+    "platform": "https://upload.wikimedia.org/wikipedia/commons/2/22/Ahmedabad_Junction_Railway_Station.jpg",
     "gallery": []
   },
   "ZZLJ": {

@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Search, Train, MapPin, Mic, X, Command, Sparkles } from "lucide-react";
-import { useRouter } from "next/navigation";
+import { useRouter } from "@/i18n/routing";
 import { useLocale } from "next-intl";
 import { PremiumCard } from "@/components/ui/PremiumCard";
 
@@ -50,7 +50,7 @@ export function StationSearch() {
   }, []);
 
   const handleSelect = (code: string) => {
-    router.push(`/${locale}/stations/${code.toLowerCase()}`);
+    router.push(`/station/${code.toLowerCase()}`);
     setIsOpen(false);
     setQuery("");
   };

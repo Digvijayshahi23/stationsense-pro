@@ -62,6 +62,15 @@ function generateStations() {
 
   const generatedCodes = new Set(premiumStations.map(s => s.code));
 
+  const stationImages = [
+    'https://images.unsplash.com/photo-1532105956626-9569c03602f6', // New Delhi vibes
+    'https://images.unsplash.com/photo-1474487548417-781cb71495f3', // Indian rail track
+    'https://images.unsplash.com/photo-1515165562839-978bbcf18277', // Modern station
+    'https://images.unsplash.com/photo-1580674684081-7617fbf3d745', // Platform view
+    'https://images.unsplash.com/photo-1555854877-bab0e564b8d5', // Crowd/Station
+    'https://images.unsplash.com/photo-1489447068241-b3490214e879', // Night station
+  ];
+
   for (let i = premiumStations.length; i < NUM_STATIONS; i++) {
     let code = generateRandomString(3 + Math.floor(Math.random() * 2));
     while (generatedCodes.has(code)) {
@@ -71,6 +80,8 @@ function generateStations() {
 
     const isPremium = top500.length < NUM_PREMIUM;
     const city = majorCities[Math.floor(Math.random() * majorCities.length)];
+    const randomImg = stationImages[Math.floor(Math.random() * stationImages.length)];
+    
     const s = {
       code,
       name: `${city} ${generateRandomString(2)} Station`,
@@ -83,7 +94,8 @@ function generateStations() {
       ],
       platforms: Math.floor(Math.random() * 10) + 1,
       isPremium,
-      aliases: [code.toLowerCase()]
+      aliases: [code.toLowerCase()],
+      imageUrl: `${randomImg}?auto=format&fit=crop&q=80&w=1200`
     };
     stations.push(s);
 

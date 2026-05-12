@@ -1,0 +1,23 @@
+[
+  { "tag": "delhi", "content": "Delhi (NDLS): 16 platforms, premium lounges at PF 1, metro connectivity at Ajmeri Gate." },
+  { "tag": "mumbai", "content": "Mumbai (CSMT/MMCT): CSMT is UNESCO heritage. MMCT has Urban Pod hotel. Major hubs for local & long distance." },
+  { "tag": "maharashtra", "content": "Maharashtra: Home to CSMT, MMCT, Pune, and Nagpur junctions. Highest rail density in western India." },
+  { "tag": "gurgaon", "content": "Gurgaon (GGN): Modern waiting halls on PF 1, closest to Cyber City and IGI Airport." },
+  { "tag": "haryana", "content": "Haryana: Key hubs include Gurgaon, Ambala Cantt, and Panipat. Connectivity to North India." },
+  { "tag": "bangalore", "content": "Bangalore (SBC): 10 platforms, AC waiting halls, well-connected to Majestic metro." },
+  { "tag": "karnataka", "content": "Karnataka: Major junctions at SBC, Yesvantpur, and Hubli (world's longest platform)." },
+  { "tag": "chennai", "content": "Chennai (MAS): 11 platforms, battery cars for seniors, major gateway to South India." },
+  { "tag": "tamil nadu", "content": "Tamil Nadu: Primary hubs are Chennai Central, Egmore, and Madurai Junction." },
+  { "tag": "kolkata", "content": "Kolkata (HWH/SDAH): Howrah is India's largest station with 23 platforms." },
+  { "tag": "west bengal", "content": "West Bengal: Hub of Eastern and South Eastern railways with Howrah and Sealdah." },
+  { "tag": "jaipur", "content": "Jaipur (JP): Known as Pink City station, features traditional Rajasthani artwork and clean platforms." },
+  { "tag": "rajasthan", "content": "Rajasthan: Major hubs at Jaipur, Jodhpur, and Ajmer. Gateway to desert tourism." },
+  { "tag": "lucknow", "content": "Lucknow (LKO): Charbagh station is famous for its chessboard-like architecture and garden." },
+  { "tag": "uttar pradesh", "content": "Uttar Pradesh: Largest rail network in India. Major hubs: Lucknow, Varanasi, Kanpur, and Prayagraj." },
+  { "tag": "ahmedabad", "assistant": "Ahmedabad (ADI): First station in India to have a Bullet Train terminal (under construction)." },
+  { "tag": "gujarat", "content": "Gujarat: Key junctions at Ahmedabad, Surat, and Vadodara. High connectivity to industrial zones." },
+  { "tag": "punjab", "content": "Punjab: Amritsar (ASR) is the major hub, famous for Golden Temple connectivity." },
+  { "tag": "kerala", "content": "Kerala: Ernakulam (ERS) and Thiruvananthapuram (TVC) are key coastal rail hubs." },
+  { "tag": "bihar", "content": "Bihar: Patna Junction (PNBE) has the largest world-class waiting hall in India." },
+  { "tag": "madhya pradesh", "content": "Madhya Pradesh: Rani Kamalapati (Bhopal) is India's first world-class private station." }
+]

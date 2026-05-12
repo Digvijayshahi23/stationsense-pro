@@ -18,22 +18,51 @@ export async function POST(request: Request) {
 
     let answer = '';
 
-    if (hasApiKeys) {
-      // PROD: Use LangChain ChatOpenAI and PromptTemplates
-      // const chat = new ChatOpenAI({ modelName: 'gpt-4' });
-      // const prompt = PromptTemplate.fromTemplate(`
-      //   You are SENSE AI, a highly intelligent railway assistant.
-      //   Answer the user's query based ONLY on the following context.
-      //   Context: {context}
-      //   Query: {query}
-      //   Language: {language}
-      // `);
-      // const chain = prompt.pipe(chat);
-      // const response = await chain.invoke({ context, query, language: language || 'en-IN' });
-      // answer = response.content.toString();
-      answer = 'Prod LLM Response (Simulated)';
+    if (hasApiKeys && process.env.OPENAI_API_KEY !== 'sk-...') {
+      try {
+        const { ChatOpenAI } = await import('@langchain/openai');
+        const { PromptTemplate } = await import('@langchain/core/prompts');
+
+        const chat = new ChatOpenAI({ 
+          modelName: 'gpt-3.5-turbo',
+          temperature: 0.1,
+          openAIApiKey: process.env.OPENAI_API_KEY
+        });
+
+        const promptTemplate = PromptTemplate.fromTemplate(`
+          You are SENSE AI. Provide a DIRECT and CONCISE response based ONLY on the provided context.
+          
+          RULES:
+          1. If the user mentions a city or state (e.g., Delhi, Mumbai, Haryana), output the specific facts for that tag from the context.
+          2. DO NOT add conversational filler or general advice.
+          3. If multiple tags are mentioned, provide info for each on a new line.
+          4. Respond in the requested language: {language}.
+          5. If no context is found, say: "I don't have specific data for that location yet."
+
+          CONTEXT:
+          {context}
+
+          USER QUERY: {query}
+          
+          DIRECT RESPONSE:
+        `);
+
+        const chain = promptTemplate.pipe(chat);
+        const response = await chain.invoke({ 
+          context, 
+          query, 
+          stationCode: stationCode || 'General',
+          language: language || 'English' 
+        });
+        
+        answer = response.content.toString();
+      } catch (err) {
+        console.error('[OpenAI API Error]:', err);
+        // Graceful fallback to mock if API fails
+        answer = generateMockResponse(query, context, stationCode, language);
+      }
     } else {
-      // MOCK: Generate smart contextual responses for the demo without keys
+      // DEV/MOCK: Generate smart contextual responses for the demo without keys
       answer = generateMockResponse(query, context, stationCode, language);
     }
 
@@ -48,25 +77,13 @@ export async function POST(request: Request) {
 }
 
 function generateMockResponse(query: string, context: string, stationCode?: string, language?: string): string {
+  if (context && context.length > 5) {
+    return context;
+  }
+  
   const q = query.toLowerCase();
-  let baseResponse = '';
+  const isGreeting = /\b(hi|hello|namaste|hey)\b/i.test(q);
+  if (isGreeting) return "I am SENSE AI. Mention a state or city for direct station info.";
 
-  if (q.includes('wheelchair') || q.includes('disabled') || q.includes('accessibility')) {
-    baseResponse = `Based on the latest data for ${stationCode || 'the station'}, wheelchair assistance is available. ` + context;
-  } else if (q.includes('food') || q.includes('eat') || q.includes('restaurant')) {
-    baseResponse = `There are IRCTC-approved food stalls available. You can find vegetarian and non-vegetarian options on most platforms.`;
-  } else if (q.includes('delay') || q.includes('wait') || q.includes('lounge')) {
-    baseResponse = `For your comfort during waits: ` + context;
-  } else if (q.includes('emergency') || q.includes('police')) {
-    baseResponse = `For immediate help, please call 139 (Railway Helpline) or 1512 (Railway Police). There are RPF outposts at all major stations.`;
-  } else {
-    baseResponse = `I am SENSE AI. I have analyzed your request regarding "${query}". ` + context + ` Is there anything specific you'd like to know about ${stationCode || 'the station'}?`;
-  }
-
-  // Very basic simulated translation tag for mock mode
-  if (language && language !== 'en-IN') {
-    return `[Translated to ${language}]: ` + baseResponse;
-  }
-
-  return baseResponse;
+  return "I don't have specific data for that location yet.";
 }

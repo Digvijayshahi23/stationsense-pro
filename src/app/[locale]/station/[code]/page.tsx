@@ -12,6 +12,7 @@ import { LostFound } from '@/components/station/lost-found';
 import { WheelchairGuide } from '@/components/station/wheelchair-guide';
 import { StationGallery } from '@/components/station/station-gallery';
 import { Badge } from '@/components/ui/badge';
+import { StationContextManager } from '@/components/station/station-context-manager';
 import {
   MapPin, Train, Accessibility, Sofa,
   Hotel, Users, Shield, PackageOpen, Star, Zap
@@ -31,6 +32,7 @@ export default async function StationPage({ params }: Props) {
 
   return (
     <div className="min-h-screen bg-[#fdfbf7] dark:bg-[#0c0a09] pb-20">
+      <StationContextManager code={station.code} />
       {/* Hero Section */}
       <div className="relative h-[420px] sm:h-[480px] w-full">
         <ImagePipeline

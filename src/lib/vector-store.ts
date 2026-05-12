@@ -3,29 +3,21 @@
 
 import { Document } from '@langchain/core/documents';
 
+import stationKnowledge from '../data/station-knowledge.json';
+
 // Define the structure of our station knowledge
 interface StationKnowledge {
-  stationCode: string;
-  category: 'facilities' | 'delays' | 'safety' | 'general' | 'accessibility';
+  tag: string;
   content: string;
 }
 
-// Simulated Vector Database for Mock Mode
-const MOCK_VECTOR_DB: Document[] = [
+// Convert JSON to LangChain Documents
+const MOCK_VECTOR_DB: Document[] = (stationKnowledge as StationKnowledge[]).map(item => 
   new Document({
-    pageContent: 'Platform 1 has a premium executive lounge. Free WiFi is available across the station. Retiring rooms are on the first floor.',
-    metadata: { stationCode: 'NDLS', category: 'facilities' }
-  }),
-  new Document({
-    pageContent: 'Wheelchair assistance can be booked via 139. Ramps are available at Entry Gate 2.',
-    metadata: { stationCode: 'NDLS', category: 'accessibility' }
-  }),
-  // Generic fallbacks
-  new Document({
-    pageContent: 'Most A1 category stations have 24/7 medical rooms, waiting halls, and RPF outposts.',
-    metadata: { category: 'general' }
+    pageContent: item.content,
+    metadata: { tag: item.tag }
   })
-];
+);
 
 export class VectorStoreManager {
   private hasApiKeys: boolean;
@@ -73,16 +65,30 @@ export class VectorStoreManager {
       );
     }
 
-    // Basic keyword matching simulation
+    // Strict tag-based matching for states and cities
     const q = query.toLowerCase();
     const scored = relevantDocs.map(doc => {
       let score = 0;
-      if (q.includes('wheelchair') || q.includes('disabled')) score += (doc.metadata.category === 'accessibility' ? 10 : 0);
-      if (q.includes('lounge') || q.includes('wifi') || q.includes('wait')) score += (doc.metadata.category === 'facilities' ? 10 : 0);
+      
+      const tag = doc.metadata.tag?.toLowerCase();
+      const content = doc.pageContent.toLowerCase();
+      
+      // If the query contains the exact tag (e.g. "Delhi"), give it a massive score
+      if (tag && q.includes(tag)) score += 100;
+      
+      // Secondary check for content match
+      if (content.includes(q)) score += 20;
+      
       return { doc, score };
     }).sort((a, b) => b.score - a.score);
-
-    return scored.slice(0, 2).map(s => s.doc.pageContent).join('\n\n');
+    
+    // Only return highly relevant matches
+    const bestMatches = scored.filter(s => s.score >= 50);
+    if (bestMatches.length > 0) {
+      return bestMatches.map(s => s.doc.pageContent).join('\n');
+    }
+    
+    return "";
   }
 
   /**

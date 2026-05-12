@@ -4,7 +4,7 @@ import { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { MessageSquare, X, Mic, Send, Sparkles, Loader2, StopCircle, Settings2 } from 'lucide-react';
 import Image from 'next/image';
-import { useRouter } from 'next/navigation';
+import { useRouter } from '@/i18n/routing';
 import { useStationSenseStore, type ChatMessage } from '@/lib/store';
 import { startContinuousRecognition, speakText, type LanguageCode, type Intent, SUPPORTED_LANGUAGES } from '@/lib/voice-engine';
 import ReactMarkdown from 'react-markdown';
@@ -99,8 +99,16 @@ export function AIAssistant() {
         }
       },
       (err) => {
-        console.error('Voice error:', err);
-        setInterimText('Microphone error or permission denied.');
+        // Handle specific voice errors gracefully without triggering dev overlays
+        if (err === 'not-allowed') {
+          setInterimText('Microphone access denied. Please enable permissions in your browser settings.');
+        } else if (err === 'no-speech') {
+          // Ignore no-speech errors to avoid annoying the user
+          setInterimText('');
+        } else {
+          setInterimText('Voice assistant error. Please try again.');
+        }
+        setIsListening(false);
       }
     );
   };

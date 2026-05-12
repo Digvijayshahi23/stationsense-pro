@@ -141,17 +141,31 @@ export async function getStationImages(code: string, name: string): Promise<Stat
     console.error(`[ImagePipeline] Master fetch failed for ${name}`, error);
   }
 
-  // 3. Unsplash Deterministic Fallback (Failsafe)
+  // 3. Unsplash Deterministic Fallback (Failsafe with Diversity)
+  const fallbackPool = [
+    'photo-1532105956626-9569c03602f6', // New Delhi vibes
+    'photo-1474487548417-781cb71495f3', // Track
+    'photo-1515165562839-978bbcf18277', // Modern station
+    'photo-1580674684081-7617fbf3d745', // Platform
+    'photo-1555854877-bab0e564b8d5', // Crowd
+    'photo-1489447068241-b3490214e879', // Night
+    'photo-1590644365607-1c5a519a7a37', // Train
+    'photo-1474487056217-76fe034912ed'  // Vintage
+  ];
+  
   const seed = upperCode.split('').reduce((a, b) => a + b.charCodeAt(0), 0);
-  const getFallback = (q: string) => `https://images.unsplash.com/photo-1515165562839-978bbcf18277?auto=format&fit=crop&q=80&w=1280&sig=${seed}_${q}`;
+  const getFallback = (q: string, offset: number = 0) => {
+    const photoId = fallbackPool[(seed + offset) % fallbackPool.length];
+    return `https://images.unsplash.com/${photoId}?auto=format&fit=crop&q=80&w=1280&sig=${seed}_${q}`;
+  };
 
   const fallbackResponse: StationImageResponse = {
     stationCode: upperCode,
     stationName: name,
-    hero: getFallback('hero'),
-    exterior: getFallback('exterior'),
-    platform: getFallback('platform'),
-    concourse: getFallback('concourse'),
+    hero: getFallback('hero', 0),
+    exterior: getFallback('exterior', 1),
+    platform: getFallback('platform', 2),
+    concourse: getFallback('concourse', 3),
     gallery: [],
     verified: false,
     source: 'unsplash_failsafe',

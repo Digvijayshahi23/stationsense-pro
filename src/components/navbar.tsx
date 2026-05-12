@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import Link from 'next/link';
+import { Link } from '@/i18n/routing';
 import { Search, MapPin, Menu, X, Train, Accessibility, Star, Code2, Radio } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
