@@ -7,6 +7,7 @@ import Image from 'next/image';
 import { useRouter } from '@/i18n/routing';
 import { useStationSenseStore, type ChatMessage } from '@/lib/store';
 import { startContinuousRecognition, speakText, type LanguageCode, type Intent, SUPPORTED_LANGUAGES } from '@/lib/voice-engine';
+import { startClapDetection } from '@/lib/audio-triggers';
 import ReactMarkdown from 'react-markdown';
 
 export function AIAssistant() {
@@ -32,6 +33,7 @@ export function AIAssistant() {
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const voiceControlRef = useRef<{ stop: () => void; isActive: () => boolean } | null>(null);
   const synthControlRef = useRef<{ stop: () => void } | null>(null);
+  const clapControlRef = useRef<{ stop: () => void } | null>(null);
 
   // Auto-scroll chat
   useEffect(() => {
@@ -46,6 +48,29 @@ export function AIAssistant() {
       stopListening();
     }
   }, [voiceConfig.continuousListening]);
+
+  // Clap Detection Hook
+  useEffect(() => {
+    if (voiceConfig.accessibilityVoiceMode && !isAssistantOpen) {
+      clapControlRef.current = startClapDetection({
+        onDoubleClap: () => {
+          setAssistantOpen(true);
+          speakResponse("I'm here! How can I help?", true);
+        }
+      });
+    } else {
+      if (clapControlRef.current) {
+        clapControlRef.current.stop();
+        clapControlRef.current = null;
+      }
+    }
+
+    return () => {
+      if (clapControlRef.current) {
+        clapControlRef.current.stop();
+      }
+    };
+  }, [voiceConfig.accessibilityVoiceMode, isAssistantOpen]);
 
   const stopSpeaking = () => {
     if (synthControlRef.current) {
@@ -217,6 +242,11 @@ export function AIAssistant() {
               <div className="absolute inset-0 rounded-full bg-green-500 animate-ping opacity-50" />
             )}
 
+            {/* Clap Listening Indicator */}
+            {voiceConfig.accessibilityVoiceMode && !isListening && (
+              <div className="absolute inset-0 rounded-full bg-amber-400 animate-pulse opacity-30" />
+            )}
+
             {/* Panda Avatar */}
             <div className={`relative z-10 w-full h-full rounded-full border-2 border-white/20 overflow-hidden bg-stone-900 ${isSpeaking ? 'animate-[bounce_0.5s_infinite]' : ''
               }`}>
@@ -264,6 +294,13 @@ export function AIAssistant() {
                 </div>
               </div>
               <div className="flex gap-2">
+                <button 
+                  onClick={() => setVoiceConfig({ accessibilityVoiceMode: !voiceConfig.accessibilityVoiceMode })} 
+                  className={`p-2 rounded-full transition-colors ${voiceConfig.accessibilityVoiceMode ? 'bg-amber-100 text-amber-600 dark:bg-amber-900/30' : 'bg-stone-100 text-stone-500 dark:bg-stone-800'}`} 
+                  title="Clap to Open (Beta)"
+                >
+                  <Sparkles className="h-4 w-4" />
+                </button>
                 <button onClick={() => setVoiceConfig({ continuousListening: !voiceConfig.continuousListening })} className={`p-2 rounded-full transition-colors ${voiceConfig.continuousListening ? 'bg-green-100 text-green-600 dark:bg-green-900/30' : 'bg-stone-100 text-stone-500 dark:bg-stone-800'}`} title="Continuous Voice">
                   <Mic className="h-4 w-4" />
                 </button>

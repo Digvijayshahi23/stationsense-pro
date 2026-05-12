@@ -117,7 +117,7 @@ export const useStationSenseStore = create<StationSenseStore>()(
       voiceConfig: {
         continuousListening: false,
         speechRate: 1.0,
-        accessibilityVoiceMode: false,
+        accessibilityVoiceMode: true,
       },
       setVoiceConfig: (config) =>
         set((state) => ({
