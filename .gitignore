@@ -47,3 +47,8 @@ ds4/ds4
 ds4/ds4-server
 ds4/gguf/
 ds4/*.o
+
+# Temporary Build and Tool Logs
+eslint-errors.json
+tsconfig.tsbuildinfo
+*.tsbuildinfo
