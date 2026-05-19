@@ -1,20 +1,38 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { Link } from '@/i18n/routing';
-import { Search, MapPin, Menu, X, Train, Accessibility, Star, Code2, Radio } from 'lucide-react';
+import { Link, useRouter, usePathname } from '@/i18n/routing';
+import { Search, MapPin, Menu, X, Train, Accessibility, Star, Code2, Radio, Globe } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { useLocale, useTranslations } from 'next-intl';
+
+const LANGUAGES = [
+  { code: 'en', label: 'English', native: 'English' },
+  { code: 'hi', label: 'Hindi', native: 'हिन्दी' },
+  { code: 'ta', label: 'Tamil', native: 'தமிழ்' },
+  { code: 'te', label: 'Telugu', native: 'తెలుగు' },
+  { code: 'bn', label: 'Bengali', native: 'বাংলা' },
+  { code: 'mr', label: 'Marathi', native: 'मराठी' },
+  { code: 'gu', label: 'Gujarati', native: 'ગુજરાતી' },
+  { code: 'pa', label: 'Punjabi', native: 'ਪੰਜਾਬੀ' },
+];
 
 const navLinks = [
-  { href: '/hubs', label: 'Premium Hubs', icon: Star },
-  { href: '/live', label: 'Live Status', icon: Radio },
-  { href: '/accessibility', label: 'Accessibility', icon: Accessibility },
-  { href: '/developers', label: 'Developers', icon: Code2 },
+  { href: '/hubs', key: 'hubs', icon: Star },
+  { href: '/live', key: 'live', icon: Radio },
+  { href: '/accessibility', key: 'accessibility', icon: Accessibility },
+  { href: '/developers', key: 'developers', icon: Code2 },
 ];
 
 export function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [langOpen, setLangOpen] = useState(false);
+  
+  const locale = useLocale();
+  const t = useTranslations('Navbar');
+  const router = useRouter();
+  const pathname = usePathname();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -23,6 +41,10 @@ export function Navbar() {
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
+
+  const switchLocale = (nextLocale: string) => {
+    router.replace(pathname, { locale: nextLocale });
+  };
 
   return (
     <nav
@@ -43,10 +65,7 @@ export function Navbar() {
               <div className="bg-primary p-2 rounded-2xl group-hover:rotate-12 transition-all duration-500 shadow-xl shadow-primary/20">
                 <Train className="h-6 w-6 text-white" />
               </div>
-              <span className={`font-heading font-black text-2xl tracking-tighter transition-colors ${scrolled
-                ? 'text-white'
-                : 'text-white'
-                }`}>
+              <span className="font-heading font-black text-2xl tracking-tighter text-white">
                 Station<span className="text-primary">Sense</span>
               </span>
             </Link>
@@ -63,13 +82,58 @@ export function Navbar() {
                   : 'text-stone-300 hover:text-white hover:bg-white/10'
                   }`}
               >
-                {link.label}
+                {t(link.key)}
               </Link>
             ))}
           </div>
 
           {/* Right Actions */}
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-2 sm:gap-4 relative">
+            {/* Language Selector Dropdown */}
+            <div className="relative">
+              <button
+                onClick={() => setLangOpen(!langOpen)}
+                className={`p-3 rounded-2xl transition-all duration-300 flex items-center gap-2 text-xs font-black uppercase tracking-widest border border-transparent ${scrolled
+                  ? 'text-stone-400 hover:bg-white/5 hover:text-white hover:border-emerald-500/20'
+                  : 'text-stone-300 hover:bg-white/10 hover:text-white hover:border-white/10'
+                  }`}
+              >
+                <Globe className="h-5 w-5 text-emerald-400" />
+                <span className="hidden lg:inline">{LANGUAGES.find(l => l.code === locale)?.native || 'English'}</span>
+              </button>
+              
+              <AnimatePresence>
+                {langOpen && (
+                  <motion.div
+                    initial={{ opacity: 0, y: 10, scale: 0.95 }}
+                    animate={{ opacity: 1, y: 0, scale: 1 }}
+                    exit={{ opacity: 0, y: 10, scale: 0.95 }}
+                    className="absolute right-0 mt-2 w-48 bg-stone-950/95 backdrop-blur-3xl border border-emerald-500/20 rounded-2xl shadow-2xl p-2 z-[60]"
+                  >
+                    <div className="grid grid-cols-1 gap-1 max-h-[300px] overflow-y-auto scrollbar-hide">
+                      {LANGUAGES.map((lang) => (
+                        <button
+                          key={lang.code}
+                          onClick={() => {
+                            switchLocale(lang.code);
+                            setLangOpen(false);
+                          }}
+                          className={`w-full text-left px-4 py-2.5 rounded-xl text-xs font-bold transition-all flex items-center justify-between ${
+                            locale === lang.code
+                              ? 'bg-emerald-500/10 text-emerald-400 border border-emerald-500/20'
+                              : 'text-stone-300 hover:bg-white/5 hover:text-white border border-transparent'
+                          }`}
+                        >
+                          <span>{lang.native}</span>
+                          <span className="text-[10px] opacity-50 uppercase tracking-widest">{lang.code}</span>
+                        </button>
+                      ))}
+                    </div>
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </div>
+
             <button className={`p-3 rounded-2xl transition-all duration-300 ${scrolled
               ? 'text-stone-400 hover:bg-white/5 hover:text-white'
               : 'text-stone-300 hover:bg-white/10 hover:text-white'
@@ -108,7 +172,7 @@ export function Navbar() {
                   className="flex items-center gap-3 px-4 py-3.5 text-sm font-medium text-stone-700 dark:text-stone-300 hover:bg-stone-100 dark:hover:bg-stone-800 rounded-xl transition-colors"
                 >
                   <link.icon className="h-5 w-5 text-green-600" />
-                  {link.label}
+                  {t(link.key)}
                 </Link>
               ))}
             </div>

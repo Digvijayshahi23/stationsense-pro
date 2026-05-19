@@ -39,6 +39,7 @@ export interface Station {
   ecosystem: StationEcosystem;
 }
 
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const normalizedStations: Station[] = (stations as unknown[]).map((s: any) => ({
   code: s.code,
   name: s.name,

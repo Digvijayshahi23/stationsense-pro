@@ -1,44 +1,57 @@
 {
   "Home": {
     "title": "StationSense",
-    "subtitle": "India's smartest multilingual AI railway intelligence ecosystem.",
-    "searchPlaceholder": "Search station (e.g. NDLS, Mumbai, दिल्ली)",
-    "featuredStations": "Featured Stations",
-    "liveIntelligence": "Live Intelligence",
-    "emergency": "Emergency Help"
+    "subtitle": "భారతదేశం యొక్క అత్యంత తెలివైన బహుభాషా AI రైల్వే సమాచార వ్యవస్థ.",
+    "searchPlaceholder": "స్టేషన్ కోసం వెతకండి (ఉదా. NDLS, ముంబై, ఢిల్లీ)",
+    "featuredStations": "ప్రీమియం హబ్‌లు",
+    "liveIntelligence": "ప్రత్యక్ష సమాచారం",
+    "emergency": "అత్యవసర సహాయం"
+  },
+  "Navbar": {
+    "hubs": "ప్రీమియం హబ్‌లు",
+    "live": "ప్రత్యక్ష స్థితి",
+    "accessibility": "అందుబాటు",
+    "developers": "డెవలపర్లు"
   },
   "Station": {
-    "facilities": "Station Facilities",
-    "liveStatus": "Live Status",
-    "crowd": "Crowd Level",
-    "accessibility": "Accessibility",
-    "charging": "Charging Points",
-    "washrooms": "Washrooms",
-    "emergency": "Emergency Contacts",
-    "hotels": "Nearby Hotels",
-    "transport": "Transport Options"
+    "facilities": "స్టేషన్ సౌకర్యాలు",
+    "liveStatus": "ప్రత్యక్ష స్థితి",
+    "crowd": "జన సమూహం",
+    "accessibility": "అందుబాటు",
+    "charging": "చార్జింగ్ పాయింట్లు",
+    "washrooms": "శౌచాలయాలు",
+    "emergency": "అत्यవసర సంప్రదింపులు",
+    "hotels": "సమీప హోటళ్లు",
+    "transport": "రవాణా ఎంపికలు",
+    "featuredStations": "ప్రీమియం హబ్‌లు"
   },
   "Facilities": {
-    "available": "Available",
-    "crowded": "Crowded",
-    "maintenance": "Under Maintenance",
-    "platform": "Platform",
-    "count": "Quantity",
-    "fastCharging": "Fast Charging",
-    "cleanliness": "Cleanliness",
-    "accessible": "Accessible"
+    "available": "అందుబాటులో ఉంది",
+    "crowded": "రద్దీగా ఉంది",
+    "maintenance": "మరమ్మత్తులో ఉంది",
+    "platform": "ప్లాట్‌ఫారమ్",
+    "count": "పరిమాణం",
+    "fastCharging": "ఫాస్ట్ చార్జింగ్",
+    "cleanliness": "పరిశుభ్రత",
+    "accessible": "సులభ అందుబాటు"
+  },
+  "AI": {
+    "welcome": "నమస్తే! నేను సెన్సెయ్ AI. భారతీయ రైల్వేల గురించి నన్ను ఏదైనా అడగండి.",
+    "placeholder": "అడగండి...",
+    "stopVoice": "వాయిస్ ఆపు",
+    "encrypted": "సురక్షితమైన మరియు ధృవీకరించబడిన రైల్వే సమాచారం"
   },
   "Languages": {
-    "en": "English",
-    "hi": "Hindi",
-    "bn": "Bengali",
-    "ta": "Tamil",
-    "te": "Telugu",
-    "mr": "Marathi",
-    "gu": "Gujarati",
-    "pa": "Punjabi",
-    "ml": "Malayalam",
-    "kn": "Kannada",
-    "ur": "Urdu"
+    "en": "ఆంగ్లం",
+    "hi": "హిందీ",
+    "bn": "బెంగాలీ",
+    "ta": "తమిళం",
+    "te": "తెలుగు",
+    "mr": "మరాఠీ",
+    "gu": "గుజరాతీ",
+    "pa": "పంజాబీ",
+    "ml": "మలయాళం",
+    "kn": "కన్నడ",
+    "ur": "ఉర్దూ"
   }
 }

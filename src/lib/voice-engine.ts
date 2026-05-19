@@ -27,7 +27,7 @@ function parseIntent(transcript: string): Intent {
   const lower = transcript.toLowerCase();
 
   // 1. Wake Words
-  if (/(hey|hello) sense|sense ai|rail assistant/.test(lower)) {
+  if (/(hey|hello) sense|sense ai|sensei|rail assistant/.test(lower)) {
     return { type: 'WAKE_WORD' };
   }
 
@@ -55,6 +55,8 @@ export function startContinuousRecognition(
 ): { stop: () => void; isActive: () => boolean } | null {
   if (typeof window === 'undefined') return null;
 
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const SpeechRecognition = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
   if (!SpeechRecognition) {
     onError('Speech recognition is not supported in this browser.');
@@ -74,6 +76,7 @@ export function startContinuousRecognition(
     onStart();
   };
 
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   recognition.onresult = (event: any) => {
     let interimTranscript = '';
     let finalTranscript = '';
@@ -94,6 +97,7 @@ export function startContinuousRecognition(
     }
   };
 
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   recognition.onerror = (event: any) => {
     onError(event.error || 'Unknown error');
     active = false;

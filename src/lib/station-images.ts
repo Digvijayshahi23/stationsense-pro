@@ -47,6 +47,7 @@ async function fetchFromWikimedia(query: string, limit: number = 3): Promise<str
 
     if (data.query && data.query.pages) {
       return Object.values(data.query.pages)
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any
         .map((p: any) => p.imageinfo?.[0]?.url)
         .filter(Boolean);
     }
@@ -64,6 +65,7 @@ async function fetchFromWikipediaPageImage(name: string): Promise<string | null>
     const data = await res.json();
 
     if (data.query && data.query.pages) {
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
       const page: any = Object.values(data.query.pages)[0];
       return page.thumbnail?.source || null;
     }
@@ -152,7 +154,7 @@ export async function getStationImages(code: string, name: string): Promise<Stat
     'photo-1590644365607-1c5a519a7a37', // Train
     'photo-1474487056217-76fe034912ed'  // Vintage
   ];
-  
+
   const seed = upperCode.split('').reduce((a, b) => a + b.charCodeAt(0), 0);
   const getFallback = (q: string, offset: number = 0) => {
     const photoId = fallbackPool[(seed + offset) % fallbackPool.length];

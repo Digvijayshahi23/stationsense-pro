@@ -31,6 +31,7 @@ export function startClapDetection(options: ClapDetectionOptions): { stop: () =>
   async function init() {
     try {
       stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
       audioContext = new (window.AudioContext || (window as any).webkitAudioContext)();
       
       // Handle the "User Gesture" requirement

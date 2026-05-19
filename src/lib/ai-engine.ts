@@ -6,6 +6,7 @@ export type AIIntent = 'STATION_INFO' | 'PNR_STATUS' | 'LIVE_STATUS' | 'FACILITY
 export interface AIResponse {
   intent: AIIntent;
   text: string;
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   data?: any;
   suggestions?: string[];
 }

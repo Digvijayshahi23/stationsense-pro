@@ -104,7 +104,9 @@ export default async function StationDetailPage({
         station={{
           ...station,
           imageUrl,
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
           category: (station as any).category || "A1",
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
           platforms: (station as any).platforms || 0
         }} 
       />

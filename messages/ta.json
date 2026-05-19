@@ -1,44 +1,57 @@
 {
   "Home": {
     "title": "StationSense",
-    "subtitle": "India's smartest multilingual AI railway intelligence ecosystem.",
-    "searchPlaceholder": "Search station (e.g. NDLS, Mumbai, दिल्ली)",
-    "featuredStations": "Featured Stations",
-    "liveIntelligence": "Live Intelligence",
-    "emergency": "Emergency Help"
+    "subtitle": "இந்தியாவின் மிக புத்திசாலித்தனமான பன்மொழி AI ரயில்வே தகவல் சுற்றுச்சூழல்.",
+    "searchPlaceholder": "நிலையத்தைத் தேடுக (उदा. NDLS, மும்பை, டெல்லி)",
+    "featuredStations": "பிரீமியம் மையங்கள்",
+    "liveIntelligence": "நேரடி தகவல்",
+    "emergency": "அவசர உதவி"
+  },
+  "Navbar": {
+    "hubs": "பிரீமியம் மையங்கள்",
+    "live": "நேரடி நிலை",
+    "accessibility": "அணுகல்தன்மை",
+    "developers": "உருவாக்குநர்கள்"
   },
   "Station": {
-    "facilities": "Station Facilities",
-    "liveStatus": "Live Status",
-    "crowd": "Crowd Level",
-    "accessibility": "Accessibility",
-    "charging": "Charging Points",
-    "washrooms": "Washrooms",
-    "emergency": "Emergency Contacts",
-    "hotels": "Nearby Hotels",
-    "transport": "Transport Options"
+    "facilities": "நிலைய வசதிகள்",
+    "liveStatus": "நேரடி நிலை",
+    "crowd": "கூட்ட நெரிசல்",
+    "accessibility": "அணுகல்தன்மை",
+    "charging": "சார்ஜிங் புள்ளிகள்",
+    "washrooms": "கழிப்பறைகள்",
+    "emergency": "அவசர தொடர்புகள்",
+    "hotels": "அருகிலுள்ள ஹோட்டல்கள்",
+    "transport": "போக்குவரத்து விருப்பங்கள்",
+    "featuredStations": "பிரீமியம் மையங்கள்"
   },
   "Facilities": {
-    "available": "Available",
-    "crowded": "Crowded",
-    "maintenance": "Under Maintenance",
-    "platform": "Platform",
-    "count": "Quantity",
-    "fastCharging": "Fast Charging",
-    "cleanliness": "Cleanliness",
-    "accessible": "Accessible"
+    "available": "கிடைக்கிறது",
+    "crowded": "நெரிசலானது",
+    "maintenance": "பராமரிப்பில் உள்ளது",
+    "platform": "மேடை",
+    "count": "அளவு",
+    "fastCharging": "வேகமான சார்ஜிங்",
+    "cleanliness": "சுத்தம்",
+    "accessible": "அணுகக்கூடியது"
+  },
+  "AI": {
+    "welcome": "வணக்கம்! நான் சென்செய் AI. இந்திய இரயில்வே பற்றி என்னிடம் எது வேண்டுமானாலும் கேளுங்கள்.",
+    "placeholder": "கேளுங்கள்...",
+    "stopVoice": "குரலை நிறுத்து",
+    "encrypted": "பாதுகாப்பான மற்றும் சரிபார்க்கப்பட்ட இரயில்வே தகவல்"
   },
   "Languages": {
-    "en": "English",
-    "hi": "Hindi",
-    "bn": "Bengali",
-    "ta": "Tamil",
-    "te": "Telugu",
-    "mr": "Marathi",
-    "gu": "Gujarati",
-    "pa": "Punjabi",
-    "ml": "Malayalam",
-    "kn": "Kannada",
-    "ur": "Urdu"
+    "en": "ஆங்கிலம்",
+    "hi": "இந்தி",
+    "bn": "பெங்காலி",
+    "ta": "தமிழ்",
+    "te": "தெலுங்கு",
+    "mr": "மராத்தி",
+    "gu": "குஜராத்தி",
+    "pa": "பஞ்சாபி",
+    "ml": "மலையாளம்",
+    "kn": "கன்னடம்",
+    "ur": "உருது"
   }
 }

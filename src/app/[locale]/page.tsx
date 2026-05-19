@@ -30,7 +30,7 @@ export default function Home() {
   useEffect(() => {
     const hubs = ['NDLS', 'CSMT', 'SBC', 'HWH', 'MAS', 'BSB', 'ANVT'];
     hubs.forEach(code => {
-      fetch(`/api/station-images/${code}`).catch(() => {});
+      fetch(`/api/station-images/${code}`).catch(() => { });
     });
   }, []);
 

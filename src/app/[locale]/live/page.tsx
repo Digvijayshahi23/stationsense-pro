@@ -22,10 +22,10 @@ export default function LiveIntelligencePage({ params }: { params: Promise<{ loc
   return (
     <div className="min-h-screen bg-stone-50 dark:bg-black pt-24 pb-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         {/* Header */}
         <div className="text-center mb-16">
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             className="inline-flex items-center gap-2 bg-green-500/10 text-green-600 px-4 py-1.5 rounded-full text-sm font-bold mb-4"
@@ -49,7 +49,7 @@ export default function LiveIntelligencePage({ params }: { params: Promise<{ loc
             <form onSubmit={handleSearch} className="space-y-4">
               <div className="relative">
                 <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-stone-400 w-6 h-6" />
-                <input 
+                <input
                   type="text"
                   placeholder="NDLS, CSMT, SBC..."
                   className="w-full bg-stone-100 dark:bg-white/5 border-none rounded-2xl h-16 pl-14 pr-4 text-2xl font-black placeholder:text-stone-300 focus:ring-2 focus:ring-primary/50 transition-all uppercase"
@@ -57,7 +57,7 @@ export default function LiveIntelligencePage({ params }: { params: Promise<{ loc
                   onChange={(e) => setStationQuery(e.target.value)}
                 />
               </div>
-              <button 
+              <button
                 type="submit"
                 className="w-full bg-primary text-white h-16 rounded-2xl font-black text-xl shadow-xl shadow-primary/20 hover:scale-[1.02] active:scale-95 transition-all"
               >

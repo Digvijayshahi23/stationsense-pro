@@ -19,6 +19,7 @@ interface ChatMessage {
   id: string;
   type: 'user' | 'bot';
   content: string;
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   response?: any; // Structured AI Response
   timestamp: Date;
 }
@@ -31,6 +32,7 @@ export function MultilingualAssistant() {
   const [isThinking, setIsThinking] = useState(false);
   const [selectedLang, setSelectedLang] = useState<LanguageCode>('en-IN');
   const locale = useLocale();
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const recognitionRef = useRef<any>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
 
@@ -76,7 +78,7 @@ export function MultilingualAssistant() {
     if (!text.trim()) return;
 
     const userMsg: ChatMessage = {
-      id: Math.random().toString(),
+      id: crypto.randomUUID(),
       type: 'user',
       content: text,
       timestamp: new Date()
@@ -92,9 +94,9 @@ export function MultilingualAssistant() {
         body: JSON.stringify({ query: text, locale })
       });
       const response = await res.json();
-      
+
       const botMsg: ChatMessage = {
-        id: Math.random().toString(),
+        id: crypto.randomUUID(),
         type: 'bot',
         content: response.text,
         response: response,
@@ -112,6 +114,7 @@ export function MultilingualAssistant() {
     }
   };
 
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const renderWidget = (response: any) => {
     switch (response.intent) {
       case 'STATION_INFO':
@@ -174,7 +177,7 @@ export function MultilingualAssistant() {
 
             <div ref={scrollRef} className="flex-1 p-6 overflow-y-auto space-y-8 scroll-smooth scrollbar-hide">
               {messages.length === 0 && !isThinking && (
-                <motion.div 
+                <motion.div
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   className="flex flex-col items-center justify-center text-center py-12"
@@ -187,10 +190,10 @@ export function MultilingualAssistant() {
                   <p className="text-stone-400 text-lg font-medium px-8 leading-relaxed">
                     India&apos;s most advanced railway AI concierge. How can I facilitate your journey?
                   </p>
-                  
+
                   <div className="mt-10 grid grid-cols-1 gap-3 w-full px-4">
                     {['Delhi station facilities', 'Check PNR 1234567890', 'Mumbai live status'].map((suggestion) => (
-                      <button 
+                      <button
                         key={suggestion}
                         onClick={() => handleUserQuery(suggestion)}
                         className="bg-white/5 hover:bg-white/10 border border-white/10 p-4 rounded-2xl text-stone-300 text-sm font-bold flex justify-between items-center group transition-all"
@@ -205,11 +208,10 @@ export function MultilingualAssistant() {
 
               {messages.map((msg) => (
                 <div key={msg.id} className={`flex flex-col ${msg.type === 'user' ? 'items-end' : 'items-start'} gap-3`}>
-                  <div className={`px-6 py-4 rounded-[28px] text-sm font-bold max-w-[85%] shadow-2xl ${
-                    msg.type === 'user' 
-                      ? 'bg-primary text-white rounded-tr-none' 
+                  <div className={`px-6 py-4 rounded-[28px] text-sm font-bold max-w-[85%] shadow-2xl ${msg.type === 'user'
+                      ? 'bg-primary text-white rounded-tr-none'
                       : 'bg-white/10 text-stone-200 rounded-tl-none border border-white/10'
-                  }`}>
+                    }`}>
                     {msg.content}
                   </div>
                   {msg.response && (
@@ -218,7 +220,7 @@ export function MultilingualAssistant() {
                       {msg.response.suggestions && (
                         <div className="flex flex-wrap gap-2 mt-4">
                           {msg.response.suggestions.map((s: string, i: number) => (
-                            <button 
+                            <button
                               key={i}
                               onClick={() => handleUserQuery(s)}
                               className="text-[10px] font-black uppercase tracking-widest bg-white/5 hover:bg-primary/20 text-stone-400 hover:text-primary px-4 py-2 rounded-full border border-white/10 transition-all"
@@ -246,12 +248,12 @@ export function MultilingualAssistant() {
               )}
             </div>
 
-            <form 
+            <form
               onSubmit={(e) => { e.preventDefault(); handleUserQuery(inputText); }}
               className="p-8 bg-stone-900/95 backdrop-blur-3xl border-t border-white/10"
             >
               <div className="flex items-center gap-4 bg-white/5 rounded-[32px] p-2.5 border border-white/10 focus-within:border-primary/50 transition-all shadow-2xl">
-                <select 
+                <select
                   value={selectedLang}
                   onChange={(e) => setSelectedLang(e.target.value as LanguageCode)}
                   className="bg-transparent text-[10px] font-black uppercase text-stone-500 border-0 focus:ring-0 ml-4 cursor-pointer"
@@ -260,22 +262,22 @@ export function MultilingualAssistant() {
                     <option key={lang.code} value={lang.code} className="bg-stone-900">{lang.label.split(' ')[0]}</option>
                   ))}
                 </select>
-                <input 
-                  type="text" 
+                <input
+                  type="text"
                   value={inputText}
                   onChange={(e) => setInputText(e.target.value)}
                   placeholder="Query Sensei Intelligence..."
                   className="flex-1 bg-transparent border-0 focus:ring-0 text-base font-bold text-white placeholder:text-stone-600 px-4"
                 />
                 <div className="flex items-center gap-2">
-                  <button 
+                  <button
                     type="button"
                     onClick={toggleListening}
                     className={`p-4 rounded-2xl transition-all ${isListening ? 'bg-red-500 text-white animate-pulse' : 'bg-stone-800 text-stone-400 hover:text-white'}`}
                   >
                     <Mic className="h-6 w-6" />
                   </button>
-                  <button 
+                  <button
                     type="submit"
                     className="p-4 rounded-2xl bg-primary text-white hover:scale-105 active:scale-95 transition-all shadow-xl shadow-primary/30"
                   >

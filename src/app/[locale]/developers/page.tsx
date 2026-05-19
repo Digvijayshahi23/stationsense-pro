@@ -19,14 +19,14 @@ export default function DevelopersPage() {
   return (
     <div className="min-h-screen bg-stone-50 dark:bg-black pt-32 pb-20 overflow-hidden">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-        
+
         {/* Background Decorative Elements */}
         <div className="absolute -top-24 -right-24 w-96 h-96 bg-primary/10 blur-[120px] rounded-full" />
         <div className="absolute -bottom-24 -left-24 w-96 h-96 bg-blue-500/10 blur-[120px] rounded-full" />
 
         {/* Header */}
         <div className="text-center mb-20 relative z-10">
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             className="inline-flex items-center gap-2 bg-primary/10 text-primary px-5 py-2 rounded-full text-xs font-black uppercase tracking-[0.2em] mb-6"
@@ -57,7 +57,7 @@ export default function DevelopersPage() {
                   <Shield className="w-5 h-5 text-primary" />
                 </div>
               </div>
-              
+
               <div className="flex-1 text-center md:text-left">
                 <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
                   <div>
@@ -76,9 +76,9 @@ export default function DevelopersPage() {
                     ))}
                   </div>
                 </div>
-                
+
                 <p className="text-stone-500 text-lg leading-relaxed font-medium mb-8">
-                  "StationSense is more than an app; it's a vision to bring world-class technological standards to the Indian Railway ecosystem. We build for performance, accessibility, and the 23 million travelers moving every single day."
+                  &quot;StationSense is more than an app; it&apos;s a vision to bring world-class technological standards to the Indian Railway ecosystem. We build for performance, accessibility, and the 23 million travelers moving every single day.&quot;
                 </p>
 
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
@@ -114,7 +114,7 @@ export default function DevelopersPage() {
               <div className="w-12 h-12 bg-primary/10 rounded-2xl flex items-center justify-center mb-6">
                 <Sparkles className="h-6 w-6 text-primary" />
               </div>
-              <h3 className="text-2xl font-black text-stone-900 dark:text-white mb-4 tracking-tight">Sensei's Vision</h3>
+              <h3 className="text-2xl font-black text-stone-900 dark:text-white mb-4 tracking-tight">Sensei&apos;s Vision</h3>
               <p className="text-stone-500 leading-relaxed font-medium">
                 Collaborating with AI to ensure every station hub is accessible, safe, and navigable for everyone, regardless of language or ability.
               </p>
@@ -142,7 +142,7 @@ export default function DevelopersPage() {
           </PremiumCard>
 
           {/* Call to Action */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

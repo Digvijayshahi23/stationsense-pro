@@ -1,44 +1,57 @@
 {
   "Home": {
     "title": "StationSense",
-    "subtitle": "India's smartest multilingual AI railway intelligence ecosystem.",
-    "searchPlaceholder": "Search station (e.g. NDLS, Mumbai, दिल्ली)",
-    "featuredStations": "Featured Stations",
-    "liveIntelligence": "Live Intelligence",
-    "emergency": "Emergency Help"
+    "subtitle": "ભારતની સૌથી બુદ્ધિશાળી બહુભાષી AI રેલવે માહિતી પ્રણાલી.",
+    "searchPlaceholder": "સ્ટેશન શોધો (દા.ત. NDLS, મુંબઈ, દિલ્હી)",
+    "featuredStations": "પ્રીમિયમ હબ",
+    "liveIntelligence": "લાઇવ માહિતી",
+    "emergency": "ઇમરજન્સી મદદ"
+  },
+  "Navbar": {
+    "hubs": "પ્રીમિયમ હબ",
+    "live": "લાઇવ સ્થિતિ",
+    "accessibility": "સુગમતા",
+    "developers": "ડેવલપર્સ"
   },
   "Station": {
-    "facilities": "Station Facilities",
-    "liveStatus": "Live Status",
-    "crowd": "Crowd Level",
-    "accessibility": "Accessibility",
-    "charging": "Charging Points",
-    "washrooms": "Washrooms",
-    "emergency": "Emergency Contacts",
-    "hotels": "Nearby Hotels",
-    "transport": "Transport Options"
+    "facilities": "સ્ટેશન સુવિધાઓ",
+    "liveStatus": "લાઇવ સ્થિતિ",
+    "crowd": "ભીડનું સ્તર",
+    "accessibility": "સુગમતા",
+    "charging": "ચાર્જિંગ પોઇન્ટ",
+    "washrooms": "શૌચાલય",
+    "emergency": "ઇમરજન્સી સંપર્ક",
+    "hotels": "નજીકની હોટેલ્સ",
+    "transport": "પરિવહન વિકલ્પો",
+    "featuredStations": "પ્રીમિયમ હબ"
   },
   "Facilities": {
-    "available": "Available",
-    "crowded": "Crowded",
-    "maintenance": "Under Maintenance",
-    "platform": "Platform",
-    "count": "Quantity",
-    "fastCharging": "Fast Charging",
-    "cleanliness": "Cleanliness",
-    "accessible": "Accessible"
+    "available": "ઉપલબ્ધ",
+    "crowded": "ભીડ",
+    "maintenance": "જાળવણી હેઠળ",
+    "platform": "પ્લેટફોર્મ",
+    "count": "પ્રમાણ",
+    "fastCharging": "ઝડપી ચાર્જિંગ",
+    "cleanliness": "સ્વચ્છતા",
+    "accessible": "સુગમ્ય"
+  },
+  "AI": {
+    "welcome": "નમસ્તે! હું સેન્સેય AI છું. ભારતીય રેલવે વિશે મને કંઈપણ પૂછો.",
+    "placeholder": "પૂછો...",
+    "stopVoice": "અવાજ બંધ કરો",
+    "encrypted": "સુરક્ષિત અને ચકાસાયેલ રેલવે માહિતી"
   },
   "Languages": {
-    "en": "English",
-    "hi": "Hindi",
-    "bn": "Bengali",
-    "ta": "Tamil",
-    "te": "Telugu",
-    "mr": "Marathi",
-    "gu": "Gujarati",
-    "pa": "Punjabi",
-    "ml": "Malayalam",
-    "kn": "Kannada",
-    "ur": "Urdu"
+    "en": "અંગ્રેજી",
+    "hi": "હિન્દી",
+    "bn": "બંગાળી",
+    "ta": "તમિલ",
+    "te": "તેલુગુ",
+    "mr": "મરાઠી",
+    "gu": "ગુજરાતી",
+    "pa": "પંજાબી",
+    "ml": "મલયાલમ",
+    "kn": "કન્નડ",
+    "ur": "ઉર્દૂ"
   }
 }

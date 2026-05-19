@@ -2,16 +2,19 @@
 
 import { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { MessageSquare, X, Mic, Send, Sparkles, Loader2, StopCircle, Settings2 } from 'lucide-react';
+import { MessageSquare, X, Mic, Send, Sparkles, Loader2, StopCircle, Settings2, Brain } from 'lucide-react';
 import Image from 'next/image';
 import { useRouter } from '@/i18n/routing';
 import { useStationSenseStore, type ChatMessage } from '@/lib/store';
 import { startContinuousRecognition, speakText, type LanguageCode, type Intent, SUPPORTED_LANGUAGES } from '@/lib/voice-engine';
 import { startClapDetection } from '@/lib/audio-triggers';
 import ReactMarkdown from 'react-markdown';
+import { useLocale, useTranslations } from 'next-intl';
 
 export function AIAssistant() {
   const router = useRouter();
+  const locale = useLocale();
+  const tAI = useTranslations('AI');
   const {
     isAssistantOpen,
     setAssistantOpen,
@@ -34,6 +37,13 @@ export function AIAssistant() {
   const voiceControlRef = useRef<{ stop: () => void; isActive: () => boolean } | null>(null);
   const synthControlRef = useRef<{ stop: () => void } | null>(null);
   const clapControlRef = useRef<{ stop: () => void } | null>(null);
+
+  // Sync store preferredLanguage with current route locale if applicable
+  useEffect(() => {
+    if (locale) {
+      setPreferredLanguage(locale);
+    }
+  }, [locale, setPreferredLanguage]);
 
   // Auto-scroll chat
   useEffect(() => {
@@ -217,51 +227,64 @@ export function AIAssistant() {
 
   return (
     <>
-      {/* Floating Panda Button / Continuous Listening UI */}
+      {/* Floating Panda Button with breathing, blinking and hover glow */}
       <AnimatePresence>
         {!isAssistantOpen && (
           <motion.button
             initial={{ scale: 0, opacity: 0 }}
-            animate={{ scale: 1, opacity: 1 }}
+            animate={{ 
+              scale: [1, 1.05, 1],
+              opacity: 1
+            }}
             exit={{ scale: 0, opacity: 0 }}
-            whileHover={{ scale: 1.1, rotate: -5 }}
+            transition={{
+              scale: {
+                duration: 3,
+                repeat: Infinity,
+                ease: 'easeInOut'
+              }
+            }}
+            whileHover={{ 
+              scale: 1.1, 
+              rotate: -5,
+              boxShadow: "0 0 25px rgba(16,185,129,0.5)"
+            }}
             whileTap={{ scale: 0.95 }}
             onClick={() => {
               setAssistantOpen(true);
               if (voiceConfig.continuousListening) speakResponse("How can I help?", true);
             }}
-            className={`fixed bottom-6 right-6 z-50 w-16 h-16 rounded-full flex items-center justify-center animate-float group overflow-visible transition-all duration-300 ${isListening ? 'shadow-[0_0_30px_rgba(34,197,94,0.6)]' : 'shadow-[0_0_20px_rgba(0,0,0,0.2)] dark:shadow-[0_0_20px_rgba(255,255,255,0.1)]'
-              }`}
+            className={`fixed bottom-6 right-6 z-50 w-16 h-16 rounded-full flex items-center justify-center group overflow-visible transition-all duration-300 border-2 border-emerald-500/20 bg-stone-950/80 backdrop-blur-md shadow-2xl`}
             aria-label="Open AI Assistant"
           >
-            {/* Soft Glow */}
-            <div className="absolute inset-0 rounded-full bg-gradient-to-br from-green-400 to-emerald-600 opacity-80 blur-md group-hover:opacity-100 transition-opacity" />
+            {/* Emerald breathing pulse indicator */}
+            <div className="absolute inset-0 rounded-full bg-emerald-500/10 blur-sm group-hover:bg-emerald-500/20 transition-all" />
 
-            {/* Listening Pulse */}
-            {isListening && (
-              <div className="absolute inset-0 rounded-full bg-green-500 animate-ping opacity-50" />
+            {/* Listening / Speaking ping */}
+            {(isListening || isSpeaking) && (
+              <div className="absolute inset-0 rounded-full bg-emerald-500 animate-ping opacity-30" />
             )}
 
-            {/* Clap Listening Indicator */}
-            {voiceConfig.accessibilityVoiceMode && !isListening && (
-              <div className="absolute inset-0 rounded-full bg-amber-400 animate-pulse opacity-30" />
-            )}
-
-            {/* Panda Avatar */}
-            <div className={`relative z-10 w-full h-full rounded-full border-2 border-white/20 overflow-hidden bg-stone-900 ${isSpeaking ? 'animate-[bounce_0.5s_infinite]' : ''
-              }`}>
-              <Image
-                src="/panda-mascot.png"
-                alt="AI Assistant"
-                fill
-                className={`object-cover transition-transform duration-300 group-hover:scale-110 ${isSpeaking ? 'scale-105' : ''
-                  }`}
-              />
+            {/* Compact circular panda avatar */}
+            <div className="relative z-10 w-full h-full rounded-full overflow-hidden flex items-center justify-center p-1.5">
+              <div className="relative w-full h-full rounded-full overflow-hidden bg-white/5 flex items-center justify-center">
+                <Image
+                  src="/panda-mascot.png"
+                  alt="Sensei AI"
+                  fill
+                  className="object-contain p-1"
+                />
+              </div>
+              
+              {/* Blinking Status light */}
+              <div className="absolute top-1 right-1 h-3.5 w-3.5 bg-emerald-500 rounded-full border-2 border-stone-950 shadow-lg shadow-emerald-500/50 flex items-center justify-center">
+                <div className="h-1 w-1 bg-white rounded-full animate-pulse" />
+              </div>
             </div>
 
-            {/* Notification spark */}
+            {/* Continuous voice active tooltip icon */}
             {voiceConfig.continuousListening && (
-              <span className="absolute -top-1 -right-1 w-5 h-5 bg-gradient-to-r from-amber-400 to-orange-500 rounded-full border-2 border-[#fdfbf7] dark:border-[#0c0a09] flex items-center justify-center z-20 shadow-lg" title="Continuous Voice Active">
+              <span className="absolute -top-1 -left-1 w-5 h-5 bg-gradient-to-r from-amber-400 to-orange-500 rounded-full border-2 border-stone-950 flex items-center justify-center z-20 shadow-lg" title="Continuous Voice Active">
                 <Mic className="h-2.5 w-2.5 text-white animate-pulse" />
               </span>
             )}
@@ -269,63 +292,86 @@ export function AIAssistant() {
         )}
       </AnimatePresence>
 
-      {/* Main Chat Panel */}
+      {/* Modern Compact Opened Glassmorphism Chat Panel */}
       <AnimatePresence>
         {isAssistantOpen && (
           <motion.div
-            initial={{ opacity: 0, y: 20, scale: 0.95 }}
+            initial={{ opacity: 0, y: 30, scale: 0.95 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: 20, scale: 0.95 }}
-            className="fixed bottom-6 right-6 z-50 w-[90vw] sm:w-[400px] h-[600px] max-h-[85vh] bg-white/90 dark:bg-stone-950/90 backdrop-blur-xl rounded-3xl shadow-2xl shadow-stone-900/20 dark:shadow-black/40 border border-stone-200/50 dark:border-stone-800/50 flex flex-col overflow-hidden"
+            exit={{ opacity: 0, y: 30, scale: 0.95 }}
+            transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
+            className="fixed bottom-6 right-6 z-50 w-[92vw] sm:w-[400px] h-[600px] max-h-[85vh] bg-stone-950/90 backdrop-blur-2xl rounded-2xl shadow-3xl shadow-black/50 border border-emerald-500/20 flex flex-col overflow-hidden"
           >
-            {/* Header */}
-            <div className="p-4 border-b border-stone-200/50 dark:border-stone-800/50 flex items-center justify-between bg-gradient-to-r from-green-500/10 to-emerald-500/10">
+            {/* Compact Header */}
+            <div className="p-4 border-b border-emerald-500/10 flex items-center justify-between bg-gradient-to-r from-emerald-500/5 to-transparent">
               <div className="flex items-center gap-3">
-                <div className="relative w-10 h-10 rounded-full border-2 border-green-500 overflow-hidden bg-stone-900">
-                  <Image src="/panda-mascot.png" alt="Sense AI" fill className={`object-cover ${isSpeaking ? 'scale-110 animate-pulse' : ''}`} />
+                <div className="relative w-10 h-10 rounded-xl bg-stone-900 border border-emerald-500/20 overflow-hidden flex items-center justify-center">
+                  <Image src="/panda-mascot.png" alt="Sensei AI" fill className="object-contain p-0.5" />
                 </div>
                 <div>
-                  <h3 className="font-bold text-stone-900 dark:text-white flex items-center gap-1">
-                    SENSE AI <Sparkles className="h-3 w-3 text-amber-500" />
+                  <h3 className="font-heading font-black text-sm text-white tracking-tight flex items-center gap-1.5">
+                    SENSEI AI <Sparkles className="h-3 w-3 text-emerald-400 drop-shadow-[0_0_6px_rgba(52,211,153,0.4)]" />
                   </h3>
-                  <p className="text-[10px] font-medium text-stone-500 uppercase tracking-wider">
-                    {isSpeaking ? 'Speaking...' : isListening ? 'Listening...' : 'Online'}
-                  </p>
+                  <div className="flex items-center gap-1">
+                    <div className="h-1.5 w-1.5 bg-emerald-500 rounded-full animate-pulse" />
+                    <span className="text-[9px] font-black text-emerald-500 uppercase tracking-widest">
+                      {isSpeaking ? 'Speaking' : isListening ? 'Listening' : 'Core Active'}
+                    </span>
+                  </div>
                 </div>
               </div>
               <div className="flex gap-2">
-                <button 
-                  onClick={() => setVoiceConfig({ accessibilityVoiceMode: !voiceConfig.accessibilityVoiceMode })} 
-                  className={`p-2 rounded-full transition-colors ${voiceConfig.accessibilityVoiceMode ? 'bg-amber-100 text-amber-600 dark:bg-amber-900/30' : 'bg-stone-100 text-stone-500 dark:bg-stone-800'}`} 
+                <button
+                  onClick={() => setVoiceConfig({ accessibilityVoiceMode: !voiceConfig.accessibilityVoiceMode })}
+                  className={`p-2 rounded-xl transition-all border border-emerald-500/10 hover:border-emerald-500/30 ${voiceConfig.accessibilityVoiceMode ? 'bg-emerald-500/10 text-emerald-400' : 'bg-stone-900 text-stone-500'}`}
                   title="Clap to Open (Beta)"
                 >
                   <Sparkles className="h-4 w-4" />
                 </button>
-                <button onClick={() => setVoiceConfig({ continuousListening: !voiceConfig.continuousListening })} className={`p-2 rounded-full transition-colors ${voiceConfig.continuousListening ? 'bg-green-100 text-green-600 dark:bg-green-900/30' : 'bg-stone-100 text-stone-500 dark:bg-stone-800'}`} title="Continuous Voice">
+                <button 
+                  onClick={() => setVoiceConfig({ continuousListening: !voiceConfig.continuousListening })} 
+                  className={`p-2 rounded-xl transition-all border border-emerald-500/10 hover:border-emerald-500/30 ${voiceConfig.continuousListening ? 'bg-emerald-500/10 text-emerald-400 animate-pulse' : 'bg-stone-900 text-stone-500'}`} 
+                  title="Continuous Voice"
+                >
                   <Mic className="h-4 w-4" />
                 </button>
-                <button onClick={() => setAssistantOpen(false)} className="p-2 bg-stone-100 dark:bg-stone-800 text-stone-500 rounded-full hover:bg-stone-200 dark:hover:bg-stone-700 transition-colors">
+                <button 
+                  onClick={() => setAssistantOpen(false)} 
+                  className="p-2 bg-stone-900 border border-white/5 hover:border-emerald-500/20 text-stone-400 hover:text-white rounded-xl transition-colors"
+                >
                   <X className="h-4 w-4" />
                 </button>
               </div>
             </div>
 
-            {/* Chat Area */}
-            <div className="flex-1 overflow-y-auto p-4 space-y-4">
+            {/* Chat Area - Clean, Empty initial state, zero fake/static messages */}
+            <div className="flex-1 overflow-y-auto p-4 space-y-4 scrollbar-hide">
               {chatHistory.length === 0 && (
-                <div className="h-full flex flex-col items-center justify-center text-center px-4 opacity-60">
-                  <MessageSquare className="h-10 w-10 text-stone-400 mb-3" />
-                  <p className="text-sm font-medium text-stone-600 dark:text-stone-300">Say &quot;Hey Sense&quot; or tap the microphone to start.</p>
+                <div className="h-full flex flex-col items-center justify-center text-center px-6">
+                  {/* Small circular panda avatar inside initial state */}
+                  <motion.div 
+                    animate={{ scale: [1, 1.03, 1] }}
+                    transition={{ repeat: Infinity, duration: 4, ease: 'easeInOut' }}
+                    className="relative w-16 h-16 mb-4 rounded-full bg-stone-900 border border-emerald-500/20 shadow-xl shadow-emerald-500/10 p-2 flex items-center justify-center"
+                  >
+                    <Image src="/panda-mascot.png" alt="Sensei AI" fill className="object-contain p-1" />
+                    <div className="absolute inset-0 rounded-full border border-emerald-500/20 animate-ping opacity-25" style={{ animationDuration: '4s' }} />
+                  </motion.div>
+                  <p className="text-stone-200 text-base font-bold mb-2 tracking-tight">
+                    {tAI('welcome')}
+                  </p>
                 </div>
               )}
+              
+              {/* Actual Chat History Bubbles */}
               {chatHistory.map((msg) => (
                 <div key={msg.id} className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}>
-                  <div className={`max-w-[85%] rounded-2xl p-3 text-sm shadow-sm ${msg.role === 'user'
-                    ? 'bg-green-600 text-white rounded-tr-sm'
-                    : 'bg-white dark:bg-stone-900 text-stone-800 dark:text-stone-200 border border-stone-100 dark:border-stone-800 rounded-tl-sm'
+                  <div className={`max-w-[85%] rounded-2xl px-4 py-3 text-sm shadow-xl font-medium ${msg.role === 'user'
+                    ? 'bg-emerald-600 text-white rounded-tr-none'
+                    : 'bg-stone-900/90 text-stone-200 border border-emerald-500/10 rounded-tl-none'
                     }`}>
                     {msg.role === 'assistant' ? (
-                      <div className="prose prose-sm dark:prose-invert prose-p:leading-relaxed prose-pre:bg-stone-100 dark:prose-pre:bg-stone-800">
+                      <div className="prose prose-sm dark:prose-invert prose-p:leading-relaxed prose-pre:bg-stone-800">
                         <ReactMarkdown>{msg.content}</ReactMarkdown>
                       </div>
                     ) : (
@@ -335,17 +381,17 @@ export function AIAssistant() {
                 </div>
               ))}
 
-              {/* Interim Text & Loaders */}
+              {/* Streaming Indicator & Interim speech transcript */}
               {isLoading && (
                 <div className="flex justify-start">
-                  <div className="bg-white dark:bg-stone-900 border border-stone-100 dark:border-stone-800 rounded-2xl rounded-tl-sm p-3 shadow-sm">
-                    <Loader2 className="h-4 w-4 text-green-500 animate-spin" />
+                  <div className="bg-stone-900/90 border border-emerald-500/10 rounded-2xl rounded-tl-none px-4 py-3.5 shadow-xl">
+                    <Loader2 className="h-4 w-4 text-emerald-400 animate-spin" />
                   </div>
                 </div>
               )}
               {interimText && (
                 <div className="flex justify-end">
-                  <div className="max-w-[85%] rounded-2xl rounded-tr-sm p-3 text-sm shadow-sm bg-green-600/50 text-white italic animate-pulse">
+                  <div className="max-w-[85%] rounded-2xl rounded-tr-none px-4 py-3 text-sm shadow-xl bg-emerald-600/50 text-white italic animate-pulse">
                     {interimText}
                   </div>
                 </div>
@@ -353,67 +399,73 @@ export function AIAssistant() {
               <div ref={messagesEndRef} />
             </div>
 
-            {/* Realtime Waveform Visualization */}
+            {/* Dynamic Waveform Visualizer */}
             {(isListening || isSpeaking) && (
-              <div className="px-4 py-2 flex justify-center items-center gap-1 h-8">
+              <div className="px-4 py-2 flex justify-center items-center gap-1.5 h-8 bg-emerald-500/5 border-t border-emerald-500/5">
                 {[...Array(5)].map((_, i) => (
                   <motion.div
                     key={i}
-                    animate={{ height: isSpeaking ? [4, 16, 4] : [4, 8, 4] }}
-                    transition={{ repeat: Infinity, duration: 0.5 + i * 0.1, ease: 'easeInOut' }}
-                    className={`w-1 rounded-full ${isSpeaking ? 'bg-amber-500' : 'bg-green-500'}`}
+                    animate={{ height: isSpeaking ? [4, 18, 4] : [4, 10, 4] }}
+                    transition={{ repeat: Infinity, duration: 0.4 + i * 0.1, ease: 'easeInOut' }}
+                    className={`w-1 rounded-full ${isSpeaking ? 'bg-emerald-400' : 'bg-emerald-500'}`}
                   />
                 ))}
               </div>
             )}
 
             {/* Input Area */}
-            <div className="p-3 border-t border-stone-200/50 dark:border-stone-800/50 bg-stone-50/50 dark:bg-stone-950/50">
+            <div className="p-3 border-t border-emerald-500/10 bg-stone-950/80 backdrop-blur-2xl">
               <form
                 onSubmit={(e) => { e.preventDefault(); handleSend(); }}
-                className="flex items-center gap-2"
+                className="flex items-center gap-2 bg-stone-900 border border-emerald-500/10 rounded-xl p-1 focus-within:border-emerald-500/30 transition-all shadow-inner"
               >
                 <button
                   type="button"
                   onClick={isListening ? stopListening : startListening}
-                  className={`p-3 rounded-xl transition-all shadow-sm ${isListening
-                    ? 'bg-red-100 text-red-600 hover:bg-red-200 dark:bg-red-900/30'
-                    : 'bg-white dark:bg-stone-900 text-stone-500 hover:text-green-600 border border-stone-200 dark:border-stone-800'
+                  className={`p-3 rounded-lg transition-all ${isListening
+                    ? 'bg-red-500/20 text-red-400 animate-pulse'
+                    : 'bg-transparent text-stone-400 hover:text-white'
                     }`}
                 >
-                  {isListening ? <StopCircle className="h-5 w-5 animate-pulse" /> : <Mic className="h-5 w-5" />}
+                  {isListening ? <StopCircle className="h-5 w-5" /> : <Mic className="h-5 w-5" />}
                 </button>
+                
                 <input
                   type="text"
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
-                  placeholder="Ask StationSense..."
-                  className="flex-1 bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-green-500/30 text-stone-900 dark:text-white"
+                  placeholder={tAI('placeholder')}
+                  className="flex-1 bg-transparent border-0 focus:ring-0 text-sm py-2 text-white placeholder:text-stone-500 focus:outline-none"
                 />
+                
                 <button
                   type="submit"
                   disabled={!input.trim() || isLoading}
-                  className="p-3 bg-gradient-to-r from-green-600 to-emerald-600 text-white rounded-xl disabled:opacity-50 transition-opacity shadow-sm shadow-green-500/20"
+                  className="p-3 bg-emerald-600 hover:bg-emerald-500 text-white rounded-lg disabled:opacity-40 transition-all shadow-md shadow-emerald-600/20"
                 >
                   <Send className="h-5 w-5" />
                 </button>
               </form>
 
-              <div className="flex justify-between items-center mt-2 px-1">
+              {/* Tooltip settings footer */}
+              <div className="flex justify-between items-center mt-2.5 px-1.5">
                 <select
                   value={preferredLanguage}
                   onChange={(e) => setPreferredLanguage(e.target.value)}
-                  className="text-[10px] bg-transparent text-stone-500 font-medium outline-none cursor-pointer"
+                  className="text-[9px] uppercase font-black tracking-widest bg-transparent text-stone-500 border-none outline-none cursor-pointer focus:ring-0"
                 >
                   {SUPPORTED_LANGUAGES.map(lang => (
-                    <option key={lang.code} value={lang.code}>{lang.name}</option>
+                    <option key={lang.code} value={lang.code} className="bg-stone-900 text-stone-300">{lang.name}</option>
                   ))}
                 </select>
                 {isSpeaking && (
-                  <button onClick={stopSpeaking} className="text-[10px] text-red-500 font-bold uppercase tracking-wider flex items-center gap-1 hover:underline">
-                    <StopCircle className="h-3 w-3" /> Stop Voice
+                  <button onClick={stopSpeaking} className="text-[9px] text-red-400 font-black uppercase tracking-wider flex items-center gap-1.5 hover:underline">
+                    <StopCircle className="h-3 w-3" /> {tAI('stopVoice')}
                   </button>
                 )}
+                <span className="text-[9px] text-stone-600 font-black uppercase tracking-widest">
+                  {tAI('encrypted')}
+                </span>
               </div>
             </div>
           </motion.div>

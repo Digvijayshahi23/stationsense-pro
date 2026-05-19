@@ -1,44 +1,57 @@
 {
   "Home": {
     "title": "StationSense",
-    "subtitle": "India's smartest multilingual AI railway intelligence ecosystem.",
-    "searchPlaceholder": "Search station (e.g. NDLS, Mumbai, दिल्ली)",
-    "featuredStations": "Featured Stations",
-    "liveIntelligence": "Live Intelligence",
-    "emergency": "Emergency Help"
+    "subtitle": "भारतातील सर्वात बुद्धिमान बहुभाषिक AI रेल्वे माहिती प्रणाली.",
+    "searchPlaceholder": "स्टेशन शोधा (उदा. NDLS, मुंबई, दिल्ली)",
+    "featuredStations": "प्रीमियम हब",
+    "liveIntelligence": "थेट माहिती",
+    "emergency": "आणीबाणी मदत"
+  },
+  "Navbar": {
+    "hubs": "प्रीमियम हब",
+    "live": "थेट स्थिती",
+    "accessibility": "सुगम्यता",
+    "developers": "डेव्हलपर्स"
   },
   "Station": {
-    "facilities": "Station Facilities",
-    "liveStatus": "Live Status",
-    "crowd": "Crowd Level",
-    "accessibility": "Accessibility",
-    "charging": "Charging Points",
-    "washrooms": "Washrooms",
-    "emergency": "Emergency Contacts",
-    "hotels": "Nearby Hotels",
-    "transport": "Transport Options"
+    "facilities": "स्टेशन सुविधा",
+    "liveStatus": "थेट स्थिती",
+    "crowd": "गर्दीची पातळी",
+    "accessibility": "सुगम्यता",
+    "charging": "चार्जिंग पॉईंट",
+    "washrooms": "शौचालय",
+    "emergency": "आणीबाणी संपर्क",
+    "hotels": "जवळचे हॉटेल्स",
+    "transport": "वाहतूक पर्याय",
+    "featuredStations": "प्रीमियम हब"
   },
   "Facilities": {
-    "available": "Available",
-    "crowded": "Crowded",
-    "maintenance": "Under Maintenance",
-    "platform": "Platform",
-    "count": "Quantity",
-    "fastCharging": "Fast Charging",
-    "cleanliness": "Cleanliness",
-    "accessible": "Accessible"
+    "available": "उपलब्ध",
+    "crowded": "गर्दी",
+    "maintenance": "देखभालीखाली",
+    "platform": "प्लॅटफॉर्म",
+    "count": "प्रमाण",
+    "fastCharging": "जलद चार्जिंग",
+    "cleanliness": "स्वच्छता",
+    "accessible": "सुगम्य"
+  },
+  "AI": {
+    "welcome": "नमस्ते! मी सेन्सेय AI आहे. भारतीय रेल्वेबद्दल मला काहीही विचारा.",
+    "placeholder": "विचारा...",
+    "stopVoice": "आवाज थांबवा",
+    "encrypted": "सुरक्षित आणि सत्यापित रेल्वे माहिती"
   },
   "Languages": {
-    "en": "English",
-    "hi": "Hindi",
-    "bn": "Bengali",
-    "ta": "Tamil",
-    "te": "Telugu",
-    "mr": "Marathi",
-    "gu": "Gujarati",
-    "pa": "Punjabi",
-    "ml": "Malayalam",
-    "kn": "Kannada",
-    "ur": "Urdu"
+    "en": "इंग्रजी",
+    "hi": "हिंदी",
+    "bn": "बंगाली",
+    "ta": "तमिळ",
+    "te": "तेलगू",
+    "mr": "मराठी",
+    "gu": "गुजराती",
+    "pa": "पंजाबी",
+    "ml": "मल्याळम",
+    "kn": "कन्नड",
+    "ur": "उर्दू"
   }
 }

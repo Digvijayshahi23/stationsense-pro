@@ -1,44 +1,57 @@
 {
   "Home": {
     "title": "StationSense",
-    "subtitle": "India's smartest multilingual AI railway intelligence ecosystem.",
-    "searchPlaceholder": "Search station (e.g. NDLS, Mumbai, दिल्ली)",
-    "featuredStations": "Featured Stations",
-    "liveIntelligence": "Live Intelligence",
-    "emergency": "Emergency Help"
+    "subtitle": "ਭਾਰਤ ਦਾ ਸਭ ਤੋਂ ਬੁੱਧੀਮਾਨ ਬਹੁ-ਭਾਸ਼ਾਈ AI ਰੇਲਵੇ ਸੂਚਨਾ ਪ੍ਰਣਾਲੀ।",
+    "searchPlaceholder": "ਸਟੇਸ਼ਨ ਖੋਜੋ (ਉਦਾਹਰਨ NDLS, ਮੁੰਬਈ, ਦਿੱਲੀ)",
+    "featuredStations": "ਪ੍ਰੀਮੀਅਮ ਹੱਬ",
+    "liveIntelligence": "ਲਾਈਵ ਜਾਣਕਾਰੀ",
+    "emergency": "ਐਮਰਜੈਂਸੀ ਮਦਦ"
+  },
+  "Navbar": {
+    "hubs": "ਪ੍ਰੀਮੀਅਮ ਹੱਬ",
+    "live": "ਲਾਈਵ ਸਥਿਤੀ",
+    "accessibility": "ਪਹੁੰਚਯੋਗਤਾ",
+    "developers": "ਡਿਵੈਲਪਰ"
   },
   "Station": {
-    "facilities": "Station Facilities",
-    "liveStatus": "Live Status",
-    "crowd": "Crowd Level",
-    "accessibility": "Accessibility",
-    "charging": "Charging Points",
-    "washrooms": "Washrooms",
-    "emergency": "Emergency Contacts",
-    "hotels": "Nearby Hotels",
-    "transport": "Transport Options"
+    "facilities": "ਸਟੇਸ਼ਨ ਦੀਆਂ ਸਹੂਲਤਾਂ",
+    "liveStatus": "ਲਾਈਵ ਸਥਿਤੀ",
+    "crowd": "ਭੀੜ ਦਾ ਪੱਧਰ",
+    "accessibility": "ਪਹੁੰਚਯੋਗਤਾ",
+    "charging": "ਚਾਰਜਿੰਗ ਪੁਆਇੰਟ",
+    "washrooms": "ਗੁਸਲਖਾਨੇ",
+    "emergency": "ਐਮਰਜੈਂਸੀ ਸੰਪਰਕ",
+    "hotels": "ਨੇੜਲੇ ਹੋਟਲ",
+    "transport": "ਆਵਾਜਾਈ ਦੇ ਵਿਕਲਪ",
+    "featuredStations": "ਪ੍ਰੀਮੀਅਮ ਹੱਬ"
   },
   "Facilities": {
-    "available": "Available",
-    "crowded": "Crowded",
-    "maintenance": "Under Maintenance",
-    "platform": "Platform",
-    "count": "Quantity",
-    "fastCharging": "Fast Charging",
-    "cleanliness": "Cleanliness",
-    "accessible": "Accessible"
+    "available": "ਉਪਲਬਧ",
+    "crowded": "ਭੀੜ",
+    "maintenance": "ਰੱਖ-ਰਖਾਅ ਅਧੀਨ",
+    "platform": "ਪਲੇਟਫਾਰਮ",
+    "count": "ਮਾਤਰਾ",
+    "fastCharging": "ਤੇਜ਼ ਚਾਰਜਿੰਗ",
+    "cleanliness": "ਸਫ਼ਾਈ",
+    "accessible": "ਪਹੁੰਚਯੋਗ"
+  },
+  "AI": {
+    "welcome": "ਨਮਸਤੇ! ਮੈਂ ਸੇਨਸੇਈ AI ਹਾਂ। ਭਾਰਤੀ ਰੇਲਵੇ ਬਾਰੇ ਮੈਨੂੰ ਕੁਝ ਵੀ ਪੁੱਛੋ।",
+    "placeholder": "ਪੁੱਛੋ...",
+    "stopVoice": "ਆਵਾਜ਼ ਬੰਦ ਕਰੋ",
+    "encrypted": "ਸੁਰੱਖਿਅਤ ਅਤੇ ਪ੍ਰਮਾਣਿਤ ਰੇਲਵੇ ਜਾਣਕਾਰੀ"
   },
   "Languages": {
-    "en": "English",
-    "hi": "Hindi",
-    "bn": "Bengali",
-    "ta": "Tamil",
-    "te": "Telugu",
-    "mr": "Marathi",
-    "gu": "Gujarati",
-    "pa": "Punjabi",
-    "ml": "Malayalam",
-    "kn": "Kannada",
-    "ur": "Urdu"
+    "en": "ਅੰਗਰੇਜ਼ੀ",
+    "hi": "ਹਿੰਦੀ",
+    "bn": "ਬੰਗਾਲੀ",
+    "ta": "ਤਮਿਲ",
+    "te": "ਤੇਲਗੂ",
+    "mr": "ਮਰਾਠੀ",
+    "gu": "ગુજરાતી",
+    "pa": "ਪੰਜਾਬੀ",
+    "ml": "ਮਲਿਆਲਮ",
+    "kn": "ਕੰਨੜ",
+    "ur": "ਉਰਦੂ"
   }
 }

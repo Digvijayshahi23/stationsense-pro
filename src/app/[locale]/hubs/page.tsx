@@ -14,7 +14,7 @@ function StationCard({ station, index }: { station: PremiumStation, index: numbe
     fetch(`/api/station-images/${station.code}?name=${encodeURIComponent(station.name)}`)
       .then(res => res.json())
       .then(data => setImgSrc(data.exterior))
-      .catch(() => {});
+      .catch(() => { });
   }, [station.code, station.name]);
 
   return (
@@ -28,12 +28,12 @@ function StationCard({ station, index }: { station: PremiumStation, index: numbe
         <div className="relative h-48 overflow-hidden bg-stone-900">
           {!imgSrc && <div className="absolute inset-0 animate-pulse bg-stone-800" />}
           {imgSrc && (
-            <Image 
-              src={imgSrc} 
-              alt={station.name} 
-              fill 
-              className="object-cover group-hover:scale-105 transition-transform duration-500" 
-              unoptimized 
+            <Image
+              src={imgSrc}
+              alt={station.name}
+              fill
+              className="object-cover group-hover:scale-105 transition-transform duration-500"
+              unoptimized
             />
           )}
           <div className="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-900/30 to-transparent" />
@@ -65,8 +65,8 @@ export default function HubsPage() {
       .catch(console.error);
   }, []);
 
-  const filteredStations = stations.filter(s => 
-    s.name.toLowerCase().includes(search.toLowerCase()) || 
+  const filteredStations = stations.filter(s =>
+    s.name.toLowerCase().includes(search.toLowerCase()) ||
     s.city.toLowerCase().includes(search.toLowerCase()) ||
     s.code.toLowerCase().includes(search.toLowerCase())
   );
@@ -85,7 +85,7 @@ export default function HubsPage() {
           <p className="text-stone-500 text-lg mb-8">
             Explore the top 500 most connected and busiest railway stations across the country.
           </p>
-          
+
           {/* Search */}
           <div className="relative max-w-xl mx-auto">
             <div className="relative flex items-center bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-2 rounded-2xl shadow-sm focus-within:ring-2 focus-within:ring-green-500/20 transition-all">

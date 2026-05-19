@@ -25,6 +25,7 @@ export function FacilityWidget({ station }: FacilityWidgetProps) {
       <h3 className="text-sm font-black text-stone-500 uppercase tracking-[0.2em] mb-8">Intelligence Check: Facilities</h3>
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
         {facilityItems.map((item, i) => {
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
           const status = (station.facilities as any)[item.key];
           return (
             <motion.div 

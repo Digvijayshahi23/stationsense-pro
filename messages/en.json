@@ -7,6 +7,12 @@
     "liveIntelligence": "Live Intelligence",
     "emergency": "Emergency Help"
   },
+  "Navbar": {
+    "hubs": "Premium Hubs",
+    "live": "Live Status",
+    "accessibility": "Accessibility",
+    "developers": "Developers"
+  },
   "Station": {
     "facilities": "Station Facilities",
     "liveStatus": "Live Status",
@@ -28,6 +34,12 @@
     "fastCharging": "Fast Charging",
     "cleanliness": "Cleanliness",
     "accessible": "Accessible"
+  },
+  "AI": {
+    "welcome": "Namaste! I'm Sensei AI. Ask me anything about Indian Railways.",
+    "placeholder": "Ask StationSense...",
+    "stopVoice": "Stop Voice",
+    "encrypted": "Encrypted & Verified Railway Intelligence"
   },
   "Languages": {
     "en": "English",

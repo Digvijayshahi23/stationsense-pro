@@ -113,9 +113,8 @@ export const useStationSenseStore = create<StationSenseStore>()(
       currentStationCode: null,
       setCurrentStation: (code) => set({ currentStationCode: code }),
 
-      // Voice System
       voiceConfig: {
-        continuousListening: false,
+        continuousListening: true,
         speechRate: 1.0,
         accessibilityVoiceMode: true,
       },

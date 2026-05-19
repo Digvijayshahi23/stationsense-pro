@@ -66,8 +66,8 @@ export function StationHero({ station }: StationHeroProps) {
 
             <h1 className="font-heading text-5xl md:text-7xl lg:text-8xl font-black text-white mb-6 leading-[0.9] tracking-tight">
               {station.name.split(' ').map((word, i) => (
-                <motion.span 
-                  key={i} 
+                <motion.span
+                  key={i}
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.2 + i * 0.1, duration: 0.8, ease: [0.16, 1, 0.3, 1] }}

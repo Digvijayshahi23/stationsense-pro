@@ -4,8 +4,7 @@ import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Search, Train, MapPin, Mic, X, Command, Sparkles } from "lucide-react";
 import { useRouter } from "@/i18n/routing";
-import { useLocale } from "next-intl";
-import { PremiumCard } from "@/components/ui/PremiumCard";
+import { useLocale, useTranslations } from "next-intl";
 
 interface Station {
   code: string;
@@ -17,33 +16,60 @@ interface Station {
 export function StationSearch() {
   const [query, setQuery] = useState("");
   const [results, setResults] = useState<Station[]>([]);
-  const [isOpen, setIsOpen] = useState(false);
+  const [isFocused, setIsFocused] = useState(false);
   const [focusedIndex, setFocusedIndex] = useState(-1);
+  const [loading, setLoading] = useState(false);
   const searchRef = useRef<HTMLDivElement>(null);
   const router = useRouter();
   const locale = useLocale();
+  const t = useTranslations("Home");
 
+  // Handle click outside to close dropdown
+  useEffect(() => {
+    const handleClickOutside = (event: MouseEvent) => {
+      if (searchRef.current && !searchRef.current.contains(event.target as Node)) {
+        setIsFocused(false);
+      }
+    };
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, []);
+
+  // Fetch search results from correct API endpoint (/api/search)
   useEffect(() => {
     let active = true;
-    if (query.length > 1) {
-      fetch(`/api/stations?q=${encodeURIComponent(query)}`)
+    if (query.trim().length > 1) {
+      setLoading(true);
+      fetch(`/api/search?q=${encodeURIComponent(query.trim())}`)
         .then((res) => res.json())
         .then((data) => {
-          if (active) setResults(data.slice(0, 6));
+          if (active) {
+            // Read from correct results property in API payload
+            const matched = data.results || [];
+            setResults(matched.slice(0, 6));
+            setLoading(false);
+          }
+        })
+        .catch(() => {
+          if (active) setLoading(false);
         });
     } else {
       setResults([]);
+      setLoading(false);
     }
-    return () => { active = false; };
+    return () => {
+      active = false;
+    };
   }, [query]);
 
+  // Bind universal shortcut (Cmd+K / Ctrl+K) to focus the input directly
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key === "k") {
         e.preventDefault();
-        setIsOpen(true);
+        const inputEl = searchRef.current?.querySelector("input");
+        inputEl?.focus();
       }
-      if (e.key === "Escape") setIsOpen(false);
     };
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
@@ -51,125 +77,172 @@ export function StationSearch() {
 
   const handleSelect = (code: string) => {
     router.push(`/station/${code.toLowerCase()}`);
-    setIsOpen(false);
+    setIsFocused(false);
     setQuery("");
   };
 
+  const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      if (results.length > 0) {
+        const target = results[focusedIndex >= 0 ? focusedIndex : 0];
+        handleSelect(target.code);
+      } else if (query.trim()) {
+        handleSelect(query.trim());
+      }
+    } else if (e.key === "ArrowDown") {
+      e.preventDefault();
+      setFocusedIndex((prev) => (results.length > 0 ? (prev + 1) % results.length : -1));
+    } else if (e.key === "ArrowUp") {
+      e.preventDefault();
+      setFocusedIndex((prev) => (results.length > 0 ? (prev - 1 + results.length) % results.length : -1));
+    } else if (e.key === "Escape") {
+      e.preventDefault();
+      setIsFocused(false);
+      const inputEl = searchRef.current?.querySelector("input");
+      inputEl?.blur();
+    }
+  };
+
+  const trendingHubs = ["NDLS", "CSMT", "SBC", "MAS"];
+
   return (
     <div ref={searchRef} className="relative w-full max-w-2xl mx-auto z-50">
-      {/* Visual Trigger */}
-      <motion.div
-        whileHover={{ scale: 1.02 }}
-        whileTap={{ scale: 0.98 }}
-        onClick={() => setIsOpen(true)}
-        className="group relative cursor-pointer"
-      >
-        <div className="absolute -inset-1 bg-gradient-to-r from-green-500/20 to-emerald-500/20 rounded-[2rem] blur opacity-0 group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
-        <div className="relative flex items-center gap-4 bg-white/80 dark:bg-stone-900/80 backdrop-blur-xl px-6 py-4 rounded-[1.5rem] border border-stone-200 dark:border-stone-800 shadow-2xl">
-          <Search className="w-5 h-5 text-stone-400 group-hover:text-primary transition-colors" />
-          <span className="text-stone-400 font-medium">Search 8,000+ Indian Railway Stations...</span>
-          <div className="ml-auto flex items-center gap-2">
-            <kbd className="hidden sm:flex items-center gap-1 px-2 py-1 bg-stone-100 dark:bg-stone-800 rounded text-[10px] font-bold text-stone-400 border border-stone-200 dark:border-stone-700">
+      {/* Outer Input Styling Shell */}
+      <div className="relative group">
+        <div className="absolute -inset-1 bg-gradient-to-r from-emerald-500/20 to-teal-500/20 rounded-[1.5rem] blur opacity-0 group-hover:opacity-100 transition duration-500" />
+        <div className={`relative flex items-center gap-4 bg-white/10 dark:bg-stone-900/60 backdrop-blur-2xl px-6 py-4 rounded-[1.5rem] border ${
+          isFocused ? "border-emerald-500/50 shadow-2xl shadow-emerald-500/5" : "border-white/10"
+        } transition-all duration-300`}>
+          <Search className={`w-5 h-5 transition-colors ${isFocused ? "text-emerald-400" : "text-stone-400 group-hover:text-stone-200"}`} />
+          <input
+            type="text"
+            value={query}
+            onFocus={() => setIsFocused(true)}
+            onChange={(e) => {
+              setQuery(e.target.value);
+              setFocusedIndex(-1);
+            }}
+            onKeyDown={handleKeyDown}
+            placeholder={t("searchPlaceholder") || "Search 8,000+ Indian Railway Stations..."}
+            className="flex-1 bg-transparent border-none focus:outline-none focus:ring-0 text-white font-medium placeholder:text-stone-400 text-lg py-0.5"
+          />
+          <div className="flex items-center gap-2">
+            {query && (
+              <button
+                onClick={() => {
+                  setQuery("");
+                  setResults([]);
+                }}
+                className="p-1.5 hover:bg-white/5 rounded-full text-stone-400 hover:text-white transition-colors"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            )}
+            <kbd className="hidden sm:flex items-center gap-1 px-2 py-1 bg-white/5 rounded text-[10px] font-bold text-stone-400 border border-white/5">
               <Command className="w-3 h-3" /> K
             </kbd>
-            <div className="p-2 bg-primary/10 rounded-full">
-              <Mic className="w-4 h-4 text-primary" />
+            <div className="p-2 bg-emerald-500/10 rounded-full cursor-pointer hover:bg-emerald-500/20 transition-colors">
+              <Mic className="w-4 h-4 text-emerald-400" />
             </div>
           </div>
         </div>
-      </motion.div>
+      </div>
 
-      {/* Cinematic Modal */}
+      {/* Autocomplete Dropdown Panel */}
       <AnimatePresence>
-        {isOpen && (
-          <>
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              onClick={() => setIsOpen(false)}
-              className="fixed inset-0 bg-stone-950/40 backdrop-blur-sm z-[100]"
-            />
-            <motion.div
-              initial={{ opacity: 0, scale: 0.9, y: 20 }}
-              animate={{ opacity: 1, scale: 1, y: 0 }}
-              exit={{ opacity: 0, scale: 0.9, y: 20 }}
-              className="fixed top-[15vh] left-1/2 -translate-x-1/2 w-[90vw] max-w-2xl z-[110]"
-            >
-              <PremiumCard className="p-2 bg-white/90 dark:bg-stone-900/90 backdrop-blur-2xl border-stone-200 dark:border-stone-800 shadow-[0_32px_64px_-16px_rgba(0,0,0,0.3)]">
-                <div className="flex items-center gap-4 p-4 border-b border-stone-100 dark:border-stone-800">
-                  <Search className="w-6 h-6 text-primary" />
-                  <input
-                    autoFocus
-                    type="text"
-                    value={query}
-                    onChange={(e) => setQuery(e.target.value)}
-                    placeholder="Where are you heading?"
-                    className="flex-1 bg-transparent border-none focus:ring-0 text-xl font-medium placeholder:text-stone-400"
-                  />
-                  <div className="flex items-center gap-2">
-                    <div className="p-2 hover:bg-stone-100 dark:hover:bg-stone-800 rounded-full transition-colors cursor-pointer">
-                      <Mic className="w-5 h-5 text-stone-400" />
+        {isFocused && (
+          <motion.div
+            initial={{ opacity: 0, y: 12, scale: 0.98 }}
+            animate={{ opacity: 1, y: 4, scale: 1 }}
+            exit={{ opacity: 0, y: 8, scale: 0.98 }}
+            transition={{ duration: 0.2, ease: "easeOut" }}
+            className="absolute top-full left-0 right-0 mt-2 bg-stone-950/95 backdrop-blur-3xl border border-white/10 rounded-[1.5rem] shadow-[0_24px_50px_-12px_rgba(0,0,0,0.5)] overflow-hidden"
+          >
+            <div className="p-2 max-h-[350px] overflow-y-auto scrollbar-hide">
+              {results.length > 0 ? (
+                <div className="space-y-1">
+                  {results.map((station, i) => (
+                    <div
+                      key={station.code}
+                      onClick={() => handleSelect(station.code)}
+                      onMouseEnter={() => setFocusedIndex(i)}
+                      className={`flex items-center gap-4 p-4 rounded-xl transition-all cursor-pointer border ${
+                        focusedIndex === i
+                          ? "bg-white/5 border-emerald-500/20 text-white"
+                          : "hover:bg-white/5 border-transparent text-stone-300"
+                      }`}
+                    >
+                      <div className={`p-2.5 rounded-lg transition-colors ${
+                        focusedIndex === i ? "bg-emerald-500/20 text-emerald-400" : "bg-white/5 text-stone-400"
+                      }`}>
+                        <Train className="w-4 h-4" />
+                      </div>
+                      <div className="flex-1 text-left">
+                        <div className="flex items-center gap-2">
+                          <span className="font-bold text-[15px]">{station.name}</span>
+                          <span className="px-2 py-0.5 bg-white/10 text-[9px] font-black rounded uppercase tracking-wider text-stone-400">
+                            {station.code}
+                          </span>
+                        </div>
+                        <span className="text-xs text-stone-500 block mt-0.5">
+                          {station.city}, {station.state}
+                        </span>
+                      </div>
+                      <div className={`text-[10px] font-bold text-stone-500 flex items-center gap-1 transition-opacity ${
+                        focusedIndex === i ? "opacity-100" : "opacity-0"
+                      }`}>
+                        <span>ENTER</span>
+                        <Command className="w-3 h-3" />
+                      </div>
                     </div>
-                    <button onClick={() => setIsOpen(false)} className="p-2 hover:bg-stone-100 dark:hover:bg-stone-800 rounded-full transition-colors">
-                      <X className="w-5 h-5 text-stone-400" />
-                    </button>
+                  ))}
+                </div>
+              ) : loading ? (
+                <div className="p-8 text-center flex flex-col items-center justify-center">
+                  <div className="w-6 h-6 border-2 border-emerald-400/30 border-t-emerald-400 rounded-full animate-spin mb-3" />
+                  <p className="text-stone-400 text-sm">Searching active stations...</p>
+                </div>
+              ) : query.trim().length > 1 ? (
+                <div className="p-8 text-center flex flex-col items-center justify-center">
+                  <div className="p-3 bg-white/5 rounded-full mb-3 text-stone-500">
+                    <Sparkles className="w-6 h-6" />
+                  </div>
+                  <p className="text-stone-400 text-sm">No stations found for &quot;{query}&quot;</p>
+                  <p className="text-xs text-stone-600 mt-1">Check spelling or search by code (e.g. NDLS)</p>
+                </div>
+              ) : (
+                <div className="p-4">
+                  <div className="text-[10px] font-bold text-stone-500 uppercase tracking-widest px-3 mb-2 text-left">
+                    Trending Stations
+                  </div>
+                  <div className="grid grid-cols-2 gap-1.5">
+                    {trendingHubs.map((code) => (
+                      <button
+                        key={code}
+                        onClick={() => handleSelect(code)}
+                        className="flex items-center gap-3 p-3 hover:bg-white/5 text-stone-300 hover:text-white rounded-xl text-xs font-bold transition-all border border-white/5 hover:border-emerald-500/20 text-left"
+                      >
+                        <MapPin className="w-3.5 h-3.5 text-emerald-400" />
+                        <div>
+                          <div className="font-extrabold">{code}</div>
+                          <div className="text-[10px] text-stone-500 font-normal">
+                            {code === "NDLS"
+                              ? "New Delhi"
+                              : code === "CSMT"
+                              ? "Mumbai"
+                              : code === "SBC"
+                              ? "Bengaluru"
+                              : "Chennai"}
+                          </div>
+                        </div>
+                      </button>
+                    ))}
                   </div>
                 </div>
-
-                <div className="p-2 max-h-[60vh] overflow-y-auto">
-                  {results.length > 0 ? (
-                    <div className="space-y-1">
-                      {results.map((station, i) => (
-                        <motion.div
-                          key={station.code}
-                          initial={{ opacity: 0, x: -10 }}
-                          animate={{ opacity: 1, x: 0 }}
-                          transition={{ delay: i * 0.05 }}
-                          onClick={() => handleSelect(station.code)}
-                          className="flex items-center gap-4 p-4 hover:bg-stone-50 dark:hover:bg-white/5 rounded-2xl transition-all cursor-pointer group"
-                        >
-                          <div className="bg-stone-100 dark:bg-stone-800 p-3 rounded-xl group-hover:bg-primary/20 transition-colors">
-                            <Train className="w-5 h-5 text-stone-500 group-hover:text-primary" />
-                          </div>
-                          <div className="flex-1">
-                            <div className="flex items-center gap-2">
-                              <h4 className="font-bold text-stone-900 dark:text-white">{station.name}</h4>
-                              <span className="px-2 py-0.5 bg-stone-200 dark:bg-stone-800 text-[10px] font-black rounded uppercase tracking-widest">{station.code}</span>
-                            </div>
-                            <p className="text-sm text-stone-500 flex items-center gap-1 mt-0.5">
-                              <MapPin className="w-3 h-3" /> {station.city}, {station.state}
-                            </p>
-                          </div>
-                          <div className="opacity-0 group-hover:opacity-100 transition-opacity">
-                            <Command className="w-4 h-4 text-stone-300" />
-                          </div>
-                        </motion.div>
-                      ))}
-                    </div>
-                  ) : query.length > 1 ? (
-                    <div className="p-8 text-center">
-                      <div className="inline-flex p-4 rounded-full bg-stone-50 dark:bg-stone-800 mb-4">
-                        <Sparkles className="w-8 h-8 text-stone-300" />
-                      </div>
-                      <p className="text-stone-500">Searching the rails for &quot;{query}&quot;...</p>
-                    </div>
-                  ) : (
-                    <div className="p-8 text-center">
-                      <p className="text-stone-400 text-sm">Type a station name, city, or code to begin.</p>
-                      <div className="flex flex-wrap justify-center gap-2 mt-4">
-                        {['NDLS', 'BCT', 'MAS', 'HWH'].map(code => (
-                          <button key={code} onClick={() => handleSelect(code)} className="px-3 py-1 bg-stone-50 dark:bg-stone-800 hover:bg-primary/10 text-stone-500 hover:text-primary rounded-lg text-xs font-bold transition-all border border-stone-200/50 dark:border-stone-700/50">
-                            {code}
-                          </button>
-                        ))}
-                      </div>
-                    </div>
-                  )}
-                </div>
-              </PremiumCard>
-            </motion.div>
-          </>
+              )}
+            </div>
+          </motion.div>
         )}
       </AnimatePresence>
     </div>

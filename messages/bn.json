@@ -1,44 +1,57 @@
 {
   "Home": {
     "title": "StationSense",
-    "subtitle": "India's smartest multilingual AI railway intelligence ecosystem.",
-    "searchPlaceholder": "Search station (e.g. NDLS, Mumbai, दिल्ली)",
-    "featuredStations": "Featured Stations",
-    "liveIntelligence": "Live Intelligence",
-    "emergency": "Emergency Help"
+    "subtitle": "ভারতের সবচেয়ে বুদ্ধিমান বহুভাষিক AI রেলওয়ে তথ্য ব্যবস্থা।",
+    "searchPlaceholder": "স্টেশন খুঁজুন (যেমন NDLS, মুম্বাই, দিল্লি)",
+    "featuredStations": "প্রিমিয়াম হাব",
+    "liveIntelligence": "লাইভ তথ্য",
+    "emergency": "জরুরী সাহায্য"
+  },
+  "Navbar": {
+    "hubs": "প্রিমিয়াম হাব",
+    "live": "লাইভ স্ট্যাটাস",
+    "accessibility": "সহগম্যতা",
+    "developers": "ডেভেলপাররা"
   },
   "Station": {
-    "facilities": "Station Facilities",
-    "liveStatus": "Live Status",
-    "crowd": "Crowd Level",
-    "accessibility": "Accessibility",
-    "charging": "Charging Points",
-    "washrooms": "Washrooms",
-    "emergency": "Emergency Contacts",
-    "hotels": "Nearby Hotels",
-    "transport": "Transport Options"
+    "facilities": "স্টেশন সুবিধা",
+    "liveStatus": "লাইভ স্ট্যাটাস",
+    "crowd": "ভিড়ের মাত্রা",
+    "accessibility": "সহগম্যতা",
+    "charging": "চার্জিং পয়েন্ট",
+    "washrooms": "শৌচাগার",
+    "emergency": "জরুরী যোগাযোগ",
+    "hotels": "কাছাকাছি হোটেল",
+    "transport": "পরিবহন বিকল্প",
+    "featuredStations": "প্রিমিয়াম হাব"
   },
   "Facilities": {
-    "available": "Available",
-    "crowded": "Crowded",
-    "maintenance": "Under Maintenance",
-    "platform": "Platform",
-    "count": "Quantity",
-    "fastCharging": "Fast Charging",
-    "cleanliness": "Cleanliness",
-    "accessible": "Accessible"
+    "available": "উপলব্ধ",
+    "crowded": "ভিড়",
+    "maintenance": "রক্ষণাবেক্ষণের অধীনে",
+    "platform": "প্ল্যাটফর্ম",
+    "count": "পরিমাণ",
+    "fastCharging": "দ্রুত চার্জিং",
+    "cleanliness": "পরিচ্ছন্নতা",
+    "accessible": "সহগম্য"
+  },
+  "AI": {
+    "welcome": "নমস্তে! আমি সেনসেই AI। ভারতীয় রেল সম্পর্কে আমাকে যেকোনো কিছু জিজ্ঞাসা করুন।",
+    "placeholder": "জিজ্ঞাসা করুন...",
+    "stopVoice": "ভয়েস বন্ধ করুন",
+    "encrypted": "সুরক্ষিত এবং যাচাইকৃত রেলওয়ে তথ্য"
   },
   "Languages": {
-    "en": "English",
-    "hi": "Hindi",
-    "bn": "Bengali",
-    "ta": "Tamil",
-    "te": "Telugu",
-    "mr": "Marathi",
-    "gu": "Gujarati",
-    "pa": "Punjabi",
-    "ml": "Malayalam",
-    "kn": "Kannada",
-    "ur": "Urdu"
+    "en": "ইংরেজি",
+    "hi": "হিন্দি",
+    "bn": "বাংলা",
+    "ta": "তামিল",
+    "te": "তেলুগু",
+    "mr": "মারাঠি",
+    "gu": "গুজরাটি",
+    "pa": "পাঞ্জাবি",
+    "ml": "মালায়ালম",
+    "kn": "কন্নড়",
+    "ur": "উর্দু"
   }
 }
